@@ -1,5 +1,6 @@
-# Local agent traces and operating-system files.
+# Local agent traces, writing workspaces and operating-system files.
 .pi-traces/
+/ccfa-workfiles/
 .DS_Store
 
 # Local tests.

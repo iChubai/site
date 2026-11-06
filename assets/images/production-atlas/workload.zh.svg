@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="752" viewBox="0 0 740 752" role="img" aria-labelledby="title description">
+<title id="title">GameDevBench 项目、资产与参考补丁统计</title><desc id="description">Mean, median and maximum in the named units; each row retains its own unit.</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<text x="430.00" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">均值</text>
+<text x="567.00" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">中位数</text>
+<text x="712.00" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">最大值</text>
+<path d="M0.00,30.00 L740.00,30.00" stroke="#d8d8d2" fill="none"/>
+<rect x="0.00" y="38.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="55.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">任务项目</text>
+<text x="10.00" y="86.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">文件数</text>
+<g data-field="series.workload.rows.0.metrics.mean" data-value="67.7">
+<text x="444.00" y="86.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">67.7</text>
+</g>
+<g data-field="series.workload.rows.0.metrics.median" data-value="10.0">
+<text x="581.00" y="86.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">10</text>
+</g>
+<g data-field="series.workload.rows.0.metrics.maximum" data-value="1929.0">
+<text x="726.00" y="86.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1,929</text>
+</g>
+<text x="10.00" y="115.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">文件类型数</text>
+<g data-field="series.workload.rows.1.metrics.mean" data-value="6.7">
+<text x="444.00" y="115.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">6.7</text>
+</g>
+<g data-field="series.workload.rows.1.metrics.median" data-value="6.0">
+<text x="581.00" y="115.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">6</text>
+</g>
+<g data-field="series.workload.rows.1.metrics.maximum" data-value="18.0">
+<text x="726.00" y="115.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">18</text>
+</g>
+<text x="10.00" y="144.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">代码行数</text>
+<g data-field="series.workload.rows.2.metrics.mean" data-value="518.9">
+<text x="444.00" y="144.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">518.9</text>
+</g>
+<g data-field="series.workload.rows.2.metrics.median" data-value="204.0">
+<text x="581.00" y="144.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">204</text>
+</g>
+<g data-field="series.workload.rows.2.metrics.maximum" data-value="20072.0">
+<text x="726.00" y="144.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">20,072</text>
+</g>
+<text x="10.00" y="173.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">节点数</text>
+<g data-field="series.workload.rows.3.metrics.mean" data-value="19.7">
+<text x="444.00" y="173.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">19.7</text>
+</g>
+<g data-field="series.workload.rows.3.metrics.median" data-value="7.0">
+<text x="581.00" y="173.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">7</text>
+</g>
+<g data-field="series.workload.rows.3.metrics.maximum" data-value="982.0">
+<text x="726.00" y="173.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">982</text>
+</g>
+<rect x="0.00" y="185.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="202.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">脚本</text>
+<text x="10.00" y="233.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">脚本文件数</text>
+<g data-field="series.workload.rows.4.metrics.mean" data-value="3.0">
+<text x="444.00" y="233.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">3</text>
+</g>
+<g data-field="series.workload.rows.4.metrics.median" data-value="2.0">
+<text x="581.00" y="233.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">2</text>
+</g>
+<g data-field="series.workload.rows.4.metrics.maximum" data-value="49.0">
+<text x="726.00" y="233.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">49</text>
+</g>
+<text x="10.00" y="262.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">脚本行数</text>
+<g data-field="series.workload.rows.5.metrics.mean" data-value="236.7">
+<text x="444.00" y="262.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">236.7</text>
+</g>
+<g data-field="series.workload.rows.5.metrics.median" data-value="107.5">
+<text x="581.00" y="262.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">107.5</text>
+</g>
+<g data-field="series.workload.rows.5.metrics.maximum" data-value="9543.0">
+<text x="726.00" y="262.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">9,543</text>
+</g>
+<rect x="0.00" y="274.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="291.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">场景</text>
+<text x="10.00" y="322.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">场景文件数</text>
+<g data-field="series.workload.rows.6.metrics.mean" data-value="3.6">
+<text x="444.00" y="322.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">3.6</text>
+</g>
+<g data-field="series.workload.rows.6.metrics.median" data-value="3.0">
+<text x="581.00" y="322.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">3</text>
+</g>
+<g data-field="series.workload.rows.6.metrics.maximum" data-value="54.0">
+<text x="726.00" y="322.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">54</text>
+</g>
+<text x="10.00" y="351.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">场景序列化行数</text>
+<g data-field="series.workload.rows.7.metrics.mean" data-value="219.5">
+<text x="444.00" y="351.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">219.5</text>
+</g>
+<g data-field="series.workload.rows.7.metrics.median" data-value="32.5">
+<text x="581.00" y="351.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">32.5</text>
+</g>
+<g data-field="series.workload.rows.7.metrics.maximum" data-value="10282.0">
+<text x="726.00" y="351.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">10,282</text>
+</g>
+<rect x="0.00" y="363.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="380.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">资产</text>
+<text x="10.00" y="411.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">图像数</text>
+<g data-field="series.workload.rows.8.metrics.mean" data-value="53.4">
+<text x="444.00" y="411.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">53.4</text>
+</g>
+<g data-field="series.workload.rows.8.metrics.median" data-value="1.0">
+<text x="581.00" y="411.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1</text>
+</g>
+<g data-field="series.workload.rows.8.metrics.maximum" data-value="1920.0">
+<text x="726.00" y="411.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1,920</text>
+</g>
+<text x="10.00" y="440.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">图像像素数</text>
+<g data-field="series.workload.rows.9.metrics.mean" data-value="119500.0">
+<text x="444.00" y="440.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">119,500</text>
+</g>
+<g data-field="series.workload.rows.9.metrics.median" data-value="71800.0">
+<text x="581.00" y="440.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">71,800</text>
+</g>
+<g data-field="series.workload.rows.9.metrics.maximum" data-value="16800000.0">
+<text x="726.00" y="440.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">16,800,000</text>
+</g>
+<text x="10.00" y="469.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">着色器数</text>
+<g data-field="series.workload.rows.10.metrics.mean" data-value="0.2">
+<text x="444.00" y="469.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.2</text>
+</g>
+<g data-field="series.workload.rows.10.metrics.median" data-value="0.0">
+<text x="581.00" y="469.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0</text>
+</g>
+<g data-field="series.workload.rows.10.metrics.maximum" data-value="7.0">
+<text x="726.00" y="469.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">7</text>
+</g>
+<text x="10.00" y="498.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">音频文件数</text>
+<g data-field="series.workload.rows.11.metrics.mean" data-value="1.0">
+<text x="444.00" y="498.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1</text>
+</g>
+<g data-field="series.workload.rows.11.metrics.median" data-value="0.0">
+<text x="581.00" y="498.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0</text>
+</g>
+<g data-field="series.workload.rows.11.metrics.maximum" data-value="13.0">
+<text x="726.00" y="498.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">13</text>
+</g>
+<text x="10.00" y="527.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">资源文件数</text>
+<g data-field="series.workload.rows.12.metrics.mean" data-value="0.7">
+<text x="444.00" y="527.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.7</text>
+</g>
+<g data-field="series.workload.rows.12.metrics.median" data-value="0.0">
+<text x="581.00" y="527.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0</text>
+</g>
+<g data-field="series.workload.rows.12.metrics.maximum" data-value="14.0">
+<text x="726.00" y="527.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">14</text>
+</g>
+<rect x="0.00" y="539.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="556.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">参考补丁</text>
+<text x="10.00" y="587.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">修改文件数</text>
+<g data-field="series.workload.rows.13.metrics.mean" data-value="4.7">
+<text x="444.00" y="587.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">4.7</text>
+</g>
+<g data-field="series.workload.rows.13.metrics.median" data-value="4.0">
+<text x="581.00" y="587.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">4</text>
+</g>
+<g data-field="series.workload.rows.13.metrics.maximum" data-value="17.0">
+<text x="726.00" y="587.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">17</text>
+</g>
+<text x="10.00" y="616.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">修改文件类型数</text>
+<g data-field="series.workload.rows.14.metrics.mean" data-value="3.2">
+<text x="444.00" y="616.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">3.2</text>
+</g>
+<g data-field="series.workload.rows.14.metrics.median" data-value="3.0">
+<text x="581.00" y="616.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">3</text>
+</g>
+<g data-field="series.workload.rows.14.metrics.maximum" data-value="6.0">
+<text x="726.00" y="616.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">6</text>
+</g>
+<text x="10.00" y="645.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">修改内容行数</text>
+<g data-field="series.workload.rows.15.metrics.mean" data-value="114.1">
+<text x="444.00" y="645.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">114.1</text>
+</g>
+<g data-field="series.workload.rows.15.metrics.median" data-value="48.5">
+<text x="581.00" y="645.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">48.5</text>
+</g>
+<g data-field="series.workload.rows.15.metrics.maximum" data-value="1949.0">
+<text x="726.00" y="645.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1,949</text>
+</g>
+<text x="10.00" y="674.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">修改脚本行数</text>
+<g data-field="series.workload.rows.16.metrics.mean" data-value="14.9">
+<text x="444.00" y="674.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">14.9</text>
+</g>
+<g data-field="series.workload.rows.16.metrics.median" data-value="0.0">
+<text x="581.00" y="674.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0</text>
+</g>
+<g data-field="series.workload.rows.16.metrics.maximum" data-value="208.0">
+<text x="726.00" y="674.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">208</text>
+</g>
+<text x="10.00" y="703.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">修改场景行数</text>
+<g data-field="series.workload.rows.17.metrics.mean" data-value="92.2">
+<text x="444.00" y="703.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">92.2</text>
+</g>
+<g data-field="series.workload.rows.17.metrics.median" data-value="24.0">
+<text x="581.00" y="703.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">24</text>
+</g>
+<g data-field="series.workload.rows.17.metrics.maximum" data-value="1949.0">
+<text x="726.00" y="703.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1,949</text>
+</g>
+<text x="10.00" y="732.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">修改节点数</text>
+<g data-field="series.workload.rows.18.metrics.mean" data-value="2.3">
+<text x="444.00" y="732.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">2.3</text>
+</g>
+<g data-field="series.workload.rows.18.metrics.median" data-value="1.0">
+<text x="581.00" y="732.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1</text>
+</g>
+<g data-field="series.workload.rows.18.metrics.maximum" data-value="24.0">
+<text x="726.00" y="732.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">24</text>
+</g>
+</g></svg>

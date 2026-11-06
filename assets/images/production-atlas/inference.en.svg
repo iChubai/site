@@ -1,0 +1,516 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="740" viewBox="0 0 740 740" role="img" aria-labelledby="title description">
+<title id="title">Tool operations and context traffic</title><desc id="description">GameLogicBench tool operation shares and per-task new input, cache-read, and output tokens for all twenty configurations.</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<text x="295.00" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="middle">Inspect / modify / execute / other</text>
+<text x="469.00" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">Calls</text>
+<text x="554.00" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">New k</text>
+<text x="639.00" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">Cache k</text>
+<text x="724.00" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">Out k</text>
+<path d="M0.00,31.00 L740.00,31.00" stroke="#d8d8d2" fill="none"/>
+<rect x="0.00" y="39.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="56.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">Claude Code</text>
+<text x="10.00" y="87.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Claude-Opus-5</text>
+<g data-field="series.logic.rows.0.metrics.inspect" data-value="35.0" data-max="100" data-span="180"><title>inspect 35.0%</title>
+<rect x="205.00" y="77.00" width="63.000" height="12.00" fill="#426f86" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.0.metrics.modify" data-value="42.9" data-max="100" data-span="180"><title>modify 42.9%</title>
+<rect x="268.00" y="77.00" width="77.220" height="12.00" fill="#c28a49" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.0.metrics.execute" data-value="21.8" data-max="100" data-span="180"><title>execute 21.8%</title>
+<rect x="345.22" y="77.00" width="39.240" height="12.00" fill="#b93429" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.0.metrics.other" data-value="0.3" data-max="100" data-span="180"><title>other 0.3%</title>
+<rect x="384.46" y="77.00" width="0.540" height="12.00" fill="#b9b9b2" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.0.metrics.calls" data-value="51.8">
+<text x="469.00" y="87.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">51.8</text>
+</g>
+<g data-field="series.logic.rows.0.metrics.new_input_k" data-value="280.3">
+<text x="554.00" y="87.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">280.3</text>
+</g>
+<g data-field="series.logic.rows.0.metrics.cache_read_k" data-value="5121.8">
+<text x="639.00" y="87.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">5,121.8</text>
+</g>
+<g data-field="series.logic.rows.0.metrics.output_k" data-value="74.0">
+<text x="724.00" y="87.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">74.0</text>
+</g>
+<text x="10.00" y="117.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Qwen-3.8-Max</text>
+<g data-field="series.logic.rows.1.metrics.inspect" data-value="36.0" data-max="100" data-span="180"><title>inspect 36.0%</title>
+<rect x="205.00" y="107.00" width="64.800" height="12.00" fill="#426f86" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.1.metrics.modify" data-value="32.7" data-max="100" data-span="180"><title>modify 32.7%</title>
+<rect x="269.80" y="107.00" width="58.860" height="12.00" fill="#c28a49" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.1.metrics.execute" data-value="19.7" data-max="100" data-span="180"><title>execute 19.7%</title>
+<rect x="328.66" y="107.00" width="35.460" height="12.00" fill="#b93429" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.1.metrics.other" data-value="11.6" data-max="100" data-span="180"><title>other 11.6%</title>
+<rect x="364.12" y="107.00" width="20.880" height="12.00" fill="#b9b9b2" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.1.metrics.calls" data-value="56.9">
+<text x="469.00" y="117.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">56.9</text>
+</g>
+<g data-field="series.logic.rows.1.metrics.new_input_k" data-value="1566.2">
+<text x="554.00" y="117.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1,566.2</text>
+</g>
+<g data-field="series.logic.rows.1.metrics.cache_read_k" data-value="2787.7">
+<text x="639.00" y="117.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">2,787.7</text>
+</g>
+<g data-field="series.logic.rows.1.metrics.output_k" data-value="79.2">
+<text x="724.00" y="117.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">79.2</text>
+</g>
+<text x="10.00" y="147.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GPT-5.6-Sol</text>
+<g data-field="series.logic.rows.2.metrics.inspect" data-value="54.4" data-max="100" data-span="180"><title>inspect 54.4%</title>
+<rect x="205.00" y="137.00" width="97.920" height="12.00" fill="#426f86" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.2.metrics.modify" data-value="14.6" data-max="100" data-span="180"><title>modify 14.6%</title>
+<rect x="302.92" y="137.00" width="26.280" height="12.00" fill="#c28a49" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.2.metrics.execute" data-value="10.9" data-max="100" data-span="180"><title>execute 10.9%</title>
+<rect x="329.20" y="137.00" width="19.620" height="12.00" fill="#b93429" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.2.metrics.other" data-value="20.1" data-max="100" data-span="180"><title>other 20.1%</title>
+<rect x="348.82" y="137.00" width="36.180" height="12.00" fill="#b9b9b2" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.2.metrics.calls" data-value="47.3">
+<text x="469.00" y="147.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">47.3</text>
+</g>
+<g data-field="series.logic.rows.2.metrics.new_input_k" data-value="93.7">
+<text x="554.00" y="147.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">93.7</text>
+</g>
+<g data-field="series.logic.rows.2.metrics.cache_read_k" data-value="915.7">
+<text x="639.00" y="147.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">915.7</text>
+</g>
+<g data-field="series.logic.rows.2.metrics.output_k" data-value="8.0">
+<text x="724.00" y="147.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8.0</text>
+</g>
+<text x="10.00" y="177.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">DeepSeek-V4-Pro-0813</text>
+<g data-field="series.logic.rows.3.metrics.inspect" data-value="46.5" data-max="100" data-span="180"><title>inspect 46.5%</title>
+<rect x="205.00" y="167.00" width="83.700" height="12.00" fill="#426f86" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.3.metrics.modify" data-value="31.7" data-max="100" data-span="180"><title>modify 31.7%</title>
+<rect x="288.70" y="167.00" width="57.060" height="12.00" fill="#c28a49" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.3.metrics.execute" data-value="20.8" data-max="100" data-span="180"><title>execute 20.8%</title>
+<rect x="345.76" y="167.00" width="37.440" height="12.00" fill="#b93429" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.3.metrics.other" data-value="0.9" data-max="100" data-span="180"><title>other 0.9%</title>
+<rect x="383.20" y="167.00" width="1.620" height="12.00" fill="#b9b9b2" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.3.metrics.calls" data-value="49.5">
+<text x="469.00" y="177.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">49.5</text>
+</g>
+<g data-field="series.logic.rows.3.metrics.new_input_k" data-value="477.8">
+<text x="554.00" y="177.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">477.8</text>
+</g>
+<g data-field="series.logic.rows.3.metrics.cache_read_k" data-value="3646.0">
+<text x="639.00" y="177.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">3,646.0</text>
+</g>
+<g data-field="series.logic.rows.3.metrics.output_k" data-value="60.0">
+<text x="724.00" y="177.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">60.0</text>
+</g>
+<text x="10.00" y="207.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GLM-5.2</text>
+<g data-field="series.logic.rows.4.metrics.inspect" data-value="46.3" data-max="100" data-span="180"><title>inspect 46.3%</title>
+<rect x="205.00" y="197.00" width="83.340" height="12.00" fill="#426f86" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.4.metrics.modify" data-value="30.6" data-max="100" data-span="180"><title>modify 30.6%</title>
+<rect x="288.34" y="197.00" width="55.080" height="12.00" fill="#c28a49" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.4.metrics.execute" data-value="21.0" data-max="100" data-span="180"><title>execute 21.0%</title>
+<rect x="343.42" y="197.00" width="37.800" height="12.00" fill="#b93429" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.4.metrics.other" data-value="2.1" data-max="100" data-span="180"><title>other 2.1%</title>
+<rect x="381.22" y="197.00" width="3.780" height="12.00" fill="#b9b9b2" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.4.metrics.calls" data-value="39.8">
+<text x="469.00" y="207.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">39.8</text>
+</g>
+<g data-field="series.logic.rows.4.metrics.new_input_k" data-value="101.7">
+<text x="554.00" y="207.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">101.7</text>
+</g>
+<g data-field="series.logic.rows.4.metrics.cache_read_k" data-value="2718.8">
+<text x="639.00" y="207.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">2,718.8</text>
+</g>
+<g data-field="series.logic.rows.4.metrics.output_k" data-value="51.8">
+<text x="724.00" y="207.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">51.8</text>
+</g>
+<text x="10.00" y="237.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Kimi-K3</text>
+<g data-field="series.logic.rows.5.metrics.inspect" data-value="44.6" data-max="100" data-span="180"><title>inspect 44.6%</title>
+<rect x="205.00" y="227.00" width="80.280" height="12.00" fill="#426f86" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.5.metrics.modify" data-value="30.4" data-max="100" data-span="180"><title>modify 30.4%</title>
+<rect x="285.28" y="227.00" width="54.720" height="12.00" fill="#c28a49" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.5.metrics.execute" data-value="20.3" data-max="100" data-span="180"><title>execute 20.3%</title>
+<rect x="340.00" y="227.00" width="36.540" height="12.00" fill="#b93429" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.5.metrics.other" data-value="4.8" data-max="100" data-span="180"><title>other 4.8%</title>
+<rect x="376.54" y="227.00" width="8.640" height="12.00" fill="#b9b9b2" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.5.metrics.calls" data-value="34.1">
+<text x="469.00" y="237.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">34.1</text>
+</g>
+<g data-field="series.logic.rows.5.metrics.new_input_k" data-value="65.4">
+<text x="554.00" y="237.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">65.4</text>
+</g>
+<g data-field="series.logic.rows.5.metrics.cache_read_k" data-value="1897.6">
+<text x="639.00" y="237.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1,897.6</text>
+</g>
+<g data-field="series.logic.rows.5.metrics.output_k" data-value="27.7">
+<text x="724.00" y="237.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">27.7</text>
+</g>
+<text x="10.00" y="267.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">DeepSeek-V4-Flash-0731</text>
+<g data-field="series.logic.rows.6.metrics.inspect" data-value="47.8" data-max="100" data-span="180"><title>inspect 47.8%</title>
+<rect x="205.00" y="257.00" width="86.040" height="12.00" fill="#426f86" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.6.metrics.modify" data-value="27.3" data-max="100" data-span="180"><title>modify 27.3%</title>
+<rect x="291.04" y="257.00" width="49.140" height="12.00" fill="#c28a49" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.6.metrics.execute" data-value="19.6" data-max="100" data-span="180"><title>execute 19.6%</title>
+<rect x="340.18" y="257.00" width="35.280" height="12.00" fill="#b93429" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.6.metrics.other" data-value="5.3" data-max="100" data-span="180"><title>other 5.3%</title>
+<rect x="375.46" y="257.00" width="9.540" height="12.00" fill="#b9b9b2" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.6.metrics.calls" data-value="42.4">
+<text x="469.00" y="267.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">42.4</text>
+</g>
+<g data-field="series.logic.rows.6.metrics.new_input_k" data-value="162.4">
+<text x="554.00" y="267.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">162.4</text>
+</g>
+<g data-field="series.logic.rows.6.metrics.cache_read_k" data-value="2816.8">
+<text x="639.00" y="267.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">2,816.8</text>
+</g>
+<g data-field="series.logic.rows.6.metrics.output_k" data-value="68.5">
+<text x="724.00" y="267.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">68.5</text>
+</g>
+<text x="10.00" y="297.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Claude-Sonnet-5</text>
+<g data-field="series.logic.rows.7.metrics.inspect" data-value="65.6" data-max="100" data-span="180"><title>inspect 65.6%</title>
+<rect x="205.00" y="287.00" width="118.080" height="12.00" fill="#426f86" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.7.metrics.modify" data-value="21.7" data-max="100" data-span="180"><title>modify 21.7%</title>
+<rect x="323.08" y="287.00" width="39.060" height="12.00" fill="#c28a49" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.7.metrics.execute" data-value="12.2" data-max="100" data-span="180"><title>execute 12.2%</title>
+<rect x="362.14" y="287.00" width="21.960" height="12.00" fill="#b93429" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.7.metrics.other" data-value="0.6" data-max="100" data-span="180"><title>other 0.6%</title>
+<rect x="384.10" y="287.00" width="1.080" height="12.00" fill="#b9b9b2" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.7.metrics.calls" data-value="36.6">
+<text x="469.00" y="297.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">36.6</text>
+</g>
+<g data-field="series.logic.rows.7.metrics.new_input_k" data-value="186.9">
+<text x="554.00" y="297.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">186.9</text>
+</g>
+<g data-field="series.logic.rows.7.metrics.cache_read_k" data-value="2417.6">
+<text x="639.00" y="297.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">2,417.6</text>
+</g>
+<g data-field="series.logic.rows.7.metrics.output_k" data-value="71.0">
+<text x="724.00" y="297.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">71.0</text>
+</g>
+<text x="10.00" y="327.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">DeepSeek-V4-Pro</text>
+<g data-field="series.logic.rows.8.metrics.inspect" data-value="47.6" data-max="100" data-span="180"><title>inspect 47.6%</title>
+<rect x="205.00" y="317.00" width="85.680" height="12.00" fill="#426f86" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.8.metrics.modify" data-value="19.2" data-max="100" data-span="180"><title>modify 19.2%</title>
+<rect x="290.68" y="317.00" width="34.560" height="12.00" fill="#c28a49" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.8.metrics.execute" data-value="15.7" data-max="100" data-span="180"><title>execute 15.7%</title>
+<rect x="325.24" y="317.00" width="28.260" height="12.00" fill="#b93429" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.8.metrics.other" data-value="17.5" data-max="100" data-span="180"><title>other 17.5%</title>
+<rect x="353.50" y="317.00" width="31.500" height="12.00" fill="#b9b9b2" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.8.metrics.calls" data-value="39.6">
+<text x="469.00" y="327.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">39.6</text>
+</g>
+<g data-field="series.logic.rows.8.metrics.new_input_k" data-value="204.5">
+<text x="554.00" y="327.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">204.5</text>
+</g>
+<g data-field="series.logic.rows.8.metrics.cache_read_k" data-value="1606.9">
+<text x="639.00" y="327.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1,606.9</text>
+</g>
+<g data-field="series.logic.rows.8.metrics.output_k" data-value="25.3">
+<text x="724.00" y="327.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">25.3</text>
+</g>
+<text x="10.00" y="357.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">MiniMax-M3</text>
+<g data-field="series.logic.rows.9.metrics.inspect" data-value="39.3" data-max="100" data-span="180"><title>inspect 39.3%</title>
+<rect x="205.00" y="347.00" width="70.740" height="12.00" fill="#426f86" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.9.metrics.modify" data-value="23.5" data-max="100" data-span="180"><title>modify 23.5%</title>
+<rect x="275.74" y="347.00" width="42.300" height="12.00" fill="#c28a49" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.9.metrics.execute" data-value="18.4" data-max="100" data-span="180"><title>execute 18.4%</title>
+<rect x="318.04" y="347.00" width="33.120" height="12.00" fill="#b93429" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.9.metrics.other" data-value="18.8" data-max="100" data-span="180"><title>other 18.8%</title>
+<rect x="351.16" y="347.00" width="33.840" height="12.00" fill="#b9b9b2" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.9.metrics.calls" data-value="56.1">
+<text x="469.00" y="357.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">56.1</text>
+</g>
+<g data-field="series.logic.rows.9.metrics.new_input_k" data-value="75.8">
+<text x="554.00" y="357.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">75.8</text>
+</g>
+<g data-field="series.logic.rows.9.metrics.cache_read_k" data-value="2828.0">
+<text x="639.00" y="357.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">2,828.0</text>
+</g>
+<g data-field="series.logic.rows.9.metrics.output_k" data-value="35.5">
+<text x="724.00" y="357.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">35.5</text>
+</g>
+<text x="10.00" y="387.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">MiMo-V2.5-Pro</text>
+<g data-field="series.logic.rows.10.metrics.inspect" data-value="55.5" data-max="100" data-span="180"><title>inspect 55.5%</title>
+<rect x="205.00" y="377.00" width="99.900" height="12.00" fill="#426f86" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.10.metrics.modify" data-value="19.6" data-max="100" data-span="180"><title>modify 19.6%</title>
+<rect x="304.90" y="377.00" width="35.280" height="12.00" fill="#c28a49" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.10.metrics.execute" data-value="18.4" data-max="100" data-span="180"><title>execute 18.4%</title>
+<rect x="340.18" y="377.00" width="33.120" height="12.00" fill="#b93429" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.10.metrics.other" data-value="6.5" data-max="100" data-span="180"><title>other 6.5%</title>
+<rect x="373.30" y="377.00" width="11.700" height="12.00" fill="#b9b9b2" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.10.metrics.calls" data-value="30.9">
+<text x="469.00" y="387.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">30.9</text>
+</g>
+<g data-field="series.logic.rows.10.metrics.new_input_k" data-value="52.0">
+<text x="554.00" y="387.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">52.0</text>
+</g>
+<g data-field="series.logic.rows.10.metrics.cache_read_k" data-value="1379.2">
+<text x="639.00" y="387.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1,379.2</text>
+</g>
+<g data-field="series.logic.rows.10.metrics.output_k" data-value="36.3">
+<text x="724.00" y="387.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">36.3</text>
+</g>
+<text x="10.00" y="417.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">DeepSeek-V4-Flash</text>
+<g data-field="series.logic.rows.11.metrics.inspect" data-value="48.2" data-max="100" data-span="180"><title>inspect 48.2%</title>
+<rect x="205.00" y="407.00" width="86.760" height="12.00" fill="#426f86" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.11.metrics.modify" data-value="21.5" data-max="100" data-span="180"><title>modify 21.5%</title>
+<rect x="291.76" y="407.00" width="38.700" height="12.00" fill="#c28a49" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.11.metrics.execute" data-value="15.4" data-max="100" data-span="180"><title>execute 15.4%</title>
+<rect x="330.46" y="407.00" width="27.720" height="12.00" fill="#b93429" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.11.metrics.other" data-value="14.9" data-max="100" data-span="180"><title>other 14.9%</title>
+<rect x="358.18" y="407.00" width="26.820" height="12.00" fill="#b9b9b2" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.11.metrics.calls" data-value="36.4">
+<text x="469.00" y="417.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">36.4</text>
+</g>
+<g data-field="series.logic.rows.11.metrics.new_input_k" data-value="429.7">
+<text x="554.00" y="417.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">429.7</text>
+</g>
+<g data-field="series.logic.rows.11.metrics.cache_read_k" data-value="1081.6">
+<text x="639.00" y="417.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1,081.6</text>
+</g>
+<g data-field="series.logic.rows.11.metrics.output_k" data-value="25.8">
+<text x="724.00" y="417.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">25.8</text>
+</g>
+<rect x="0.00" y="430.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="447.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">Codex</text>
+<text x="10.00" y="478.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GPT-5.6-Sol</text>
+<g data-field="series.logic.rows.12.metrics.inspect" data-value="34.3" data-max="100" data-span="180"><title>inspect 34.3%</title>
+<rect x="205.00" y="468.00" width="61.740" height="12.00" fill="#426f86" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.12.metrics.modify" data-value="42.5" data-max="100" data-span="180"><title>modify 42.5%</title>
+<rect x="266.74" y="468.00" width="76.500" height="12.00" fill="#c28a49" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.12.metrics.execute" data-value="17.0" data-max="100" data-span="180"><title>execute 17.0%</title>
+<rect x="343.24" y="468.00" width="30.600" height="12.00" fill="#b93429" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.12.metrics.other" data-value="6.3" data-max="100" data-span="180"><title>other 6.3%</title>
+<rect x="373.84" y="468.00" width="11.340" height="12.00" fill="#b9b9b2" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.12.metrics.calls" data-value="16.4">
+<text x="469.00" y="478.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">16.4</text>
+</g>
+<g data-field="series.logic.rows.12.metrics.new_input_k" data-value="42.6">
+<text x="554.00" y="478.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">42.6</text>
+</g>
+<g data-field="series.logic.rows.12.metrics.cache_read_k" data-value="784.4">
+<text x="639.00" y="478.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">784.4</text>
+</g>
+<g data-field="series.logic.rows.12.metrics.output_k" data-value="13.7">
+<text x="724.00" y="478.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">13.7</text>
+</g>
+<text x="10.00" y="508.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GPT-5.6-Terra</text>
+<g data-field="series.logic.rows.13.metrics.inspect" data-value="30.5" data-max="100" data-span="180"><title>inspect 30.5%</title>
+<rect x="205.00" y="498.00" width="54.900" height="12.00" fill="#426f86" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.13.metrics.modify" data-value="38.8" data-max="100" data-span="180"><title>modify 38.8%</title>
+<rect x="259.90" y="498.00" width="69.840" height="12.00" fill="#c28a49" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.13.metrics.execute" data-value="22.7" data-max="100" data-span="180"><title>execute 22.7%</title>
+<rect x="329.74" y="498.00" width="40.860" height="12.00" fill="#b93429" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.13.metrics.other" data-value="7.9" data-max="100" data-span="180"><title>other 7.9%</title>
+<rect x="370.60" y="498.00" width="14.220" height="12.00" fill="#b9b9b2" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.13.metrics.calls" data-value="12.6">
+<text x="469.00" y="508.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">12.6</text>
+</g>
+<g data-field="series.logic.rows.13.metrics.new_input_k" data-value="59.6">
+<text x="554.00" y="508.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">59.6</text>
+</g>
+<g data-field="series.logic.rows.13.metrics.cache_read_k" data-value="487.1">
+<text x="639.00" y="508.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">487.1</text>
+</g>
+<g data-field="series.logic.rows.13.metrics.output_k" data-value="9.4">
+<text x="724.00" y="508.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">9.4</text>
+</g>
+<text x="10.00" y="538.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Qwen-3.8-Max</text>
+<g data-field="series.logic.rows.14.metrics.inspect" data-value="52.6" data-max="100" data-span="180"><title>inspect 52.6%</title>
+<rect x="205.00" y="528.00" width="94.680" height="12.00" fill="#426f86" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.14.metrics.modify" data-value="27.0" data-max="100" data-span="180"><title>modify 27.0%</title>
+<rect x="299.68" y="528.00" width="48.600" height="12.00" fill="#c28a49" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.14.metrics.execute" data-value="17.8" data-max="100" data-span="180"><title>execute 17.8%</title>
+<rect x="348.28" y="528.00" width="32.040" height="12.00" fill="#b93429" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.14.metrics.other" data-value="2.6" data-max="100" data-span="180"><title>other 2.6%</title>
+<rect x="380.32" y="528.00" width="4.680" height="12.00" fill="#b9b9b2" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.14.metrics.calls" data-value="23.2">
+<text x="469.00" y="538.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">23.2</text>
+</g>
+<g data-field="series.logic.rows.14.metrics.new_input_k" data-value="213.1">
+<text x="554.00" y="538.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">213.1</text>
+</g>
+<g data-field="series.logic.rows.14.metrics.cache_read_k" data-value="521.4">
+<text x="639.00" y="538.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">521.4</text>
+</g>
+<g data-field="series.logic.rows.14.metrics.output_k" data-value="117.8">
+<text x="724.00" y="538.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">117.8</text>
+</g>
+<text x="10.00" y="568.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Kimi-K3</text>
+<g data-field="series.logic.rows.15.metrics.inspect" data-value="40.4" data-max="100" data-span="180"><title>inspect 40.4%</title>
+<rect x="205.00" y="558.00" width="72.720" height="12.00" fill="#426f86" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.15.metrics.modify" data-value="36.0" data-max="100" data-span="180"><title>modify 36.0%</title>
+<rect x="277.72" y="558.00" width="64.800" height="12.00" fill="#c28a49" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.15.metrics.execute" data-value="20.9" data-max="100" data-span="180"><title>execute 20.9%</title>
+<rect x="342.52" y="558.00" width="37.620" height="12.00" fill="#b93429" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.15.metrics.other" data-value="2.7" data-max="100" data-span="180"><title>other 2.7%</title>
+<rect x="380.14" y="558.00" width="4.860" height="12.00" fill="#b9b9b2" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.15.metrics.calls" data-value="26.4">
+<text x="469.00" y="568.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">26.4</text>
+</g>
+<g data-field="series.logic.rows.15.metrics.new_input_k" data-value="453.1">
+<text x="554.00" y="568.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">453.1</text>
+</g>
+<g data-field="series.logic.rows.15.metrics.cache_read_k" data-value="507.8">
+<text x="639.00" y="568.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">507.8</text>
+</g>
+<g data-field="series.logic.rows.15.metrics.output_k" data-value="31.1">
+<text x="724.00" y="568.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">31.1</text>
+</g>
+<rect x="0.00" y="581.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="598.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">OpenCode</text>
+<text x="10.00" y="629.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GPT-5.6-Sol</text>
+<g data-field="series.logic.rows.16.metrics.inspect" data-value="64.5" data-max="100" data-span="180"><title>inspect 64.5%</title>
+<rect x="205.00" y="619.00" width="116.100" height="12.00" fill="#426f86" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.16.metrics.modify" data-value="0.0" data-max="100" data-span="180"><title>modify 0.0%</title>
+<rect x="321.10" y="619.00" width="0.000" height="12.00" fill="#c28a49" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.16.metrics.execute" data-value="16.7" data-max="100" data-span="180"><title>execute 16.7%</title>
+<rect x="321.10" y="619.00" width="30.060" height="12.00" fill="#b93429" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.16.metrics.other" data-value="18.9" data-max="100" data-span="180"><title>other 18.9%</title>
+<rect x="351.16" y="619.00" width="34.020" height="12.00" fill="#b9b9b2" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.16.metrics.calls" data-value="27.0">
+<text x="469.00" y="629.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">27.0</text>
+</g>
+<g data-field="series.logic.rows.16.metrics.new_input_k" data-value="88.1">
+<text x="554.00" y="629.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">88.1</text>
+</g>
+<g data-field="series.logic.rows.16.metrics.cache_read_k" data-value="330.3">
+<text x="639.00" y="629.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">330.3</text>
+</g>
+<g data-field="series.logic.rows.16.metrics.output_k" data-value="6.5">
+<text x="724.00" y="629.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">6.5</text>
+</g>
+<text x="10.00" y="659.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GLM-5.2</text>
+<g data-field="series.logic.rows.17.metrics.inspect" data-value="50.4" data-max="100" data-span="180"><title>inspect 50.4%</title>
+<rect x="205.00" y="649.00" width="90.720" height="12.00" fill="#426f86" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.17.metrics.modify" data-value="25.0" data-max="100" data-span="180"><title>modify 25.0%</title>
+<rect x="295.72" y="649.00" width="45.000" height="12.00" fill="#c28a49" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.17.metrics.execute" data-value="22.7" data-max="100" data-span="180"><title>execute 22.7%</title>
+<rect x="340.72" y="649.00" width="40.860" height="12.00" fill="#b93429" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.17.metrics.other" data-value="2.0" data-max="100" data-span="180"><title>other 2.0%</title>
+<rect x="381.58" y="649.00" width="3.600" height="12.00" fill="#b9b9b2" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.17.metrics.calls" data-value="53.3">
+<text x="469.00" y="659.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">53.3</text>
+</g>
+<g data-field="series.logic.rows.17.metrics.new_input_k" data-value="181.9">
+<text x="554.00" y="659.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">181.9</text>
+</g>
+<g data-field="series.logic.rows.17.metrics.cache_read_k" data-value="2586.9">
+<text x="639.00" y="659.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">2,586.9</text>
+</g>
+<g data-field="series.logic.rows.17.metrics.output_k" data-value="71.2">
+<text x="724.00" y="659.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">71.2</text>
+</g>
+<text x="10.00" y="689.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Qwen-3.8-Max</text>
+<g data-field="series.logic.rows.18.metrics.inspect" data-value="56.7" data-max="100" data-span="180"><title>inspect 56.7%</title>
+<rect x="205.00" y="679.00" width="102.060" height="12.00" fill="#426f86" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.18.metrics.modify" data-value="23.8" data-max="100" data-span="180"><title>modify 23.8%</title>
+<rect x="307.06" y="679.00" width="42.840" height="12.00" fill="#c28a49" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.18.metrics.execute" data-value="18.4" data-max="100" data-span="180"><title>execute 18.4%</title>
+<rect x="349.90" y="679.00" width="33.120" height="12.00" fill="#b93429" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.18.metrics.other" data-value="1.1" data-max="100" data-span="180"><title>other 1.1%</title>
+<rect x="383.02" y="679.00" width="1.980" height="12.00" fill="#b9b9b2" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.18.metrics.calls" data-value="33.4">
+<text x="469.00" y="689.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">33.4</text>
+</g>
+<g data-field="series.logic.rows.18.metrics.new_input_k" data-value="234.4">
+<text x="554.00" y="689.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">234.4</text>
+</g>
+<g data-field="series.logic.rows.18.metrics.cache_read_k" data-value="593.9">
+<text x="639.00" y="689.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">593.9</text>
+</g>
+<g data-field="series.logic.rows.18.metrics.output_k" data-value="94.8">
+<text x="724.00" y="689.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">94.8</text>
+</g>
+<text x="10.00" y="719.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Kimi-K3</text>
+<g data-field="series.logic.rows.19.metrics.inspect" data-value="36.5" data-max="100" data-span="180"><title>inspect 36.5%</title>
+<rect x="205.00" y="709.00" width="65.700" height="12.00" fill="#426f86" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.19.metrics.modify" data-value="37.0" data-max="100" data-span="180"><title>modify 37.0%</title>
+<rect x="270.70" y="709.00" width="66.600" height="12.00" fill="#c28a49" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.19.metrics.execute" data-value="26.3" data-max="100" data-span="180"><title>execute 26.3%</title>
+<rect x="337.30" y="709.00" width="47.340" height="12.00" fill="#b93429" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.19.metrics.other" data-value="0.2" data-max="100" data-span="180"><title>other 0.2%</title>
+<rect x="384.64" y="709.00" width="0.360" height="12.00" fill="#b9b9b2" opacity="1.000"/>
+</g>
+<g data-field="series.logic.rows.19.metrics.calls" data-value="49.8">
+<text x="469.00" y="719.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">49.8</text>
+</g>
+<g data-field="series.logic.rows.19.metrics.new_input_k" data-value="446.3">
+<text x="554.00" y="719.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">446.3</text>
+</g>
+<g data-field="series.logic.rows.19.metrics.cache_read_k" data-value="1649.2">
+<text x="639.00" y="719.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1,649.2</text>
+</g>
+<g data-field="series.logic.rows.19.metrics.output_k" data-value="22.8">
+<text x="724.00" y="719.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">22.8</text>
+</g>
+</g></svg>

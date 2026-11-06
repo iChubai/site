@@ -1,0 +1,465 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="503" viewBox="0 0 740 503" role="img" aria-labelledby="title description">
+<title id="title">JamBench：项目大小、补全范围与运行稳定性</title><desc id="description">L3a runtime stability for all nine direct models and three code-agent configurations across three project sizes and three masks.</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<text x="304.67" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="middle">小项目</text>
+<text x="248.22" y="42.00" font-size="13" fill="#202020" font-weight="400" text-anchor="middle">函数</text>
+<text x="304.67" y="42.00" font-size="13" fill="#202020" font-weight="400" text-anchor="middle">脚本</text>
+<text x="361.11" y="42.00" font-size="13" fill="#202020" font-weight="400" text-anchor="middle">全脚本</text>
+<text x="474.00" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="middle">中项目</text>
+<text x="417.56" y="42.00" font-size="13" fill="#202020" font-weight="400" text-anchor="middle">函数</text>
+<text x="474.00" y="42.00" font-size="13" fill="#202020" font-weight="400" text-anchor="middle">脚本</text>
+<text x="530.44" y="42.00" font-size="13" fill="#202020" font-weight="400" text-anchor="middle">全脚本</text>
+<text x="643.33" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="middle">大项目</text>
+<text x="586.89" y="42.00" font-size="13" fill="#202020" font-weight="400" text-anchor="middle">函数</text>
+<text x="643.33" y="42.00" font-size="13" fill="#202020" font-weight="400" text-anchor="middle">脚本</text>
+<text x="699.78" y="42.00" font-size="13" fill="#202020" font-weight="400" text-anchor="middle">全脚本</text>
+<path d="M0.00,53.00 L740.00,53.00" stroke="#d8d8d2" fill="none"/>
+<rect x="0.00" y="61.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="78.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">直接生成 · 8 个基础模型＋1 个 SFT</text>
+<text x="10.00" y="109.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Gemini 3.1 Pro</text>
+<g data-field="series.jamer.rows.0.metrics.function_stable" data-value="88.0" data-max="100" data-span="48.44444444444444">
+<rect x="224.00" y="114.00" width="42.631" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="270.44" y="109.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">88</text>
+</g>
+<g data-field="series.jamer.rows.0.metrics.script_stable" data-value="93.0" data-max="100" data-span="48.44444444444444">
+<rect x="280.44" y="114.00" width="45.053" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="326.89" y="109.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">93</text>
+</g>
+<g data-field="series.jamer.rows.0.metrics.all_scripts_stable" data-value="77.0" data-max="100" data-span="48.44444444444444">
+<rect x="336.89" y="114.00" width="37.302" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="383.33" y="109.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">77</text>
+</g>
+<g data-field="series.jamer.rows.12.metrics.function_stable" data-value="32.0" data-max="100" data-span="48.44444444444444">
+<rect x="393.33" y="114.00" width="15.502" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="439.78" y="109.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">32</text>
+</g>
+<g data-field="series.jamer.rows.12.metrics.script_stable" data-value="49.0" data-max="100" data-span="48.44444444444444">
+<rect x="449.78" y="114.00" width="23.738" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="496.22" y="109.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">49</text>
+</g>
+<g data-field="series.jamer.rows.12.metrics.all_scripts_stable" data-value="19.0" data-max="100" data-span="48.44444444444444">
+<rect x="506.22" y="114.00" width="9.204" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="552.67" y="109.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">19</text>
+</g>
+<g data-field="series.jamer.rows.24.metrics.function_stable" data-value="7.0" data-max="100" data-span="48.44444444444444">
+<rect x="562.67" y="114.00" width="3.391" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="609.11" y="109.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">7</text>
+</g>
+<g data-field="series.jamer.rows.24.metrics.script_stable" data-value="13.0" data-max="100" data-span="48.44444444444444">
+<rect x="619.11" y="114.00" width="6.298" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="665.56" y="109.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">13</text>
+</g>
+<g data-field="series.jamer.rows.24.metrics.all_scripts_stable" data-value="1.0" data-max="100" data-span="48.44444444444444">
+<rect x="675.56" y="114.00" width="0.484" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="722.00" y="109.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1</text>
+</g>
+<text x="10.00" y="140.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Claude Opus 4.6</text>
+<g data-field="series.jamer.rows.1.metrics.function_stable" data-value="84.0" data-max="100" data-span="48.44444444444444">
+<rect x="224.00" y="145.00" width="40.693" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="270.44" y="140.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">84</text>
+</g>
+<g data-field="series.jamer.rows.1.metrics.script_stable" data-value="88.0" data-max="100" data-span="48.44444444444444">
+<rect x="280.44" y="145.00" width="42.631" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="326.89" y="140.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">88</text>
+</g>
+<g data-field="series.jamer.rows.1.metrics.all_scripts_stable" data-value="77.0" data-max="100" data-span="48.44444444444444">
+<rect x="336.89" y="145.00" width="37.302" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="383.33" y="140.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">77</text>
+</g>
+<g data-field="series.jamer.rows.13.metrics.function_stable" data-value="44.0" data-max="100" data-span="48.44444444444444">
+<rect x="393.33" y="145.00" width="21.316" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="439.78" y="140.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">44</text>
+</g>
+<g data-field="series.jamer.rows.13.metrics.script_stable" data-value="62.0" data-max="100" data-span="48.44444444444444">
+<rect x="449.78" y="145.00" width="30.036" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="496.22" y="140.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">62</text>
+</g>
+<g data-field="series.jamer.rows.13.metrics.all_scripts_stable" data-value="23.0" data-max="100" data-span="48.44444444444444">
+<rect x="506.22" y="145.00" width="11.142" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="552.67" y="140.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">23</text>
+</g>
+<g data-field="series.jamer.rows.25.metrics.function_stable" data-value="12.0" data-max="100" data-span="48.44444444444444">
+<rect x="562.67" y="145.00" width="5.813" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="609.11" y="140.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">12</text>
+</g>
+<g data-field="series.jamer.rows.25.metrics.script_stable" data-value="16.0" data-max="100" data-span="48.44444444444444">
+<rect x="619.11" y="145.00" width="7.751" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="665.56" y="140.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">16</text>
+</g>
+<g data-field="series.jamer.rows.25.metrics.all_scripts_stable" data-value="2.0" data-max="100" data-span="48.44444444444444">
+<rect x="675.56" y="145.00" width="0.969" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="722.00" y="140.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">2</text>
+</g>
+<text x="10.00" y="171.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GPT-5.4</text>
+<g data-field="series.jamer.rows.2.metrics.function_stable" data-value="81.0" data-max="100" data-span="48.44444444444444">
+<rect x="224.00" y="176.00" width="39.240" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="270.44" y="171.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">81</text>
+</g>
+<g data-field="series.jamer.rows.2.metrics.script_stable" data-value="88.0" data-max="100" data-span="48.44444444444444">
+<rect x="280.44" y="176.00" width="42.631" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="326.89" y="171.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">88</text>
+</g>
+<g data-field="series.jamer.rows.2.metrics.all_scripts_stable" data-value="75.0" data-max="100" data-span="48.44444444444444">
+<rect x="336.89" y="176.00" width="36.333" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="383.33" y="171.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">75</text>
+</g>
+<g data-field="series.jamer.rows.14.metrics.function_stable" data-value="38.0" data-max="100" data-span="48.44444444444444">
+<rect x="393.33" y="176.00" width="18.409" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="439.78" y="171.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">38</text>
+</g>
+<g data-field="series.jamer.rows.14.metrics.script_stable" data-value="56.0" data-max="100" data-span="48.44444444444444">
+<rect x="449.78" y="176.00" width="27.129" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="496.22" y="171.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">56</text>
+</g>
+<g data-field="series.jamer.rows.14.metrics.all_scripts_stable" data-value="20.0" data-max="100" data-span="48.44444444444444">
+<rect x="506.22" y="176.00" width="9.689" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="552.67" y="171.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">20</text>
+</g>
+<g data-field="series.jamer.rows.26.metrics.function_stable" data-value="7.0" data-max="100" data-span="48.44444444444444">
+<rect x="562.67" y="176.00" width="3.391" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="609.11" y="171.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">7</text>
+</g>
+<g data-field="series.jamer.rows.26.metrics.script_stable" data-value="11.0" data-max="100" data-span="48.44444444444444">
+<rect x="619.11" y="176.00" width="5.329" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="665.56" y="171.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">11</text>
+</g>
+<g data-field="series.jamer.rows.26.metrics.all_scripts_stable" data-value="2.0" data-max="100" data-span="48.44444444444444">
+<rect x="675.56" y="176.00" width="0.969" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="722.00" y="171.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">2</text>
+</g>
+<text x="10.00" y="202.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">DeepSeek V4 Pro</text>
+<g data-field="series.jamer.rows.3.metrics.function_stable" data-value="81.0" data-max="100" data-span="48.44444444444444">
+<rect x="224.00" y="207.00" width="39.240" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="270.44" y="202.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">81</text>
+</g>
+<g data-field="series.jamer.rows.3.metrics.script_stable" data-value="93.0" data-max="100" data-span="48.44444444444444">
+<rect x="280.44" y="207.00" width="45.053" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="326.89" y="202.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">93</text>
+</g>
+<g data-field="series.jamer.rows.3.metrics.all_scripts_stable" data-value="72.0" data-max="100" data-span="48.44444444444444">
+<rect x="336.89" y="207.00" width="34.880" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="383.33" y="202.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">72</text>
+</g>
+<g data-field="series.jamer.rows.15.metrics.function_stable" data-value="34.0" data-max="100" data-span="48.44444444444444">
+<rect x="393.33" y="207.00" width="16.471" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="439.78" y="202.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">34</text>
+</g>
+<g data-field="series.jamer.rows.15.metrics.script_stable" data-value="58.0" data-max="100" data-span="48.44444444444444">
+<rect x="449.78" y="207.00" width="28.098" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="496.22" y="202.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">58</text>
+</g>
+<g data-field="series.jamer.rows.15.metrics.all_scripts_stable" data-value="17.0" data-max="100" data-span="48.44444444444444">
+<rect x="506.22" y="207.00" width="8.236" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="552.67" y="202.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">17</text>
+</g>
+<g data-field="series.jamer.rows.27.metrics.function_stable" data-value="4.0" data-max="100" data-span="48.44444444444444">
+<rect x="562.67" y="207.00" width="1.938" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="609.11" y="202.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">4</text>
+</g>
+<g data-field="series.jamer.rows.27.metrics.script_stable" data-value="9.0" data-max="100" data-span="48.44444444444444">
+<rect x="619.11" y="207.00" width="4.360" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="665.56" y="202.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">9</text>
+</g>
+<g data-field="series.jamer.rows.27.metrics.all_scripts_stable" data-value="0.0" data-max="100" data-span="48.44444444444444">
+<rect x="675.56" y="207.00" width="0.000" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="722.00" y="202.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0</text>
+</g>
+<text x="10.00" y="233.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Kimi K2.5</text>
+<g data-field="series.jamer.rows.4.metrics.function_stable" data-value="80.0" data-max="100" data-span="48.44444444444444">
+<rect x="224.00" y="238.00" width="38.756" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="270.44" y="233.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">80</text>
+</g>
+<g data-field="series.jamer.rows.4.metrics.script_stable" data-value="90.0" data-max="100" data-span="48.44444444444444">
+<rect x="280.44" y="238.00" width="43.600" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="326.89" y="233.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">90</text>
+</g>
+<g data-field="series.jamer.rows.4.metrics.all_scripts_stable" data-value="74.0" data-max="100" data-span="48.44444444444444">
+<rect x="336.89" y="238.00" width="35.849" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="383.33" y="233.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">74</text>
+</g>
+<g data-field="series.jamer.rows.16.metrics.function_stable" data-value="43.0" data-max="100" data-span="48.44444444444444">
+<rect x="393.33" y="238.00" width="20.831" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="439.78" y="233.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">43</text>
+</g>
+<g data-field="series.jamer.rows.16.metrics.script_stable" data-value="53.0" data-max="100" data-span="48.44444444444444">
+<rect x="449.78" y="238.00" width="25.676" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="496.22" y="233.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">53</text>
+</g>
+<g data-field="series.jamer.rows.16.metrics.all_scripts_stable" data-value="16.0" data-max="100" data-span="48.44444444444444">
+<rect x="506.22" y="238.00" width="7.751" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="552.67" y="233.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">16</text>
+</g>
+<g data-field="series.jamer.rows.28.metrics.function_stable" data-value="5.0" data-max="100" data-span="48.44444444444444">
+<rect x="562.67" y="238.00" width="2.422" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="609.11" y="233.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">5</text>
+</g>
+<g data-field="series.jamer.rows.28.metrics.script_stable" data-value="12.0" data-max="100" data-span="48.44444444444444">
+<rect x="619.11" y="238.00" width="5.813" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="665.56" y="233.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">12</text>
+</g>
+<g data-field="series.jamer.rows.28.metrics.all_scripts_stable" data-value="0.0" data-max="100" data-span="48.44444444444444">
+<rect x="675.56" y="238.00" width="0.000" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="722.00" y="233.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0</text>
+</g>
+<text x="10.00" y="264.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GLM-5</text>
+<g data-field="series.jamer.rows.5.metrics.function_stable" data-value="79.0" data-max="100" data-span="48.44444444444444">
+<rect x="224.00" y="269.00" width="38.271" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="270.44" y="264.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">79</text>
+</g>
+<g data-field="series.jamer.rows.5.metrics.script_stable" data-value="83.0" data-max="100" data-span="48.44444444444444">
+<rect x="280.44" y="269.00" width="40.209" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="326.89" y="264.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">83</text>
+</g>
+<g data-field="series.jamer.rows.5.metrics.all_scripts_stable" data-value="70.0" data-max="100" data-span="48.44444444444444">
+<rect x="336.89" y="269.00" width="33.911" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="383.33" y="264.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">70</text>
+</g>
+<g data-field="series.jamer.rows.17.metrics.function_stable" data-value="37.0" data-max="100" data-span="48.44444444444444">
+<rect x="393.33" y="269.00" width="17.924" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="439.78" y="264.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">37</text>
+</g>
+<g data-field="series.jamer.rows.17.metrics.script_stable" data-value="45.0" data-max="100" data-span="48.44444444444444">
+<rect x="449.78" y="269.00" width="21.800" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="496.22" y="264.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">45</text>
+</g>
+<g data-field="series.jamer.rows.17.metrics.all_scripts_stable" data-value="23.0" data-max="100" data-span="48.44444444444444">
+<rect x="506.22" y="269.00" width="11.142" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="552.67" y="264.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">23</text>
+</g>
+<g data-field="series.jamer.rows.29.metrics.function_stable" data-value="9.0" data-max="100" data-span="48.44444444444444">
+<rect x="562.67" y="269.00" width="4.360" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="609.11" y="264.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">9</text>
+</g>
+<g data-field="series.jamer.rows.29.metrics.script_stable" data-value="14.0" data-max="100" data-span="48.44444444444444">
+<rect x="619.11" y="269.00" width="6.782" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="665.56" y="264.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">14</text>
+</g>
+<g data-field="series.jamer.rows.29.metrics.all_scripts_stable" data-value="1.0" data-max="100" data-span="48.44444444444444">
+<rect x="675.56" y="269.00" width="0.484" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="722.00" y="264.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1</text>
+</g>
+<text x="10.00" y="295.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Qwen3.5-397B</text>
+<g data-field="series.jamer.rows.6.metrics.function_stable" data-value="81.0" data-max="100" data-span="48.44444444444444">
+<rect x="224.00" y="300.00" width="39.240" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="270.44" y="295.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">81</text>
+</g>
+<g data-field="series.jamer.rows.6.metrics.script_stable" data-value="84.0" data-max="100" data-span="48.44444444444444">
+<rect x="280.44" y="300.00" width="40.693" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="326.89" y="295.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">84</text>
+</g>
+<g data-field="series.jamer.rows.6.metrics.all_scripts_stable" data-value="71.0" data-max="100" data-span="48.44444444444444">
+<rect x="336.89" y="300.00" width="34.396" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="383.33" y="295.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">71</text>
+</g>
+<g data-field="series.jamer.rows.18.metrics.function_stable" data-value="41.0" data-max="100" data-span="48.44444444444444">
+<rect x="393.33" y="300.00" width="19.862" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="439.78" y="295.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">41</text>
+</g>
+<g data-field="series.jamer.rows.18.metrics.script_stable" data-value="53.0" data-max="100" data-span="48.44444444444444">
+<rect x="449.78" y="300.00" width="25.676" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="496.22" y="295.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">53</text>
+</g>
+<g data-field="series.jamer.rows.18.metrics.all_scripts_stable" data-value="19.0" data-max="100" data-span="48.44444444444444">
+<rect x="506.22" y="300.00" width="9.204" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="552.67" y="295.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">19</text>
+</g>
+<g data-field="series.jamer.rows.30.metrics.function_stable" data-value="5.0" data-max="100" data-span="48.44444444444444">
+<rect x="562.67" y="300.00" width="2.422" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="609.11" y="295.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">5</text>
+</g>
+<g data-field="series.jamer.rows.30.metrics.script_stable" data-value="13.0" data-max="100" data-span="48.44444444444444">
+<rect x="619.11" y="300.00" width="6.298" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="665.56" y="295.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">13</text>
+</g>
+<g data-field="series.jamer.rows.30.metrics.all_scripts_stable" data-value="0.0" data-max="100" data-span="48.44444444444444">
+<rect x="675.56" y="300.00" width="0.000" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="722.00" y="295.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0</text>
+</g>
+<text x="10.00" y="326.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Qwen3.5-27B</text>
+<g data-field="series.jamer.rows.7.metrics.function_stable" data-value="70.0" data-max="100" data-span="48.44444444444444">
+<rect x="224.00" y="331.00" width="33.911" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="270.44" y="326.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">70</text>
+</g>
+<g data-field="series.jamer.rows.7.metrics.script_stable" data-value="72.0" data-max="100" data-span="48.44444444444444">
+<rect x="280.44" y="331.00" width="34.880" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="326.89" y="326.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">72</text>
+</g>
+<g data-field="series.jamer.rows.7.metrics.all_scripts_stable" data-value="62.0" data-max="100" data-span="48.44444444444444">
+<rect x="336.89" y="331.00" width="30.036" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="383.33" y="326.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">62</text>
+</g>
+<g data-field="series.jamer.rows.19.metrics.function_stable" data-value="17.0" data-max="100" data-span="48.44444444444444">
+<rect x="393.33" y="331.00" width="8.236" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="439.78" y="326.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">17</text>
+</g>
+<g data-field="series.jamer.rows.19.metrics.script_stable" data-value="23.0" data-max="100" data-span="48.44444444444444">
+<rect x="449.78" y="331.00" width="11.142" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="496.22" y="326.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">23</text>
+</g>
+<g data-field="series.jamer.rows.19.metrics.all_scripts_stable" data-value="6.0" data-max="100" data-span="48.44444444444444">
+<rect x="506.22" y="331.00" width="2.907" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="552.67" y="326.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">6</text>
+</g>
+<g data-field="series.jamer.rows.31.metrics.function_stable" data-value="0.0" data-max="100" data-span="48.44444444444444">
+<rect x="562.67" y="331.00" width="0.000" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="609.11" y="326.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0</text>
+</g>
+<g data-field="series.jamer.rows.31.metrics.script_stable" data-value="2.0" data-max="100" data-span="48.44444444444444">
+<rect x="619.11" y="331.00" width="0.969" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="665.56" y="326.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">2</text>
+</g>
+<g data-field="series.jamer.rows.31.metrics.all_scripts_stable" data-value="0.0" data-max="100" data-span="48.44444444444444">
+<rect x="675.56" y="331.00" width="0.000" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="722.00" y="326.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0</text>
+</g>
+<text x="10.00" y="357.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Qwen3.5-27B-SFT</text>
+<g data-field="series.jamer.rows.8.metrics.function_stable" data-value="80.0" data-max="100" data-span="48.44444444444444">
+<rect x="224.00" y="362.00" width="38.756" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="270.44" y="357.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">80</text>
+</g>
+<g data-field="series.jamer.rows.8.metrics.script_stable" data-value="81.0" data-max="100" data-span="48.44444444444444">
+<rect x="280.44" y="362.00" width="39.240" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="326.89" y="357.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">81</text>
+</g>
+<g data-field="series.jamer.rows.8.metrics.all_scripts_stable" data-value="67.0" data-max="100" data-span="48.44444444444444">
+<rect x="336.89" y="362.00" width="32.458" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="383.33" y="357.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">67</text>
+</g>
+<g data-field="series.jamer.rows.20.metrics.function_stable" data-value="26.0" data-max="100" data-span="48.44444444444444">
+<rect x="393.33" y="362.00" width="12.596" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="439.78" y="357.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">26</text>
+</g>
+<g data-field="series.jamer.rows.20.metrics.script_stable" data-value="38.0" data-max="100" data-span="48.44444444444444">
+<rect x="449.78" y="362.00" width="18.409" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="496.22" y="357.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">38</text>
+</g>
+<g data-field="series.jamer.rows.20.metrics.all_scripts_stable" data-value="14.0" data-max="100" data-span="48.44444444444444">
+<rect x="506.22" y="362.00" width="6.782" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="552.67" y="357.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">14</text>
+</g>
+<g data-field="series.jamer.rows.32.metrics.function_stable" data-value="2.0" data-max="100" data-span="48.44444444444444">
+<rect x="562.67" y="362.00" width="0.969" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="609.11" y="357.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">2</text>
+</g>
+<g data-field="series.jamer.rows.32.metrics.script_stable" data-value="8.0" data-max="100" data-span="48.44444444444444">
+<rect x="619.11" y="362.00" width="3.876" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="665.56" y="357.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="series.jamer.rows.32.metrics.all_scripts_stable" data-value="0.0" data-max="100" data-span="48.44444444444444">
+<rect x="675.56" y="362.00" width="0.000" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="722.00" y="357.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0</text>
+</g>
+<rect x="0.00" y="371.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="388.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">Claude Code · 3 个模型</text>
+<text x="10.00" y="419.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Claude Opus 4.6</text>
+<g data-field="series.jamer.rows.9.metrics.function_stable" data-value="90.0" data-max="100" data-span="48.44444444444444">
+<rect x="224.00" y="424.00" width="43.600" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="270.44" y="419.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">90</text>
+</g>
+<g data-field="series.jamer.rows.9.metrics.script_stable" data-value="94.0" data-max="100" data-span="48.44444444444444">
+<rect x="280.44" y="424.00" width="45.538" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="326.89" y="419.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">94</text>
+</g>
+<g data-field="series.jamer.rows.9.metrics.all_scripts_stable" data-value="85.0" data-max="100" data-span="48.44444444444444">
+<rect x="336.89" y="424.00" width="41.178" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="383.33" y="419.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">85</text>
+</g>
+<g data-field="series.jamer.rows.21.metrics.function_stable" data-value="70.0" data-max="100" data-span="48.44444444444444">
+<rect x="393.33" y="424.00" width="33.911" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="439.78" y="419.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">70</text>
+</g>
+<g data-field="series.jamer.rows.21.metrics.script_stable" data-value="76.0" data-max="100" data-span="48.44444444444444">
+<rect x="449.78" y="424.00" width="36.818" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="496.22" y="419.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">76</text>
+</g>
+<g data-field="series.jamer.rows.21.metrics.all_scripts_stable" data-value="52.0" data-max="100" data-span="48.44444444444444">
+<rect x="506.22" y="424.00" width="25.191" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="552.67" y="419.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">52</text>
+</g>
+<g data-field="series.jamer.rows.33.metrics.function_stable" data-value="28.0" data-max="100" data-span="48.44444444444444">
+<rect x="562.67" y="424.00" width="13.564" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="609.11" y="419.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">28</text>
+</g>
+<g data-field="series.jamer.rows.33.metrics.script_stable" data-value="35.0" data-max="100" data-span="48.44444444444444">
+<rect x="619.11" y="424.00" width="16.956" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="665.56" y="419.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">35</text>
+</g>
+<g data-field="series.jamer.rows.33.metrics.all_scripts_stable" data-value="21.0" data-max="100" data-span="48.44444444444444">
+<rect x="675.56" y="424.00" width="10.173" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="722.00" y="419.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">21</text>
+</g>
+<text x="10.00" y="450.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">DeepSeek V4 Pro</text>
+<g data-field="series.jamer.rows.10.metrics.function_stable" data-value="88.0" data-max="100" data-span="48.44444444444444">
+<rect x="224.00" y="455.00" width="42.631" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="270.44" y="450.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">88</text>
+</g>
+<g data-field="series.jamer.rows.10.metrics.script_stable" data-value="95.0" data-max="100" data-span="48.44444444444444">
+<rect x="280.44" y="455.00" width="46.022" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="326.89" y="450.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">95</text>
+</g>
+<g data-field="series.jamer.rows.10.metrics.all_scripts_stable" data-value="80.0" data-max="100" data-span="48.44444444444444">
+<rect x="336.89" y="455.00" width="38.756" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="383.33" y="450.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">80</text>
+</g>
+<g data-field="series.jamer.rows.22.metrics.function_stable" data-value="68.0" data-max="100" data-span="48.44444444444444">
+<rect x="393.33" y="455.00" width="32.942" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="439.78" y="450.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">68</text>
+</g>
+<g data-field="series.jamer.rows.22.metrics.script_stable" data-value="73.0" data-max="100" data-span="48.44444444444444">
+<rect x="449.78" y="455.00" width="35.364" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="496.22" y="450.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">73</text>
+</g>
+<g data-field="series.jamer.rows.22.metrics.all_scripts_stable" data-value="56.0" data-max="100" data-span="48.44444444444444">
+<rect x="506.22" y="455.00" width="27.129" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="552.67" y="450.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">56</text>
+</g>
+<g data-field="series.jamer.rows.34.metrics.function_stable" data-value="31.0" data-max="100" data-span="48.44444444444444">
+<rect x="562.67" y="455.00" width="15.018" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="609.11" y="450.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">31</text>
+</g>
+<g data-field="series.jamer.rows.34.metrics.script_stable" data-value="33.0" data-max="100" data-span="48.44444444444444">
+<rect x="619.11" y="455.00" width="15.987" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="665.56" y="450.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">33</text>
+</g>
+<g data-field="series.jamer.rows.34.metrics.all_scripts_stable" data-value="13.0" data-max="100" data-span="48.44444444444444">
+<rect x="675.56" y="455.00" width="6.298" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="722.00" y="450.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">13</text>
+</g>
+<text x="10.00" y="481.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Qwen3.5-397B</text>
+<g data-field="series.jamer.rows.11.metrics.function_stable" data-value="85.0" data-max="100" data-span="48.44444444444444">
+<rect x="224.00" y="486.00" width="41.178" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="270.44" y="481.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">85</text>
+</g>
+<g data-field="series.jamer.rows.11.metrics.script_stable" data-value="92.0" data-max="100" data-span="48.44444444444444">
+<rect x="280.44" y="486.00" width="44.569" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="326.89" y="481.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">92</text>
+</g>
+<g data-field="series.jamer.rows.11.metrics.all_scripts_stable" data-value="77.0" data-max="100" data-span="48.44444444444444">
+<rect x="336.89" y="486.00" width="37.302" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="383.33" y="481.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">77</text>
+</g>
+<g data-field="series.jamer.rows.23.metrics.function_stable" data-value="70.0" data-max="100" data-span="48.44444444444444">
+<rect x="393.33" y="486.00" width="33.911" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="439.78" y="481.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">70</text>
+</g>
+<g data-field="series.jamer.rows.23.metrics.script_stable" data-value="74.0" data-max="100" data-span="48.44444444444444">
+<rect x="449.78" y="486.00" width="35.849" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="496.22" y="481.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">74</text>
+</g>
+<g data-field="series.jamer.rows.23.metrics.all_scripts_stable" data-value="54.0" data-max="100" data-span="48.44444444444444">
+<rect x="506.22" y="486.00" width="26.160" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="552.67" y="481.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">54</text>
+</g>
+<g data-field="series.jamer.rows.35.metrics.function_stable" data-value="26.0" data-max="100" data-span="48.44444444444444">
+<rect x="562.67" y="486.00" width="12.596" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="609.11" y="481.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">26</text>
+</g>
+<g data-field="series.jamer.rows.35.metrics.script_stable" data-value="30.0" data-max="100" data-span="48.44444444444444">
+<rect x="619.11" y="486.00" width="14.533" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="665.56" y="481.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">30</text>
+</g>
+<g data-field="series.jamer.rows.35.metrics.all_scripts_stable" data-value="17.0" data-max="100" data-span="48.44444444444444">
+<rect x="675.56" y="486.00" width="8.236" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="722.00" y="481.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">17</text>
+</g>
+</g></svg>

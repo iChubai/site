@@ -1,0 +1,319 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="567" viewBox="0 0 740 567" role="img" aria-labelledby="title description">
+<title id="title">各配置队列的资源分布</title><desc id="description">Inclusive quartiles over equally weighted reported configurations; missing values excluded. These are descriptive cohort distributions, not confidence intervals.</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<text x="10.00" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">指标及原始统计单位</text>
+<text x="307.00" y="18.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">n</text>
+<text x="405.00" y="18.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="middle">四分位区间 · 中位数</text>
+<text x="566.00" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">最小</text>
+<text x="646.00" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">中位</text>
+<text x="726.00" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">最大</text>
+<path d="M0.00,31.00 L740.00,31.00" stroke="#d8d8d2" fill="none"/>
+<rect x="0.00" y="39.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="56.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">UnityBench · 编码</text>
+<text x="10.00" y="87.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">单任务平均 API 美元</text>
+<g data-field="summary.records.resource_0_cost_usd.n" data-value="32">
+<text x="307.00" y="87.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">32</text>
+</g>
+<path d="M320.00,85.00 L490.00,85.00" stroke="#ecece7" fill="none"/>
+<path d="M322.76,85.00 L490.00,85.00" stroke="#60615e" fill="none"/>
+<rect x="336.35" y="79.00" width="33.971" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.resource_0_cost_usd.metrics.q1" data-value="4.8075"><title>q1: 4.8075</title>
+<path d="M336.35,78.00 L336.35,92.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.resource_0_cost_usd.metrics.q3" data-value="14.795"><title>q3: 14.795</title>
+<path d="M370.32,78.00 L370.32,92.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.resource_0_cost_usd.metrics.median" data-value="9.27"><title>median: 9.27</title>
+<path d="M351.53,75.00 L351.53,95.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.resource_0_cost_usd.metrics.minimum" data-value="0.81">
+<text x="566.00" y="87.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.81</text>
+</g>
+<g data-field="summary.records.resource_0_cost_usd.metrics.median" data-value="9.27">
+<text x="646.00" y="87.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">9.27</text>
+</g>
+<g data-field="summary.records.resource_0_cost_usd.metrics.maximum" data-value="49.98">
+<text x="726.00" y="87.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">49.98</text>
+</g>
+<text x="10.00" y="120.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">单任务平均分钟</text>
+<g data-field="summary.records.resource_0_minutes.n" data-value="32">
+<text x="307.00" y="120.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">32</text>
+</g>
+<path d="M320.00,118.00 L490.00,118.00" stroke="#ecece7" fill="none"/>
+<path d="M339.94,118.00 L490.00,118.00" stroke="#60615e" fill="none"/>
+<rect x="383.54" y="112.00" width="76.676" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.resource_0_minutes.metrics.q1" data-value="15.3625"><title>q1: 15.3625</title>
+<path d="M383.54,111.00 L383.54,125.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.resource_0_minutes.metrics.q3" data-value="33.9"><title>q3: 33.9</title>
+<path d="M460.22,111.00 L460.22,125.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.resource_0_minutes.metrics.median" data-value="28.125"><title>median: 28.125</title>
+<path d="M436.33,108.00 L436.33,128.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.resource_0_minutes.metrics.minimum" data-value="4.82">
+<text x="566.00" y="120.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">4.82</text>
+</g>
+<g data-field="summary.records.resource_0_minutes.metrics.median" data-value="28.125">
+<text x="646.00" y="120.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">28.12</text>
+</g>
+<g data-field="summary.records.resource_0_minutes.metrics.maximum" data-value="41.1">
+<text x="726.00" y="120.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">41.10</text>
+</g>
+<rect x="0.00" y="136.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="153.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">UnityBench · 电脑操作</text>
+<text x="10.00" y="184.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">单任务平均 API 美元</text>
+<g data-field="summary.records.resource_1_cost_usd.n" data-value="2">
+<text x="307.00" y="184.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">2</text>
+</g>
+<path d="M320.00,182.00 L490.00,182.00" stroke="#ecece7" fill="none"/>
+<path d="M411.82,182.00 L490.00,182.00" stroke="#60615e" fill="none"/>
+<rect x="431.36" y="176.00" width="39.091" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.resource_1_cost_usd.metrics.q1" data-value="2.45"><title>q1: 2.45</title>
+<path d="M431.36,175.00 L431.36,189.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.resource_1_cost_usd.metrics.q3" data-value="3.31"><title>q3: 3.31</title>
+<path d="M470.45,175.00 L470.45,189.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.resource_1_cost_usd.metrics.median" data-value="2.88"><title>median: 2.88</title>
+<path d="M450.91,172.00 L450.91,192.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.resource_1_cost_usd.metrics.minimum" data-value="2.02">
+<text x="566.00" y="184.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">2.02</text>
+</g>
+<g data-field="summary.records.resource_1_cost_usd.metrics.median" data-value="2.88">
+<text x="646.00" y="184.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">2.88</text>
+</g>
+<g data-field="summary.records.resource_1_cost_usd.metrics.maximum" data-value="3.74">
+<text x="726.00" y="184.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">3.74</text>
+</g>
+<text x="10.00" y="217.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">单任务平均分钟</text>
+<g data-field="summary.records.resource_1_minutes.n" data-value="4">
+<text x="307.00" y="217.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">4</text>
+</g>
+<path d="M320.00,215.00 L490.00,215.00" stroke="#ecece7" fill="none"/>
+<path d="M345.83,215.00 L490.00,215.00" stroke="#60615e" fill="none"/>
+<rect x="390.17" y="209.00" width="89.841" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.resource_1_minutes.metrics.q1" data-value="19.8575"><title>q1: 19.8575</title>
+<path d="M390.17,208.00 L390.17,222.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.resource_1_minutes.metrics.q3" data-value="45.2825"><title>q3: 45.2825</title>
+<path d="M480.01,208.00 L480.01,222.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.resource_1_minutes.metrics.median" data-value="34.19"><title>median: 34.19</title>
+<path d="M440.81,205.00 L440.81,225.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.resource_1_minutes.metrics.minimum" data-value="7.31">
+<text x="566.00" y="217.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">7.31</text>
+</g>
+<g data-field="summary.records.resource_1_minutes.metrics.median" data-value="34.19">
+<text x="646.00" y="217.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">34.19</text>
+</g>
+<g data-field="summary.records.resource_1_minutes.metrics.maximum" data-value="48.11">
+<text x="726.00" y="217.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">48.11</text>
+</g>
+<rect x="0.00" y="233.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="250.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">GameDevBench · 论文配置</text>
+<text x="10.00" y="281.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">单任务调用费中位数 · 美元</text>
+<g data-field="summary.records.resource_2_median_cost_usd.n" data-value="28">
+<text x="307.00" y="281.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">28</text>
+</g>
+<path d="M320.00,279.00 L490.00,279.00" stroke="#ecece7" fill="none"/>
+<path d="M333.30,279.00 L490.00,279.00" stroke="#60615e" fill="none"/>
+<rect x="354.84" y="273.00" width="60.307" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.resource_2_median_cost_usd.metrics.q1" data-value="0.14675"><title>q1: 0.14675</title>
+<path d="M354.84,272.00 L354.84,286.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.resource_2_median_cost_usd.metrics.q3" data-value="0.40075"><title>q3: 0.40075</title>
+<path d="M415.15,272.00 L415.15,286.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.resource_2_median_cost_usd.metrics.median" data-value="0.22999999999999998"><title>median: 0.23</title>
+<path d="M374.61,269.00 L374.61,289.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.resource_2_median_cost_usd.metrics.minimum" data-value="0.056">
+<text x="566.00" y="281.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.06</text>
+</g>
+<g data-field="summary.records.resource_2_median_cost_usd.metrics.median" data-value="0.22999999999999998">
+<text x="646.00" y="281.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.23</text>
+</g>
+<g data-field="summary.records.resource_2_median_cost_usd.metrics.maximum" data-value="0.716">
+<text x="726.00" y="281.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.72</text>
+</g>
+<text x="10.00" y="314.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">单任务 token 中位数 · 千</text>
+<g data-field="summary.records.resource_2_median_tokens_k.n" data-value="28">
+<text x="307.00" y="314.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">28</text>
+</g>
+<path d="M320.00,312.00 L490.00,312.00" stroke="#ecece7" fill="none"/>
+<path d="M320.52,312.00 L490.00,312.00" stroke="#60615e" fill="none"/>
+<rect x="336.26" y="306.00" width="41.881" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.resource_2_median_tokens_k.metrics.q1" data-value="177.25"><title>q1: 177.25</title>
+<path d="M336.26,305.00 L336.26,319.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.resource_2_median_tokens_k.metrics.q3" data-value="633.75"><title>q3: 633.75</title>
+<path d="M378.14,305.00 L378.14,319.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.resource_2_median_tokens_k.metrics.median" data-value="339.5"><title>median: 339.5</title>
+<path d="M351.15,302.00 L351.15,322.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.resource_2_median_tokens_k.metrics.minimum" data-value="5.7">
+<text x="566.00" y="314.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">5.70</text>
+</g>
+<g data-field="summary.records.resource_2_median_tokens_k.metrics.median" data-value="339.5">
+<text x="646.00" y="314.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">339.50</text>
+</g>
+<g data-field="summary.records.resource_2_median_tokens_k.metrics.maximum" data-value="1853.0">
+<text x="726.00" y="314.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1,853.00</text>
+</g>
+<rect x="0.00" y="330.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="347.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">GameLogicBench</text>
+<text x="10.00" y="378.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">72 项任务的调用费总计 · 美元</text>
+<g data-field="summary.records.resource_3_total_cost_usd.n" data-value="20">
+<text x="307.00" y="378.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">20</text>
+</g>
+<path d="M320.00,376.00 L490.00,376.00" stroke="#ecece7" fill="none"/>
+<path d="M321.38,376.00 L490.00,376.00" stroke="#60615e" fill="none"/>
+<rect x="327.28" y="370.00" width="30.340" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.resource_3_total_cost_usd.metrics.q1" data-value="18.990000000000002"><title>q1: 18.99</title>
+<path d="M327.28,369.00 L327.28,383.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.resource_3_total_cost_usd.metrics.q3" data-value="98.08"><title>q3: 98.08</title>
+<path d="M357.62,369.00 L357.62,383.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.resource_3_total_cost_usd.metrics.median" data-value="80.765"><title>median: 80.765</title>
+<path d="M350.98,366.00 L350.98,386.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.resource_3_total_cost_usd.metrics.minimum" data-value="3.59">
+<text x="566.00" y="378.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">3.59</text>
+</g>
+<g data-field="summary.records.resource_3_total_cost_usd.metrics.median" data-value="80.765">
+<text x="646.00" y="378.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">80.77</text>
+</g>
+<g data-field="summary.records.resource_3_total_cost_usd.metrics.maximum" data-value="443.16">
+<text x="726.00" y="378.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">443.16</text>
+</g>
+<text x="10.00" y="411.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">单任务平均轮数</text>
+<g data-field="summary.records.resource_3_turns.n" data-value="20">
+<text x="307.00" y="411.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">20</text>
+</g>
+<path d="M320.00,409.00 L490.00,409.00" stroke="#ecece7" fill="none"/>
+<path d="M347.35,409.00 L490.00,409.00" stroke="#60615e" fill="none"/>
+<rect x="381.62" y="403.00" width="69.853" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.resource_3_turns.metrics.q1" data-value="20.95"><title>q1: 20.95</title>
+<path d="M381.62,402.00 L381.62,416.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.resource_3_turns.metrics.q3" data-value="44.699999999999996"><title>q3: 44.7</title>
+<path d="M451.47,402.00 L451.47,416.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.resource_3_turns.metrics.median" data-value="37.2"><title>median: 37.2</title>
+<path d="M429.41,399.00 L429.41,419.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.resource_3_turns.metrics.minimum" data-value="9.3">
+<text x="566.00" y="411.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">9.30</text>
+</g>
+<g data-field="summary.records.resource_3_turns.metrics.median" data-value="37.2">
+<text x="646.00" y="411.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">37.20</text>
+</g>
+<g data-field="summary.records.resource_3_turns.metrics.maximum" data-value="57.8">
+<text x="726.00" y="411.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">57.80</text>
+</g>
+<text x="10.00" y="444.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">单次会话平均工具调用</text>
+<g data-field="summary.records.resource_3_calls.n" data-value="20">
+<text x="307.00" y="444.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">20</text>
+</g>
+<path d="M320.00,442.00 L490.00,442.00" stroke="#ecece7" fill="none"/>
+<path d="M357.64,442.00 L490.00,442.00" stroke="#60615e" fill="none"/>
+<rect x="409.41" y="436.00" width="58.708" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.resource_3_calls.metrics.q1" data-value="29.924999999999997"><title>q1: 29.925</title>
+<path d="M409.41,435.00 L409.41,449.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.resource_3_calls.metrics.q3" data-value="49.575"><title>q3: 49.575</title>
+<path d="M468.12,435.00 L468.12,449.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.resource_3_calls.metrics.median" data-value="38.1"><title>median: 38.1</title>
+<path d="M433.83,432.00 L433.83,452.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.resource_3_calls.metrics.minimum" data-value="12.6">
+<text x="566.00" y="444.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">12.60</text>
+</g>
+<g data-field="summary.records.resource_3_calls.metrics.median" data-value="38.1">
+<text x="646.00" y="444.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">38.10</text>
+</g>
+<g data-field="summary.records.resource_3_calls.metrics.maximum" data-value="56.9">
+<text x="726.00" y="444.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">56.90</text>
+</g>
+<text x="10.00" y="477.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">单任务平均新输入 · 千</text>
+<g data-field="summary.records.resource_3_new_input_k.n" data-value="20">
+<text x="307.00" y="477.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">20</text>
+</g>
+<path d="M320.00,475.00 L490.00,475.00" stroke="#ecece7" fill="none"/>
+<path d="M324.62,475.00 L490.00,475.00" stroke="#60615e" fill="none"/>
+<rect x="329.23" y="469.00" width="25.250" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.resource_3_new_input_k.metrics.q1" data-value="85.02499999999999"><title>q1: 85.025</title>
+<path d="M329.23,468.00 L329.23,482.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.resource_3_new_input_k.metrics.q3" data-value="317.65000000000003"><title>q3: 317.65</title>
+<path d="M354.48,468.00 L354.48,482.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.resource_3_new_input_k.metrics.median" data-value="184.4"><title>median: 184.4</title>
+<path d="M340.02,465.00 L340.02,485.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.resource_3_new_input_k.metrics.minimum" data-value="42.6">
+<text x="566.00" y="477.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">42.60</text>
+</g>
+<g data-field="summary.records.resource_3_new_input_k.metrics.median" data-value="184.4">
+<text x="646.00" y="477.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">184.40</text>
+</g>
+<g data-field="summary.records.resource_3_new_input_k.metrics.maximum" data-value="1566.2">
+<text x="726.00" y="477.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1,566.20</text>
+</g>
+<text x="10.00" y="510.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">单任务平均缓存读 · 千</text>
+<g data-field="summary.records.resource_3_cache_read_k.n" data-value="20">
+<text x="307.00" y="510.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">20</text>
+</g>
+<path d="M320.00,508.00 L490.00,508.00" stroke="#ecece7" fill="none"/>
+<path d="M330.96,508.00 L490.00,508.00" stroke="#60615e" fill="none"/>
+<rect x="344.45" y="502.00" width="66.358" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.resource_3_cache_read_k.metrics.q1" data-value="736.775"><title>q1: 736.775</title>
+<path d="M344.45,501.00 L344.45,515.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.resource_3_cache_read_k.metrics.q3" data-value="2736.025"><title>q3: 2736.03</title>
+<path d="M410.81,501.00 L410.81,515.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.resource_3_cache_read_k.metrics.median" data-value="1628.0500000000002"><title>median: 1628.05</title>
+<path d="M374.04,498.00 L374.04,518.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.resource_3_cache_read_k.metrics.minimum" data-value="330.3">
+<text x="566.00" y="510.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">330.30</text>
+</g>
+<g data-field="summary.records.resource_3_cache_read_k.metrics.median" data-value="1628.0500000000002">
+<text x="646.00" y="510.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1,628.05</text>
+</g>
+<g data-field="summary.records.resource_3_cache_read_k.metrics.maximum" data-value="5121.8">
+<text x="726.00" y="510.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">5,121.80</text>
+</g>
+<text x="10.00" y="543.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">单任务平均输出 · 千</text>
+<g data-field="summary.records.resource_3_output_k.n" data-value="20">
+<text x="307.00" y="543.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">20</text>
+</g>
+<path d="M320.00,541.00 L490.00,541.00" stroke="#ecece7" fill="none"/>
+<path d="M329.38,541.00 L490.00,541.00" stroke="#60615e" fill="none"/>
+<rect x="355.61" y="535.00" width="66.925" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.resource_3_output_k.metrics.q1" data-value="24.675"><title>q1: 24.675</title>
+<path d="M355.61,534.00 L355.61,548.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.resource_3_output_k.metrics.q3" data-value="71.05"><title>q3: 71.05</title>
+<path d="M422.53,534.00 L422.53,548.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.resource_3_output_k.metrics.median" data-value="35.9"><title>median: 35.9</title>
+<path d="M371.81,531.00 L371.81,551.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.resource_3_output_k.metrics.minimum" data-value="6.5">
+<text x="566.00" y="543.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">6.50</text>
+</g>
+<g data-field="summary.records.resource_3_output_k.metrics.median" data-value="35.9">
+<text x="646.00" y="543.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">35.90</text>
+</g>
+<g data-field="summary.records.resource_3_output_k.metrics.maximum" data-value="117.8">
+<text x="726.00" y="543.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">117.80</text>
+</g>
+</g></svg>

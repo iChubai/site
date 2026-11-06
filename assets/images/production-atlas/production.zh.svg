@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="1135" viewBox="0 0 740 1135" role="img" aria-labelledby="title description">
+<title id="title">制作预算、时间、人员与内容规模</title><desc id="description">Published costs retain currency and accounting scope; staffing populations and content measures are separate.</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<rect x="0.00" y="0.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="17.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">预算 · 原始币种百万单位</text>
+<text x="10.00" y="48.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Horizon Forbidden West</text>
+<text x="240.00" y="48.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">美元 · 开发</text>
+<g data-field="production_cases.0.development_budget_usd" data-value="212000000">
+<text x="724.00" y="48.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">212m</text>
+</g>
+<text x="10.00" y="77.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">The Last of Us II</text>
+<text x="240.00" y="77.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">美元 · 开发</text>
+<g data-field="production_cases.1.development_budget_usd_approx" data-value="220000000">
+<text x="724.00" y="77.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">220m</text>
+</g>
+<text x="10.00" y="106.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">The Witcher 3</text>
+<text x="240.00" y="106.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">PLN · 总预算</text>
+<g data-field="production_cases.2.reported_total_budget_pln" data-value="306000000">
+<text x="724.00" y="106.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">306m</text>
+</g>
+<text x="10.00" y="135.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Cyberpunk 2077</text>
+<text x="240.00" y="135.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">PLN · 总预算</text>
+<g data-field="production_cases.3.reported_total_budget_pln" data-value="1200000000">
+<text x="724.00" y="135.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1200m</text>
+</g>
+<text x="10.00" y="164.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Phantom Liberty</text>
+<text x="240.00" y="164.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">PLN · 扩展内容制作</text>
+<g data-field="production_cases.4.direct_production_expenses_pln_approx" data-value="275000000">
+<text x="724.00" y="164.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">275m</text>
+</g>
+<text x="10.00" y="193.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Phantom Liberty</text>
+<text x="240.00" y="193.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">PLN · 公司营销</text>
+<g data-field="production_cases.4.company_global_marketing_expenses_pln_approx" data-value="95000000">
+<text x="724.00" y="193.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">95m</text>
+</g>
+<text x="10.00" y="222.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Black Ops III</text>
+<text x="240.00" y="222.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">美元 · 报道的生命周期投入</text>
+<g data-field="production_cases.7.reported_lifecycle_development_spending_usd" data-value="450000000">
+<text x="724.00" y="222.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">450m</text>
+</g>
+<text x="10.00" y="251.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Modern Warfare 2019</text>
+<text x="240.00" y="251.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">美元 · 报道的生命周期投入 &gt;</text>
+<g data-field="production_cases.8.reported_lifecycle_development_spending_usd_more_than" data-value="640000000">
+<text x="724.00" y="251.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">640m</text>
+</g>
+<text x="10.00" y="280.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Black Ops Cold War</text>
+<text x="240.00" y="280.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">美元 · 报道的生命周期投入</text>
+<g data-field="production_cases.9.reported_lifecycle_development_spending_usd" data-value="700000000">
+<text x="724.00" y="280.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">700m</text>
+</g>
+<text x="10.00" y="309.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Control</text>
+<text x="240.00" y="309.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">欧元 · 报道的预算范围</text>
+<g data-field="production_cases.11.reported_budget_eur_range.0" data-value="20000000">
+<text x="670.00" y="309.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">20</text>
+</g>
+<g data-field="production_cases.11.reported_budget_eur_range.1" data-value="30000000">
+<text x="724.00" y="309.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">30m</text>
+</g>
+<text x="685.00" y="309.00" font-size="13" fill="#202020" font-weight="400" text-anchor="middle">–</text>
+<rect x="0.00" y="337.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="354.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">开发时间 · 年</text>
+<text x="10.00" y="385.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Horizon Forbidden West</text>
+<g data-field="production_cases.0.development_years" data-value="5" data-max="6" data-span="322">
+<rect x="404.00" y="390.00" width="268.333" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="724.00" y="385.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">5.0</text>
+</g>
+<text x="10.00" y="414.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">The Last of Us Part II</text>
+<g data-field="production_cases.1.development_years_approx" data-value="6" data-max="6" data-span="322">
+<rect x="404.00" y="419.00" width="322.000" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="724.00" y="414.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">6.0</text>
+</g>
+<text x="10.00" y="443.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">The Witcher 3: Wild Hunt</text>
+<g data-field="production_cases.2.development_years" data-value="3.5" data-max="6" data-span="322">
+<rect x="404.00" y="448.00" width="187.833" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="724.00" y="443.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">3.5</text>
+</g>
+<text x="10.00" y="472.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Hellblade: Senua&#x27;s Sacrifice</text>
+<g data-field="production_cases.10.development_years" data-value="3" data-max="6" data-span="322">
+<rect x="404.00" y="477.00" width="161.000" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="724.00" y="472.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">3.0</text>
+</g>
+<text x="10.00" y="501.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Control</text>
+<g data-field="production_cases.11.development_years_approx" data-value="3" data-max="6" data-span="322">
+<rect x="404.00" y="506.00" width="161.000" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="724.00" y="501.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">3.0</text>
+</g>
+<rect x="0.00" y="528.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="545.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">人员规模 · 各行保留自己的统计对象</text>
+<text x="10.00" y="576.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Horizon Forbidden West</text>
+<text x="310.00" y="576.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">峰值全职人员 &gt;</text>
+<g data-field="production_cases.0.peak_full_time_employees_more_than" data-value="300">
+<text x="724.00" y="576.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">300</text>
+</g>
+<text x="10.00" y="605.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">The Last of Us Part II</text>
+<text x="310.00" y="605.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">峰值全职人员 ≈</text>
+<g data-field="production_cases.1.peak_full_time_employees_approx" data-value="200">
+<text x="724.00" y="605.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">200</text>
+</g>
+<text x="10.00" y="634.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">The Witcher 3: Wild Hunt</text>
+<text x="310.00" y="634.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">CDPR 核心人员</text>
+<g data-field="production_cases.2.cdpr_employees" data-value="240">
+<text x="724.00" y="634.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">240</text>
+</g>
+<text x="10.00" y="663.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">The Witcher 3: Wild Hunt</text>
+<text x="310.00" y="663.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">全球协作者 &gt;</text>
+<g data-field="production_cases.2.worldwide_collaborators_more_than" data-value="1500">
+<text x="724.00" y="663.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1,500</text>
+</g>
+<text x="10.00" y="692.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Cyberpunk 2077</text>
+<text x="310.00" y="692.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">CDPR 开发人员</text>
+<g data-field="production_cases.3.cdpr_developers" data-value="530">
+<text x="724.00" y="692.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">530</text>
+</g>
+<text x="10.00" y="721.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Cyberpunk 2077</text>
+<text x="310.00" y="721.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">总参与人数 &gt;</text>
+<g data-field="production_cases.3.total_people_more_than" data-value="5200">
+<text x="724.00" y="721.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">5,200</text>
+</g>
+<text x="10.00" y="750.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Cyberpunk 2077</text>
+<text x="310.00" y="750.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">配音演员</text>
+<g data-field="production_cases.3.voice_actors" data-value="2000">
+<text x="724.00" y="750.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">2,000</text>
+</g>
+<text x="10.00" y="779.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Red Dead Redemption 2</text>
+<text x="310.00" y="779.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">表演演员</text>
+<g data-field="production_cases.5.actors" data-value="1200">
+<text x="724.00" y="779.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1,200</text>
+</g>
+<text x="10.00" y="808.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Hellblade: Senua&#x27;s Sacrifice</text>
+<text x="310.00" y="808.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">平均开发团队</text>
+<g data-field="production_cases.10.average_team" data-value="20">
+<text x="724.00" y="808.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">20</text>
+</g>
+<text x="10.00" y="837.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Control</text>
+<text x="310.00" y="837.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">峰值开发人员 ≈</text>
+<g data-field="production_cases.11.peak_developers_approx" data-value="100">
+<text x="724.00" y="837.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">100</text>
+</g>
+<rect x="0.00" y="864.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="881.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">内容生产与录制</text>
+<text x="10.00" y="912.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">RDR2 · 动画数量</text>
+<g data-field="production_cases.5.reported_animations" data-value="300000">
+<text x="724.00" y="912.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">300,000</text>
+</g>
+<text x="10.00" y="941.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">RDR2 · 对白行数</text>
+<g data-field="production_cases.5.reported_dialogue_lines" data-value="500000">
+<text x="724.00" y="941.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">500,000</text>
+</g>
+<text x="10.00" y="970.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">RDR2 · 动捕工作日</text>
+<g data-field="production_cases.5.reported_motion_capture_days" data-value="2200">
+<text x="724.00" y="970.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">2,200</text>
+</g>
+<text x="10.00" y="999.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">RDR2 · 主线剧本页数 ≈</text>
+<g data-field="production_cases.5.main_story_script_pages_approx" data-value="2000">
+<text x="724.00" y="999.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">2,000</text>
+</g>
+<text x="10.00" y="1028.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">BG3 · 过场内容小时 &gt;</text>
+<g data-field="production_cases.6.cinematic_content_hours_more_than" data-value="174">
+<text x="724.00" y="1028.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">174</text>
+</g>
+<text x="10.00" y="1057.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">BG3 · 法术与动作 &gt;</text>
+<g data-field="production_cases.6.spells_and_actions_more_than" data-value="600">
+<text x="724.00" y="1057.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">600</text>
+</g>
+<text x="10.00" y="1086.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Fallout 4 · 每位主角对白 &gt;</text>
+<g data-field="production_cases.12.dialogue_lines_per_lead_more_than" data-value="13000">
+<text x="724.00" y="1086.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">13,000</text>
+</g>
+<text x="10.00" y="1115.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Fallout 4 · 主角录音年数 ≈</text>
+<g data-field="production_cases.12.lead_actor_recording_years_approx" data-value="2.5">
+<text x="724.00" y="1115.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">2.5</text>
+</g>
+</g></svg>

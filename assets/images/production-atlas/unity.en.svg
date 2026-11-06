@@ -1,0 +1,1676 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="1539" viewBox="0 0 740 1539" role="img" aria-labelledby="title description">
+<title id="title">UnityBench · 36 configurations × 11 score dimensions</title><desc id="description">Task-averaged hidden milestone score; not strict task success</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<text x="191.55" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="middle">Overall</text>
+<text x="242.64" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="middle">Easy</text>
+<text x="293.73" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="middle">Medium</text>
+<text x="344.82" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="middle">Hard</text>
+<text x="395.91" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="middle">UI</text>
+<text x="447.00" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="middle">Anim.</text>
+<text x="498.09" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="middle">Editor</text>
+<text x="549.18" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="middle">Scene</text>
+<text x="600.27" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="middle">VFX</text>
+<text x="651.36" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="middle">Physics</text>
+<text x="702.45" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="middle">Misc.</text>
+<path d="M0.00,30.00 L740.00,30.00" stroke="#d8d8d2" fill="none"/>
+<rect x="0.00" y="38.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="55.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">TJ Codely</text>
+<text x="10.00" y="86.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Claude Opus 5</text>
+<rect x="166.00" y="69.00" width="574.000" height="27.00" fill="#f7f7f4" opacity="1.000"/>
+<g data-field="series.unity.rows.0.metrics.overall" data-value="68.76" data-max="100" data-span="43.09090909090909">
+<rect x="170.00" y="91.00" width="29.629" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="211.09" y="86.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">68.76</text>
+</g>
+<g data-field="series.unity.rows.0.metrics.easy" data-value="94.54" data-max="100" data-span="43.09090909090909">
+<rect x="221.09" y="91.00" width="40.738" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="262.18" y="86.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">94.54</text>
+</g>
+<g data-field="series.unity.rows.0.metrics.medium" data-value="64.19" data-max="100" data-span="43.09090909090909">
+<rect x="272.18" y="91.00" width="27.660" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="313.27" y="86.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">64.19</text>
+</g>
+<g data-field="series.unity.rows.0.metrics.hard" data-value="46.49" data-max="100" data-span="43.09090909090909">
+<rect x="323.27" y="91.00" width="20.033" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="364.36" y="86.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">46.49</text>
+</g>
+<g data-field="series.unity.rows.0.metrics.ui" data-value="62.67" data-max="100" data-span="43.09090909090909">
+<rect x="374.36" y="91.00" width="27.005" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="415.45" y="86.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">62.67</text>
+</g>
+<g data-field="series.unity.rows.0.metrics.animation" data-value="69.48" data-max="100" data-span="43.09090909090909">
+<rect x="425.45" y="91.00" width="29.940" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="466.55" y="86.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">69.48</text>
+</g>
+<g data-field="series.unity.rows.0.metrics.editor" data-value="88.53" data-max="100" data-span="43.09090909090909">
+<rect x="476.55" y="91.00" width="38.148" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="517.64" y="86.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">88.53</text>
+</g>
+<g data-field="series.unity.rows.0.metrics.scene" data-value="49.03" data-max="100" data-span="43.09090909090909">
+<rect x="527.64" y="91.00" width="21.127" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="568.73" y="86.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">49.03</text>
+</g>
+<g data-field="series.unity.rows.0.metrics.vfx" data-value="87.0" data-max="100" data-span="43.09090909090909">
+<rect x="578.73" y="91.00" width="37.489" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="619.82" y="86.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">87.00</text>
+</g>
+<g data-field="series.unity.rows.0.metrics.physics" data-value="70.08" data-max="100" data-span="43.09090909090909">
+<rect x="629.82" y="91.00" width="30.198" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="670.91" y="86.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">70.08</text>
+</g>
+<g data-field="series.unity.rows.0.metrics.misc" data-value="58.8" data-max="100" data-span="43.09090909090909">
+<rect x="680.91" y="91.00" width="25.337" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="86.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">58.80</text>
+</g>
+<text x="10.00" y="118.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GPT 5.6 Sol</text>
+<g data-field="series.unity.rows.1.metrics.overall" data-value="62.33" data-max="100" data-span="43.09090909090909">
+<rect x="170.00" y="123.00" width="26.859" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="211.09" y="118.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">62.33</text>
+</g>
+<g data-field="series.unity.rows.1.metrics.easy" data-value="84.57" data-max="100" data-span="43.09090909090909">
+<rect x="221.09" y="123.00" width="36.442" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="262.18" y="118.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">84.57</text>
+</g>
+<g data-field="series.unity.rows.1.metrics.medium" data-value="59.18" data-max="100" data-span="43.09090909090909">
+<rect x="272.18" y="123.00" width="25.501" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="313.27" y="118.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">59.18</text>
+</g>
+<g data-field="series.unity.rows.1.metrics.hard" data-value="42.13" data-max="100" data-span="43.09090909090909">
+<rect x="323.27" y="123.00" width="18.154" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="364.36" y="118.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">42.13</text>
+</g>
+<g data-field="series.unity.rows.1.metrics.ui" data-value="45.28" data-max="100" data-span="43.09090909090909">
+<rect x="374.36" y="123.00" width="19.512" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="415.45" y="118.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">45.28</text>
+</g>
+<g data-field="series.unity.rows.1.metrics.animation" data-value="60.59" data-max="100" data-span="43.09090909090909">
+<rect x="425.45" y="123.00" width="26.109" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="466.55" y="118.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">60.59</text>
+</g>
+<g data-field="series.unity.rows.1.metrics.editor" data-value="67.68" data-max="100" data-span="43.09090909090909">
+<rect x="476.55" y="123.00" width="29.164" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="517.64" y="118.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">67.68</text>
+</g>
+<g data-field="series.unity.rows.1.metrics.scene" data-value="50.81" data-max="100" data-span="43.09090909090909">
+<rect x="527.64" y="123.00" width="21.894" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="568.73" y="118.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">50.81</text>
+</g>
+<g data-field="series.unity.rows.1.metrics.vfx" data-value="83.06" data-max="100" data-span="43.09090909090909">
+<rect x="578.73" y="123.00" width="35.791" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="619.82" y="118.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">83.06</text>
+</g>
+<g data-field="series.unity.rows.1.metrics.physics" data-value="72.15" data-max="100" data-span="43.09090909090909">
+<rect x="629.82" y="123.00" width="31.090" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="670.91" y="118.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">72.15</text>
+</g>
+<g data-field="series.unity.rows.1.metrics.misc" data-value="54.82" data-max="100" data-span="43.09090909090909">
+<rect x="680.91" y="123.00" width="23.622" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="118.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">54.82</text>
+</g>
+<text x="10.00" y="150.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Kimi K3</text>
+<rect x="166.00" y="133.00" width="574.000" height="27.00" fill="#f7f7f4" opacity="1.000"/>
+<g data-field="series.unity.rows.2.metrics.overall" data-value="66.2" data-max="100" data-span="43.09090909090909">
+<rect x="170.00" y="155.00" width="28.526" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="211.09" y="150.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">66.20</text>
+</g>
+<g data-field="series.unity.rows.2.metrics.easy" data-value="88.32" data-max="100" data-span="43.09090909090909">
+<rect x="221.09" y="155.00" width="38.058" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="262.18" y="150.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">88.32</text>
+</g>
+<g data-field="series.unity.rows.2.metrics.medium" data-value="68.6" data-max="100" data-span="43.09090909090909">
+<rect x="272.18" y="155.00" width="29.560" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="313.27" y="150.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">68.60</text>
+</g>
+<g data-field="series.unity.rows.2.metrics.hard" data-value="39.13" data-max="100" data-span="43.09090909090909">
+<rect x="323.27" y="155.00" width="16.861" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="364.36" y="150.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">39.13</text>
+</g>
+<g data-field="series.unity.rows.2.metrics.ui" data-value="59.46" data-max="100" data-span="43.09090909090909">
+<rect x="374.36" y="155.00" width="25.622" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="415.45" y="150.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">59.46</text>
+</g>
+<g data-field="series.unity.rows.2.metrics.animation" data-value="69.99" data-max="100" data-span="43.09090909090909">
+<rect x="425.45" y="155.00" width="30.159" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="466.55" y="150.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">69.99</text>
+</g>
+<g data-field="series.unity.rows.2.metrics.editor" data-value="72.74" data-max="100" data-span="43.09090909090909">
+<rect x="476.55" y="155.00" width="31.344" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="517.64" y="150.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">72.74</text>
+</g>
+<g data-field="series.unity.rows.2.metrics.scene" data-value="52.56" data-max="100" data-span="43.09090909090909">
+<rect x="527.64" y="155.00" width="22.649" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="568.73" y="150.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">52.56</text>
+</g>
+<g data-field="series.unity.rows.2.metrics.vfx" data-value="82.53" data-max="100" data-span="43.09090909090909">
+<rect x="578.73" y="155.00" width="35.563" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="619.82" y="150.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">82.53</text>
+</g>
+<g data-field="series.unity.rows.2.metrics.physics" data-value="69.73" data-max="100" data-span="43.09090909090909">
+<rect x="629.82" y="155.00" width="30.047" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="670.91" y="150.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">69.73</text>
+</g>
+<g data-field="series.unity.rows.2.metrics.misc" data-value="55.38" data-max="100" data-span="43.09090909090909">
+<rect x="680.91" y="155.00" width="23.864" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="150.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">55.38</text>
+</g>
+<text x="10.00" y="182.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">DeepSeek V4 Pro</text>
+<g data-field="series.unity.rows.3.metrics.overall" data-value="63.09" data-max="100" data-span="43.09090909090909">
+<rect x="170.00" y="187.00" width="27.186" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="211.09" y="182.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">63.09</text>
+</g>
+<g data-field="series.unity.rows.3.metrics.easy" data-value="90.47" data-max="100" data-span="43.09090909090909">
+<rect x="221.09" y="187.00" width="38.984" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="262.18" y="182.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">90.47</text>
+</g>
+<g data-field="series.unity.rows.3.metrics.medium" data-value="64.36" data-max="100" data-span="43.09090909090909">
+<rect x="272.18" y="187.00" width="27.733" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="313.27" y="182.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">64.36</text>
+</g>
+<g data-field="series.unity.rows.3.metrics.hard" data-value="31.72" data-max="100" data-span="43.09090909090909">
+<rect x="323.27" y="187.00" width="13.668" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="364.36" y="182.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">31.72</text>
+</g>
+<g data-field="series.unity.rows.3.metrics.ui" data-value="62.87" data-max="100" data-span="43.09090909090909">
+<rect x="374.36" y="187.00" width="27.091" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="415.45" y="182.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">62.87</text>
+</g>
+<g data-field="series.unity.rows.3.metrics.animation" data-value="61.0" data-max="100" data-span="43.09090909090909">
+<rect x="425.45" y="187.00" width="26.285" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="466.55" y="182.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">61.00</text>
+</g>
+<g data-field="series.unity.rows.3.metrics.editor" data-value="75.5" data-max="100" data-span="43.09090909090909">
+<rect x="476.55" y="187.00" width="32.534" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="517.64" y="182.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">75.50</text>
+</g>
+<g data-field="series.unity.rows.3.metrics.scene" data-value="52.22" data-max="100" data-span="43.09090909090909">
+<rect x="527.64" y="187.00" width="22.502" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="568.73" y="182.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">52.22</text>
+</g>
+<g data-field="series.unity.rows.3.metrics.vfx" data-value="73.82" data-max="100" data-span="43.09090909090909">
+<rect x="578.73" y="187.00" width="31.810" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="619.82" y="182.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">73.82</text>
+</g>
+<g data-field="series.unity.rows.3.metrics.physics" data-value="62.37" data-max="100" data-span="43.09090909090909">
+<rect x="629.82" y="187.00" width="26.876" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="670.91" y="182.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">62.37</text>
+</g>
+<g data-field="series.unity.rows.3.metrics.misc" data-value="55.1" data-max="100" data-span="43.09090909090909">
+<rect x="680.91" y="187.00" width="23.743" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="182.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">55.10</text>
+</g>
+<text x="10.00" y="214.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">DeepSeek V4 Flash</text>
+<rect x="166.00" y="197.00" width="574.000" height="27.00" fill="#f7f7f4" opacity="1.000"/>
+<g data-field="series.unity.rows.4.metrics.overall" data-value="61.72" data-max="100" data-span="43.09090909090909">
+<rect x="170.00" y="219.00" width="26.596" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="211.09" y="214.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">61.72</text>
+</g>
+<g data-field="series.unity.rows.4.metrics.easy" data-value="89.19" data-max="100" data-span="43.09090909090909">
+<rect x="221.09" y="219.00" width="38.433" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="262.18" y="214.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">89.19</text>
+</g>
+<g data-field="series.unity.rows.4.metrics.medium" data-value="59.9" data-max="100" data-span="43.09090909090909">
+<rect x="272.18" y="219.00" width="25.811" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="313.27" y="214.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">59.90</text>
+</g>
+<g data-field="series.unity.rows.4.metrics.hard" data-value="34.16" data-max="100" data-span="43.09090909090909">
+<rect x="323.27" y="219.00" width="14.720" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="364.36" y="214.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">34.16</text>
+</g>
+<g data-field="series.unity.rows.4.metrics.ui" data-value="58.03" data-max="100" data-span="43.09090909090909">
+<rect x="374.36" y="219.00" width="25.006" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="415.45" y="214.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">58.03</text>
+</g>
+<g data-field="series.unity.rows.4.metrics.animation" data-value="76.23" data-max="100" data-span="43.09090909090909">
+<rect x="425.45" y="219.00" width="32.848" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="466.55" y="214.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">76.23</text>
+</g>
+<g data-field="series.unity.rows.4.metrics.editor" data-value="70.89" data-max="100" data-span="43.09090909090909">
+<rect x="476.55" y="219.00" width="30.547" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="517.64" y="214.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">70.89</text>
+</g>
+<g data-field="series.unity.rows.4.metrics.scene" data-value="37.29" data-max="100" data-span="43.09090909090909">
+<rect x="527.64" y="219.00" width="16.069" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="568.73" y="214.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">37.29</text>
+</g>
+<g data-field="series.unity.rows.4.metrics.vfx" data-value="79.52" data-max="100" data-span="43.09090909090909">
+<rect x="578.73" y="219.00" width="34.266" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="619.82" y="214.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">79.52</text>
+</g>
+<g data-field="series.unity.rows.4.metrics.physics" data-value="65.25" data-max="100" data-span="43.09090909090909">
+<rect x="629.82" y="219.00" width="28.117" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="670.91" y="214.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">65.25</text>
+</g>
+<g data-field="series.unity.rows.4.metrics.misc" data-value="51.77" data-max="100" data-span="43.09090909090909">
+<rect x="680.91" y="219.00" width="22.308" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="214.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">51.77</text>
+</g>
+<text x="10.00" y="246.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">MiniMax M3</text>
+<g data-field="series.unity.rows.5.metrics.overall" data-value="52.28" data-max="100" data-span="43.09090909090909">
+<rect x="170.00" y="251.00" width="22.528" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="211.09" y="246.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">52.28</text>
+</g>
+<g data-field="series.unity.rows.5.metrics.easy" data-value="77.62" data-max="100" data-span="43.09090909090909">
+<rect x="221.09" y="251.00" width="33.447" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="262.18" y="246.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">77.62</text>
+</g>
+<g data-field="series.unity.rows.5.metrics.medium" data-value="47.55" data-max="100" data-span="43.09090909090909">
+<rect x="272.18" y="251.00" width="20.490" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="313.27" y="246.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">47.55</text>
+</g>
+<g data-field="series.unity.rows.5.metrics.hard" data-value="30.7" data-max="100" data-span="43.09090909090909">
+<rect x="323.27" y="251.00" width="13.229" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="364.36" y="246.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">30.70</text>
+</g>
+<g data-field="series.unity.rows.5.metrics.ui" data-value="59.8" data-max="100" data-span="43.09090909090909">
+<rect x="374.36" y="251.00" width="25.768" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="415.45" y="246.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">59.80</text>
+</g>
+<g data-field="series.unity.rows.5.metrics.animation" data-value="57.14" data-max="100" data-span="43.09090909090909">
+<rect x="425.45" y="251.00" width="24.622" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="466.55" y="246.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">57.14</text>
+</g>
+<g data-field="series.unity.rows.5.metrics.editor" data-value="59.8" data-max="100" data-span="43.09090909090909">
+<rect x="476.55" y="251.00" width="25.768" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="517.64" y="246.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">59.80</text>
+</g>
+<g data-field="series.unity.rows.5.metrics.scene" data-value="38.3" data-max="100" data-span="43.09090909090909">
+<rect x="527.64" y="251.00" width="16.504" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="568.73" y="246.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">38.30</text>
+</g>
+<g data-field="series.unity.rows.5.metrics.vfx" data-value="60.13" data-max="100" data-span="43.09090909090909">
+<rect x="578.73" y="251.00" width="25.911" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="619.82" y="246.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">60.13</text>
+</g>
+<g data-field="series.unity.rows.5.metrics.physics" data-value="58.66" data-max="100" data-span="43.09090909090909">
+<rect x="629.82" y="251.00" width="25.277" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="670.91" y="246.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">58.66</text>
+</g>
+<g data-field="series.unity.rows.5.metrics.misc" data-value="16.44" data-max="100" data-span="43.09090909090909">
+<rect x="680.91" y="251.00" width="7.084" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="246.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">16.44</text>
+</g>
+<text x="10.00" y="278.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GLM 5.2</text>
+<rect x="166.00" y="261.00" width="574.000" height="27.00" fill="#f7f7f4" opacity="1.000"/>
+<g data-field="series.unity.rows.6.metrics.overall" data-value="62.45" data-max="100" data-span="43.09090909090909">
+<rect x="170.00" y="283.00" width="26.910" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="211.09" y="278.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">62.45</text>
+</g>
+<g data-field="series.unity.rows.6.metrics.easy" data-value="84.1" data-max="100" data-span="43.09090909090909">
+<rect x="221.09" y="283.00" width="36.239" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="262.18" y="278.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">84.10</text>
+</g>
+<g data-field="series.unity.rows.6.metrics.medium" data-value="63.35" data-max="100" data-span="43.09090909090909">
+<rect x="272.18" y="283.00" width="27.298" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="313.27" y="278.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">63.35</text>
+</g>
+<g data-field="series.unity.rows.6.metrics.hard" data-value="37.8" data-max="100" data-span="43.09090909090909">
+<rect x="323.27" y="283.00" width="16.288" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="364.36" y="278.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">37.80</text>
+</g>
+<g data-field="series.unity.rows.6.metrics.ui" data-value="63.85" data-max="100" data-span="43.09090909090909">
+<rect x="374.36" y="283.00" width="27.514" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="415.45" y="278.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">63.85</text>
+</g>
+<g data-field="series.unity.rows.6.metrics.animation" data-value="66.11" data-max="100" data-span="43.09090909090909">
+<rect x="425.45" y="283.00" width="28.487" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="466.55" y="278.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">66.11</text>
+</g>
+<g data-field="series.unity.rows.6.metrics.editor" data-value="77.41" data-max="100" data-span="43.09090909090909">
+<rect x="476.55" y="283.00" width="33.357" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="517.64" y="278.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">77.41</text>
+</g>
+<g data-field="series.unity.rows.6.metrics.scene" data-value="42.32" data-max="100" data-span="43.09090909090909">
+<rect x="527.64" y="283.00" width="18.236" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="568.73" y="278.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">42.32</text>
+</g>
+<g data-field="series.unity.rows.6.metrics.vfx" data-value="76.41" data-max="100" data-span="43.09090909090909">
+<rect x="578.73" y="283.00" width="32.926" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="619.82" y="278.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">76.41</text>
+</g>
+<g data-field="series.unity.rows.6.metrics.physics" data-value="70.98" data-max="100" data-span="43.09090909090909">
+<rect x="629.82" y="283.00" width="30.586" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="670.91" y="278.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">70.98</text>
+</g>
+<g data-field="series.unity.rows.6.metrics.misc" data-value="29.17" data-max="100" data-span="43.09090909090909">
+<rect x="680.91" y="283.00" width="12.570" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="278.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">29.17</text>
+</g>
+<text x="10.00" y="310.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Qwen 3.8 Max</text>
+<g data-field="series.unity.rows.7.metrics.overall" data-value="66.68" data-max="100" data-span="43.09090909090909">
+<rect x="170.00" y="315.00" width="28.733" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="211.09" y="310.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">66.68</text>
+</g>
+<g data-field="series.unity.rows.7.metrics.easy" data-value="92.5" data-max="100" data-span="43.09090909090909">
+<rect x="221.09" y="315.00" width="39.859" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="262.18" y="310.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">92.50</text>
+</g>
+<g data-field="series.unity.rows.7.metrics.medium" data-value="59.04" data-max="100" data-span="43.09090909090909">
+<rect x="272.18" y="315.00" width="25.441" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="313.27" y="310.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">59.04</text>
+</g>
+<g data-field="series.unity.rows.7.metrics.hard" data-value="48.26" data-max="100" data-span="43.09090909090909">
+<rect x="323.27" y="315.00" width="20.796" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="364.36" y="310.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">48.26</text>
+</g>
+<g data-field="series.unity.rows.7.metrics.ui" data-value="74.34" data-max="100" data-span="43.09090909090909">
+<rect x="374.36" y="315.00" width="32.034" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="415.45" y="310.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">74.34</text>
+</g>
+<g data-field="series.unity.rows.7.metrics.animation" data-value="66.4" data-max="100" data-span="43.09090909090909">
+<rect x="425.45" y="315.00" width="28.612" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="466.55" y="310.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">66.40</text>
+</g>
+<g data-field="series.unity.rows.7.metrics.editor" data-value="78.41" data-max="100" data-span="43.09090909090909">
+<rect x="476.55" y="315.00" width="33.788" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="517.64" y="310.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">78.41</text>
+</g>
+<g data-field="series.unity.rows.7.metrics.scene" data-value="52.1" data-max="100" data-span="43.09090909090909">
+<rect x="527.64" y="315.00" width="22.450" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="568.73" y="310.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">52.10</text>
+</g>
+<g data-field="series.unity.rows.7.metrics.vfx" data-value="77.06" data-max="100" data-span="43.09090909090909">
+<rect x="578.73" y="315.00" width="33.206" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="619.82" y="310.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">77.06</text>
+</g>
+<g data-field="series.unity.rows.7.metrics.physics" data-value="67.24" data-max="100" data-span="43.09090909090909">
+<rect x="629.82" y="315.00" width="28.974" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="670.91" y="310.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">67.24</text>
+</g>
+<g data-field="series.unity.rows.7.metrics.misc" data-value="50.71" data-max="100" data-span="43.09090909090909">
+<rect x="680.91" y="315.00" width="21.851" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="310.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">50.71</text>
+</g>
+<text x="10.00" y="342.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Grok 4.6</text>
+<rect x="166.00" y="325.00" width="574.000" height="27.00" fill="#f7f7f4" opacity="1.000"/>
+<g data-field="series.unity.rows.8.metrics.overall" data-value="63.9" data-max="100" data-span="43.09090909090909">
+<rect x="170.00" y="347.00" width="27.535" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="211.09" y="342.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">63.90</text>
+</g>
+<g data-field="series.unity.rows.8.metrics.easy" data-value="94.63" data-max="100" data-span="43.09090909090909">
+<rect x="221.09" y="347.00" width="40.777" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="262.18" y="342.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">94.63</text>
+</g>
+<g data-field="series.unity.rows.8.metrics.medium" data-value="58.04" data-max="100" data-span="43.09090909090909">
+<rect x="272.18" y="347.00" width="25.010" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="313.27" y="342.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">58.04</text>
+</g>
+<g data-field="series.unity.rows.8.metrics.hard" data-value="37.89" data-max="100" data-span="43.09090909090909">
+<rect x="323.27" y="347.00" width="16.327" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="364.36" y="342.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">37.89</text>
+</g>
+<g data-field="series.unity.rows.8.metrics.ui" data-value="60.81" data-max="100" data-span="43.09090909090909">
+<rect x="374.36" y="347.00" width="26.204" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="415.45" y="342.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">60.81</text>
+</g>
+<g data-field="series.unity.rows.8.metrics.animation" data-value="62.56" data-max="100" data-span="43.09090909090909">
+<rect x="425.45" y="347.00" width="26.958" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="466.55" y="342.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">62.56</text>
+</g>
+<g data-field="series.unity.rows.8.metrics.editor" data-value="79.53" data-max="100" data-span="43.09090909090909">
+<rect x="476.55" y="347.00" width="34.270" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="517.64" y="342.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">79.53</text>
+</g>
+<g data-field="series.unity.rows.8.metrics.scene" data-value="45.82" data-max="100" data-span="43.09090909090909">
+<rect x="527.64" y="347.00" width="19.744" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="568.73" y="342.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">45.82</text>
+</g>
+<g data-field="series.unity.rows.8.metrics.vfx" data-value="81.43" data-max="100" data-span="43.09090909090909">
+<rect x="578.73" y="347.00" width="35.089" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="619.82" y="342.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">81.43</text>
+</g>
+<g data-field="series.unity.rows.8.metrics.physics" data-value="64.85" data-max="100" data-span="43.09090909090909">
+<rect x="629.82" y="347.00" width="27.944" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="670.91" y="342.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">64.85</text>
+</g>
+<g data-field="series.unity.rows.8.metrics.misc" data-value="62.14" data-max="100" data-span="43.09090909090909">
+<rect x="680.91" y="347.00" width="26.777" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="342.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">62.14</text>
+</g>
+<text x="10.00" y="374.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Hunyuan 3</text>
+<g data-field="series.unity.rows.9.metrics.overall" data-value="51.04" data-max="100" data-span="43.09090909090909">
+<rect x="170.00" y="379.00" width="21.994" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="211.09" y="374.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">51.04</text>
+</g>
+<g data-field="series.unity.rows.9.metrics.easy" data-value="76.89" data-max="100" data-span="43.09090909090909">
+<rect x="221.09" y="379.00" width="33.133" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="262.18" y="374.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">76.89</text>
+</g>
+<g data-field="series.unity.rows.9.metrics.medium" data-value="51.33" data-max="100" data-span="43.09090909090909">
+<rect x="272.18" y="379.00" width="22.119" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="313.27" y="374.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">51.33</text>
+</g>
+<g data-field="series.unity.rows.9.metrics.hard" data-value="22.56" data-max="100" data-span="43.09090909090909">
+<rect x="323.27" y="379.00" width="9.721" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="364.36" y="374.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">22.56</text>
+</g>
+<g data-field="series.unity.rows.9.metrics.ui" data-value="42.15" data-max="100" data-span="43.09090909090909">
+<rect x="374.36" y="379.00" width="18.163" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="415.45" y="374.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">42.15</text>
+</g>
+<g data-field="series.unity.rows.9.metrics.animation" data-value="53.94" data-max="100" data-span="43.09090909090909">
+<rect x="425.45" y="379.00" width="23.243" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="466.55" y="374.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">53.94</text>
+</g>
+<g data-field="series.unity.rows.9.metrics.editor" data-value="66.86" data-max="100" data-span="43.09090909090909">
+<rect x="476.55" y="379.00" width="28.811" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="517.64" y="374.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">66.86</text>
+</g>
+<g data-field="series.unity.rows.9.metrics.scene" data-value="33.03" data-max="100" data-span="43.09090909090909">
+<rect x="527.64" y="379.00" width="14.233" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="568.73" y="374.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">33.03</text>
+</g>
+<g data-field="series.unity.rows.9.metrics.vfx" data-value="66.26" data-max="100" data-span="43.09090909090909">
+<rect x="578.73" y="379.00" width="28.552" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="619.82" y="374.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">66.26</text>
+</g>
+<g data-field="series.unity.rows.9.metrics.physics" data-value="53.15" data-max="100" data-span="43.09090909090909">
+<rect x="629.82" y="379.00" width="22.903" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="670.91" y="374.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">53.15</text>
+</g>
+<g data-field="series.unity.rows.9.metrics.misc" data-value="53.48" data-max="100" data-span="43.09090909090909">
+<rect x="680.91" y="379.00" width="23.045" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="374.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">53.48</text>
+</g>
+<text x="10.00" y="406.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Seed 2.1 Pro</text>
+<rect x="166.00" y="389.00" width="574.000" height="27.00" fill="#f7f7f4" opacity="1.000"/>
+<g data-field="series.unity.rows.10.metrics.overall" data-value="24.41" data-max="100" data-span="43.09090909090909">
+<rect x="170.00" y="411.00" width="10.518" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="211.09" y="406.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">24.41</text>
+</g>
+<g data-field="series.unity.rows.10.metrics.easy" data-value="40.71" data-max="100" data-span="43.09090909090909">
+<rect x="221.09" y="411.00" width="17.542" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="262.18" y="406.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">40.71</text>
+</g>
+<g data-field="series.unity.rows.10.metrics.medium" data-value="22.58" data-max="100" data-span="43.09090909090909">
+<rect x="272.18" y="411.00" width="9.730" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="313.27" y="406.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">22.58</text>
+</g>
+<g data-field="series.unity.rows.10.metrics.hard" data-value="9.0" data-max="100" data-span="43.09090909090909">
+<rect x="323.27" y="411.00" width="3.878" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="364.36" y="406.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">9.00</text>
+</g>
+<g data-field="series.unity.rows.10.metrics.ui" data-value="18.3" data-max="100" data-span="43.09090909090909">
+<rect x="374.36" y="411.00" width="7.886" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="415.45" y="406.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">18.30</text>
+</g>
+<g data-field="series.unity.rows.10.metrics.animation" data-value="27.92" data-max="100" data-span="43.09090909090909">
+<rect x="425.45" y="411.00" width="12.031" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="466.55" y="406.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">27.92</text>
+</g>
+<g data-field="series.unity.rows.10.metrics.editor" data-value="27.51" data-max="100" data-span="43.09090909090909">
+<rect x="476.55" y="411.00" width="11.854" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="517.64" y="406.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">27.51</text>
+</g>
+<g data-field="series.unity.rows.10.metrics.scene" data-value="5.63" data-max="100" data-span="43.09090909090909">
+<rect x="527.64" y="411.00" width="2.426" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="568.73" y="406.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">5.63</text>
+</g>
+<g data-field="series.unity.rows.10.metrics.vfx" data-value="38.8" data-max="100" data-span="43.09090909090909">
+<rect x="578.73" y="411.00" width="16.719" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="619.82" y="406.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">38.80</text>
+</g>
+<g data-field="series.unity.rows.10.metrics.physics" data-value="45.86" data-max="100" data-span="43.09090909090909">
+<rect x="629.82" y="411.00" width="19.761" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="670.91" y="406.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">45.86</text>
+</g>
+<g data-field="series.unity.rows.10.metrics.misc" data-value="0.0" data-max="100" data-span="43.09090909090909">
+<rect x="680.91" y="411.00" width="0.000" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="406.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.00</text>
+</g>
+<rect x="0.00" y="421.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="438.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">Anomaly OpenCode</text>
+<text x="10.00" y="469.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Kimi K3</text>
+<g data-field="series.unity.rows.11.metrics.overall" data-value="61.96" data-max="100" data-span="43.09090909090909">
+<rect x="170.00" y="474.00" width="26.699" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="211.09" y="469.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">61.96</text>
+</g>
+<g data-field="series.unity.rows.11.metrics.easy" data-value="84.63" data-max="100" data-span="43.09090909090909">
+<rect x="221.09" y="474.00" width="36.468" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="262.18" y="469.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">84.63</text>
+</g>
+<g data-field="series.unity.rows.11.metrics.medium" data-value="67.66" data-max="100" data-span="43.09090909090909">
+<rect x="272.18" y="474.00" width="29.155" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="313.27" y="469.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">67.66</text>
+</g>
+<g data-field="series.unity.rows.11.metrics.hard" data-value="30.13" data-max="100" data-span="43.09090909090909">
+<rect x="323.27" y="474.00" width="12.983" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="364.36" y="469.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">30.13</text>
+</g>
+<g data-field="series.unity.rows.11.metrics.ui" data-value="48.69" data-max="100" data-span="43.09090909090909">
+<rect x="374.36" y="474.00" width="20.981" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="415.45" y="469.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">48.69</text>
+</g>
+<g data-field="series.unity.rows.11.metrics.animation" data-value="62.83" data-max="100" data-span="43.09090909090909">
+<rect x="425.45" y="474.00" width="27.074" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="466.55" y="469.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">62.83</text>
+</g>
+<g data-field="series.unity.rows.11.metrics.editor" data-value="59.68" data-max="100" data-span="43.09090909090909">
+<rect x="476.55" y="474.00" width="25.717" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="517.64" y="469.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">59.68</text>
+</g>
+<g data-field="series.unity.rows.11.metrics.scene" data-value="56.35" data-max="100" data-span="43.09090909090909">
+<rect x="527.64" y="474.00" width="24.282" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="568.73" y="469.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">56.35</text>
+</g>
+<g data-field="series.unity.rows.11.metrics.vfx" data-value="79.36" data-max="100" data-span="43.09090909090909">
+<rect x="578.73" y="474.00" width="34.197" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="619.82" y="469.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">79.36</text>
+</g>
+<g data-field="series.unity.rows.11.metrics.physics" data-value="65.71" data-max="100" data-span="43.09090909090909">
+<rect x="629.82" y="474.00" width="28.315" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="670.91" y="469.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">65.71</text>
+</g>
+<g data-field="series.unity.rows.11.metrics.misc" data-value="58.8" data-max="100" data-span="43.09090909090909">
+<rect x="680.91" y="474.00" width="25.337" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="469.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">58.80</text>
+</g>
+<text x="10.00" y="501.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GPT 5.6 Sol</text>
+<rect x="166.00" y="484.00" width="574.000" height="27.00" fill="#f7f7f4" opacity="1.000"/>
+<g data-field="series.unity.rows.12.metrics.overall" data-value="61.29" data-max="100" data-span="43.09090909090909">
+<rect x="170.00" y="506.00" width="26.410" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="211.09" y="501.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">61.29</text>
+</g>
+<g data-field="series.unity.rows.12.metrics.easy" data-value="82.27" data-max="100" data-span="43.09090909090909">
+<rect x="221.09" y="506.00" width="35.451" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="262.18" y="501.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">82.27</text>
+</g>
+<g data-field="series.unity.rows.12.metrics.medium" data-value="59.96" data-max="100" data-span="43.09090909090909">
+<rect x="272.18" y="506.00" width="25.837" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="313.27" y="501.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">59.96</text>
+</g>
+<g data-field="series.unity.rows.12.metrics.hard" data-value="40.16" data-max="100" data-span="43.09090909090909">
+<rect x="323.27" y="506.00" width="17.305" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="364.36" y="501.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">40.16</text>
+</g>
+<g data-field="series.unity.rows.12.metrics.ui" data-value="49.46" data-max="100" data-span="43.09090909090909">
+<rect x="374.36" y="506.00" width="21.313" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="415.45" y="501.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">49.46</text>
+</g>
+<g data-field="series.unity.rows.12.metrics.animation" data-value="67.2" data-max="100" data-span="43.09090909090909">
+<rect x="425.45" y="506.00" width="28.957" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="466.55" y="501.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">67.20</text>
+</g>
+<g data-field="series.unity.rows.12.metrics.editor" data-value="75.0" data-max="100" data-span="43.09090909090909">
+<rect x="476.55" y="506.00" width="32.318" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="517.64" y="501.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">75.00</text>
+</g>
+<g data-field="series.unity.rows.12.metrics.scene" data-value="50.26" data-max="100" data-span="43.09090909090909">
+<rect x="527.64" y="506.00" width="21.657" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="568.73" y="501.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">50.26</text>
+</g>
+<g data-field="series.unity.rows.12.metrics.vfx" data-value="71.74" data-max="100" data-span="43.09090909090909">
+<rect x="578.73" y="506.00" width="30.913" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="619.82" y="501.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">71.74</text>
+</g>
+<g data-field="series.unity.rows.12.metrics.physics" data-value="60.24" data-max="100" data-span="43.09090909090909">
+<rect x="629.82" y="506.00" width="25.958" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="670.91" y="501.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">60.24</text>
+</g>
+<g data-field="series.unity.rows.12.metrics.misc" data-value="54.73" data-max="100" data-span="43.09090909090909">
+<rect x="680.91" y="506.00" width="23.584" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="501.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">54.73</text>
+</g>
+<text x="10.00" y="533.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GLM 5.2</text>
+<g data-field="series.unity.rows.13.metrics.overall" data-value="51.95" data-max="100" data-span="43.09090909090909">
+<rect x="170.00" y="538.00" width="22.386" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="211.09" y="533.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">51.95</text>
+</g>
+<g data-field="series.unity.rows.13.metrics.easy" data-value="82.42" data-max="100" data-span="43.09090909090909">
+<rect x="221.09" y="538.00" width="35.516" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="262.18" y="533.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">82.42</text>
+</g>
+<g data-field="series.unity.rows.13.metrics.medium" data-value="45.48" data-max="100" data-span="43.09090909090909">
+<rect x="272.18" y="538.00" width="19.598" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="313.27" y="533.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">45.48</text>
+</g>
+<g data-field="series.unity.rows.13.metrics.hard" data-value="27.0" data-max="100" data-span="43.09090909090909">
+<rect x="323.27" y="538.00" width="11.635" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="364.36" y="533.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">27.00</text>
+</g>
+<g data-field="series.unity.rows.13.metrics.ui" data-value="50.86" data-max="100" data-span="43.09090909090909">
+<rect x="374.36" y="538.00" width="21.916" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="415.45" y="533.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">50.86</text>
+</g>
+<g data-field="series.unity.rows.13.metrics.animation" data-value="49.12" data-max="100" data-span="43.09090909090909">
+<rect x="425.45" y="538.00" width="21.166" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="466.55" y="533.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">49.12</text>
+</g>
+<g data-field="series.unity.rows.13.metrics.editor" data-value="65.76" data-max="100" data-span="43.09090909090909">
+<rect x="476.55" y="538.00" width="28.337" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="517.64" y="533.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">65.76</text>
+</g>
+<g data-field="series.unity.rows.13.metrics.scene" data-value="36.52" data-max="100" data-span="43.09090909090909">
+<rect x="527.64" y="538.00" width="15.737" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="568.73" y="533.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">36.52</text>
+</g>
+<g data-field="series.unity.rows.13.metrics.vfx" data-value="61.01" data-max="100" data-span="43.09090909090909">
+<rect x="578.73" y="538.00" width="26.290" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="619.82" y="533.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">61.01</text>
+</g>
+<g data-field="series.unity.rows.13.metrics.physics" data-value="58.06" data-max="100" data-span="43.09090909090909">
+<rect x="629.82" y="538.00" width="25.019" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="670.91" y="533.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">58.06</text>
+</g>
+<g data-field="series.unity.rows.13.metrics.misc" data-value="55.1" data-max="100" data-span="43.09090909090909">
+<rect x="680.91" y="538.00" width="23.743" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="533.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">55.10</text>
+</g>
+<text x="10.00" y="565.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">DeepSeek V4 Flash</text>
+<rect x="166.00" y="548.00" width="574.000" height="27.00" fill="#f7f7f4" opacity="1.000"/>
+<g data-field="series.unity.rows.14.metrics.overall" data-value="38.71" data-max="100" data-span="43.09090909090909">
+<rect x="170.00" y="570.00" width="16.680" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="211.09" y="565.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">38.71</text>
+</g>
+<g data-field="series.unity.rows.14.metrics.easy" data-value="61.15" data-max="100" data-span="43.09090909090909">
+<rect x="221.09" y="570.00" width="26.350" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="262.18" y="565.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">61.15</text>
+</g>
+<g data-field="series.unity.rows.14.metrics.medium" data-value="31.92" data-max="100" data-span="43.09090909090909">
+<rect x="272.18" y="570.00" width="13.755" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="313.27" y="565.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">31.92</text>
+</g>
+<g data-field="series.unity.rows.14.metrics.hard" data-value="22.9" data-max="100" data-span="43.09090909090909">
+<rect x="323.27" y="570.00" width="9.868" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="364.36" y="565.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">22.90</text>
+</g>
+<g data-field="series.unity.rows.14.metrics.ui" data-value="36.93" data-max="100" data-span="43.09090909090909">
+<rect x="374.36" y="570.00" width="15.913" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="415.45" y="565.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">36.93</text>
+</g>
+<g data-field="series.unity.rows.14.metrics.animation" data-value="23.56" data-max="100" data-span="43.09090909090909">
+<rect x="425.45" y="570.00" width="10.152" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="466.55" y="565.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">23.56</text>
+</g>
+<g data-field="series.unity.rows.14.metrics.editor" data-value="50.38" data-max="100" data-span="43.09090909090909">
+<rect x="476.55" y="570.00" width="21.709" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="517.64" y="565.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">50.38</text>
+</g>
+<g data-field="series.unity.rows.14.metrics.scene" data-value="29.54" data-max="100" data-span="43.09090909090909">
+<rect x="527.64" y="570.00" width="12.729" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="568.73" y="565.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">29.54</text>
+</g>
+<g data-field="series.unity.rows.14.metrics.vfx" data-value="46.33" data-max="100" data-span="43.09090909090909">
+<rect x="578.73" y="570.00" width="19.964" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="619.82" y="565.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">46.33</text>
+</g>
+<g data-field="series.unity.rows.14.metrics.physics" data-value="49.93" data-max="100" data-span="43.09090909090909">
+<rect x="629.82" y="570.00" width="21.515" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="670.91" y="565.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">49.93</text>
+</g>
+<g data-field="series.unity.rows.14.metrics.misc" data-value="48.43" data-max="100" data-span="43.09090909090909">
+<rect x="680.91" y="570.00" width="20.869" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="565.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">48.43</text>
+</g>
+<rect x="0.00" y="580.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="597.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">OpenAI Codex</text>
+<text x="10.00" y="628.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GPT 5.6 Sol</text>
+<g data-field="series.unity.rows.15.metrics.overall" data-value="72.49" data-max="100" data-span="43.09090909090909">
+<rect x="170.00" y="633.00" width="31.237" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="211.09" y="628.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">72.49</text>
+</g>
+<g data-field="series.unity.rows.15.metrics.easy" data-value="90.25" data-max="100" data-span="43.09090909090909">
+<rect x="221.09" y="633.00" width="38.890" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="262.18" y="628.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">90.25</text>
+</g>
+<g data-field="series.unity.rows.15.metrics.medium" data-value="66.97" data-max="100" data-span="43.09090909090909">
+<rect x="272.18" y="633.00" width="28.858" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="313.27" y="628.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">66.97</text>
+</g>
+<g data-field="series.unity.rows.15.metrics.hard" data-value="60.13" data-max="100" data-span="43.09090909090909">
+<rect x="323.27" y="633.00" width="25.911" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="364.36" y="628.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">60.13</text>
+</g>
+<g data-field="series.unity.rows.15.metrics.ui" data-value="65.8" data-max="100" data-span="43.09090909090909">
+<rect x="374.36" y="633.00" width="28.354" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="415.45" y="628.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">65.80</text>
+</g>
+<g data-field="series.unity.rows.15.metrics.animation" data-value="74.65" data-max="100" data-span="43.09090909090909">
+<rect x="425.45" y="633.00" width="32.167" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="466.55" y="628.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">74.65</text>
+</g>
+<g data-field="series.unity.rows.15.metrics.editor" data-value="72.57" data-max="100" data-span="43.09090909090909">
+<rect x="476.55" y="633.00" width="31.271" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="517.64" y="628.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">72.57</text>
+</g>
+<g data-field="series.unity.rows.15.metrics.scene" data-value="61.69" data-max="100" data-span="43.09090909090909">
+<rect x="527.64" y="633.00" width="26.583" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="568.73" y="628.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">61.69</text>
+</g>
+<g data-field="series.unity.rows.15.metrics.vfx" data-value="90.04" data-max="100" data-span="43.09090909090909">
+<rect x="578.73" y="633.00" width="38.799" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="619.82" y="628.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">90.04</text>
+</g>
+<g data-field="series.unity.rows.15.metrics.physics" data-value="78.74" data-max="100" data-span="43.09090909090909">
+<rect x="629.82" y="633.00" width="33.930" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="670.91" y="628.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">78.74</text>
+</g>
+<g data-field="series.unity.rows.15.metrics.misc" data-value="58.8" data-max="100" data-span="43.09090909090909">
+<rect x="680.91" y="633.00" width="25.337" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="628.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">58.80</text>
+</g>
+<text x="10.00" y="660.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GPT 5.6 Terra</text>
+<rect x="166.00" y="643.00" width="574.000" height="27.00" fill="#f7f7f4" opacity="1.000"/>
+<g data-field="series.unity.rows.16.metrics.overall" data-value="68.02" data-max="100" data-span="43.09090909090909">
+<rect x="170.00" y="665.00" width="29.310" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="211.09" y="660.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">68.02</text>
+</g>
+<g data-field="series.unity.rows.16.metrics.easy" data-value="90.62" data-max="100" data-span="43.09090909090909">
+<rect x="221.09" y="665.00" width="39.049" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="262.18" y="660.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">90.62</text>
+</g>
+<g data-field="series.unity.rows.16.metrics.medium" data-value="65.41" data-max="100" data-span="43.09090909090909">
+<rect x="272.18" y="665.00" width="28.186" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="313.27" y="660.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">65.41</text>
+</g>
+<g data-field="series.unity.rows.16.metrics.hard" data-value="46.75" data-max="100" data-span="43.09090909090909">
+<rect x="323.27" y="665.00" width="20.145" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="364.36" y="660.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">46.75</text>
+</g>
+<g data-field="series.unity.rows.16.metrics.ui" data-value="72.85" data-max="100" data-span="43.09090909090909">
+<rect x="374.36" y="665.00" width="31.392" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="415.45" y="660.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">72.85</text>
+</g>
+<g data-field="series.unity.rows.16.metrics.animation" data-value="76.41" data-max="100" data-span="43.09090909090909">
+<rect x="425.45" y="665.00" width="32.926" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="466.55" y="660.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">76.41</text>
+</g>
+<g data-field="series.unity.rows.16.metrics.editor" data-value="83.17" data-max="100" data-span="43.09090909090909">
+<rect x="476.55" y="665.00" width="35.839" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="517.64" y="660.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">83.17</text>
+</g>
+<g data-field="series.unity.rows.16.metrics.scene" data-value="49.79" data-max="100" data-span="43.09090909090909">
+<rect x="527.64" y="665.00" width="21.455" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="568.73" y="660.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">49.79</text>
+</g>
+<g data-field="series.unity.rows.16.metrics.vfx" data-value="76.51" data-max="100" data-span="43.09090909090909">
+<rect x="578.73" y="665.00" width="32.969" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="619.82" y="660.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">76.51</text>
+</g>
+<g data-field="series.unity.rows.16.metrics.physics" data-value="65.52" data-max="100" data-span="43.09090909090909">
+<rect x="629.82" y="665.00" width="28.233" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="670.91" y="660.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">65.52</text>
+</g>
+<g data-field="series.unity.rows.16.metrics.misc" data-value="55.01" data-max="100" data-span="43.09090909090909">
+<rect x="680.91" y="665.00" width="23.704" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="660.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">55.01</text>
+</g>
+<text x="10.00" y="692.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GPT 5.6 Luna</text>
+<g data-field="series.unity.rows.17.metrics.overall" data-value="66.38" data-max="100" data-span="43.09090909090909">
+<rect x="170.00" y="697.00" width="28.604" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="211.09" y="692.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">66.38</text>
+</g>
+<g data-field="series.unity.rows.17.metrics.easy" data-value="88.54" data-max="100" data-span="43.09090909090909">
+<rect x="221.09" y="697.00" width="38.153" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="262.18" y="692.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">88.54</text>
+</g>
+<g data-field="series.unity.rows.17.metrics.medium" data-value="65.95" data-max="100" data-span="43.09090909090909">
+<rect x="272.18" y="697.00" width="28.418" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="313.27" y="692.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">65.95</text>
+</g>
+<g data-field="series.unity.rows.17.metrics.hard" data-value="42.85" data-max="100" data-span="43.09090909090909">
+<rect x="323.27" y="697.00" width="18.464" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="364.36" y="692.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">42.85</text>
+</g>
+<g data-field="series.unity.rows.17.metrics.ui" data-value="60.28" data-max="100" data-span="43.09090909090909">
+<rect x="374.36" y="697.00" width="25.975" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="415.45" y="692.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">60.28</text>
+</g>
+<g data-field="series.unity.rows.17.metrics.animation" data-value="77.38" data-max="100" data-span="43.09090909090909">
+<rect x="425.45" y="697.00" width="33.344" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="466.55" y="692.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">77.38</text>
+</g>
+<g data-field="series.unity.rows.17.metrics.editor" data-value="85.05" data-max="100" data-span="43.09090909090909">
+<rect x="476.55" y="697.00" width="36.649" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="517.64" y="692.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">85.05</text>
+</g>
+<g data-field="series.unity.rows.17.metrics.scene" data-value="47.19" data-max="100" data-span="43.09090909090909">
+<rect x="527.64" y="697.00" width="20.335" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="568.73" y="692.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">47.19</text>
+</g>
+<g data-field="series.unity.rows.17.metrics.vfx" data-value="74.22" data-max="100" data-span="43.09090909090909">
+<rect x="578.73" y="697.00" width="31.982" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="619.82" y="692.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">74.22</text>
+</g>
+<g data-field="series.unity.rows.17.metrics.physics" data-value="67.5" data-max="100" data-span="43.09090909090909">
+<rect x="629.82" y="697.00" width="29.086" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="670.91" y="692.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">67.50</text>
+</g>
+<g data-field="series.unity.rows.17.metrics.misc" data-value="58.43" data-max="100" data-span="43.09090909090909">
+<rect x="680.91" y="697.00" width="25.178" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="692.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">58.43</text>
+</g>
+<text x="10.00" y="724.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GPT 5.5</text>
+<rect x="166.00" y="707.00" width="574.000" height="27.00" fill="#f7f7f4" opacity="1.000"/>
+<g data-field="series.unity.rows.18.metrics.overall" data-value="66.17" data-max="100" data-span="43.09090909090909">
+<rect x="170.00" y="729.00" width="28.513" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="211.09" y="724.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">66.17</text>
+</g>
+<g data-field="series.unity.rows.18.metrics.easy" data-value="91.21" data-max="100" data-span="43.09090909090909">
+<rect x="221.09" y="729.00" width="39.303" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="262.18" y="724.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">91.21</text>
+</g>
+<g data-field="series.unity.rows.18.metrics.medium" data-value="63.01" data-max="100" data-span="43.09090909090909">
+<rect x="272.18" y="729.00" width="27.152" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="313.27" y="724.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">63.01</text>
+</g>
+<g data-field="series.unity.rows.18.metrics.hard" data-value="42.94" data-max="100" data-span="43.09090909090909">
+<rect x="323.27" y="729.00" width="18.503" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="364.36" y="724.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">42.94</text>
+</g>
+<g data-field="series.unity.rows.18.metrics.ui" data-value="67.72" data-max="100" data-span="43.09090909090909">
+<rect x="374.36" y="729.00" width="29.181" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="415.45" y="724.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">67.72</text>
+</g>
+<g data-field="series.unity.rows.18.metrics.animation" data-value="76.05" data-max="100" data-span="43.09090909090909">
+<rect x="425.45" y="729.00" width="32.771" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="466.55" y="724.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">76.05</text>
+</g>
+<g data-field="series.unity.rows.18.metrics.editor" data-value="76.61" data-max="100" data-span="43.09090909090909">
+<rect x="476.55" y="729.00" width="33.012" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="517.64" y="724.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">76.61</text>
+</g>
+<g data-field="series.unity.rows.18.metrics.scene" data-value="48.3" data-max="100" data-span="43.09090909090909">
+<rect x="527.64" y="729.00" width="20.813" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="568.73" y="724.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">48.30</text>
+</g>
+<g data-field="series.unity.rows.18.metrics.vfx" data-value="78.34" data-max="100" data-span="43.09090909090909">
+<rect x="578.73" y="729.00" width="33.757" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="619.82" y="724.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">78.34</text>
+</g>
+<g data-field="series.unity.rows.18.metrics.physics" data-value="64.18" data-max="100" data-span="43.09090909090909">
+<rect x="629.82" y="729.00" width="27.656" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="670.91" y="724.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">64.18</text>
+</g>
+<g data-field="series.unity.rows.18.metrics.misc" data-value="55.58" data-max="100" data-span="43.09090909090909">
+<rect x="680.91" y="729.00" width="23.950" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="724.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">55.58</text>
+</g>
+<rect x="0.00" y="739.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="756.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">Anthropic Claude Code</text>
+<text x="10.00" y="787.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Claude Opus 5</text>
+<g data-field="series.unity.rows.19.metrics.overall" data-value="71.75" data-max="100" data-span="43.09090909090909">
+<rect x="170.00" y="792.00" width="30.918" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="211.09" y="787.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">71.75</text>
+</g>
+<g data-field="series.unity.rows.19.metrics.easy" data-value="85.06" data-max="100" data-span="43.09090909090909">
+<rect x="221.09" y="792.00" width="36.653" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="262.18" y="787.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">85.06</text>
+</g>
+<g data-field="series.unity.rows.19.metrics.medium" data-value="74.34" data-max="100" data-span="43.09090909090909">
+<rect x="272.18" y="792.00" width="32.034" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="313.27" y="787.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">74.34</text>
+</g>
+<g data-field="series.unity.rows.19.metrics.hard" data-value="54.02" data-max="100" data-span="43.09090909090909">
+<rect x="323.27" y="792.00" width="23.278" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="364.36" y="787.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">54.02</text>
+</g>
+<g data-field="series.unity.rows.19.metrics.ui" data-value="71.07" data-max="100" data-span="43.09090909090909">
+<rect x="374.36" y="792.00" width="30.625" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="415.45" y="787.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">71.07</text>
+</g>
+<g data-field="series.unity.rows.19.metrics.animation" data-value="69.69" data-max="100" data-span="43.09090909090909">
+<rect x="425.45" y="792.00" width="30.030" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="466.55" y="787.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">69.69</text>
+</g>
+<g data-field="series.unity.rows.19.metrics.editor" data-value="73.48" data-max="100" data-span="43.09090909090909">
+<rect x="476.55" y="792.00" width="31.663" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="517.64" y="787.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">73.48</text>
+</g>
+<g data-field="series.unity.rows.19.metrics.scene" data-value="67.11" data-max="100" data-span="43.09090909090909">
+<rect x="527.64" y="792.00" width="28.918" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="568.73" y="787.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">67.11</text>
+</g>
+<g data-field="series.unity.rows.19.metrics.vfx" data-value="80.35" data-max="100" data-span="43.09090909090909">
+<rect x="578.73" y="792.00" width="34.624" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="619.82" y="787.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">80.35</text>
+</g>
+<g data-field="series.unity.rows.19.metrics.physics" data-value="74.06" data-max="100" data-span="43.09090909090909">
+<rect x="629.82" y="792.00" width="31.913" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="670.91" y="787.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">74.06</text>
+</g>
+<g data-field="series.unity.rows.19.metrics.misc" data-value="62.22" data-max="100" data-span="43.09090909090909">
+<rect x="680.91" y="792.00" width="26.811" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="787.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">62.22</text>
+</g>
+<text x="10.00" y="819.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Claude Sonnet 5</text>
+<rect x="166.00" y="802.00" width="574.000" height="27.00" fill="#f7f7f4" opacity="1.000"/>
+<g data-field="series.unity.rows.20.metrics.overall" data-value="54.0" data-max="100" data-span="43.09090909090909">
+<rect x="170.00" y="824.00" width="23.269" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="211.09" y="819.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">54.00</text>
+</g>
+<g data-field="series.unity.rows.20.metrics.easy" data-value="79.56" data-max="100" data-span="43.09090909090909">
+<rect x="221.09" y="824.00" width="34.283" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="262.18" y="819.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">79.56</text>
+</g>
+<g data-field="series.unity.rows.20.metrics.medium" data-value="49.84" data-max="100" data-span="43.09090909090909">
+<rect x="272.18" y="824.00" width="21.477" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="313.27" y="819.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">49.84</text>
+</g>
+<g data-field="series.unity.rows.20.metrics.hard" data-value="31.47" data-max="100" data-span="43.09090909090909">
+<rect x="323.27" y="824.00" width="13.561" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="364.36" y="819.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">31.47</text>
+</g>
+<g data-field="series.unity.rows.20.metrics.ui" data-value="47.86" data-max="100" data-span="43.09090909090909">
+<rect x="374.36" y="824.00" width="20.623" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="415.45" y="819.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">47.86</text>
+</g>
+<g data-field="series.unity.rows.20.metrics.animation" data-value="57.0" data-max="100" data-span="43.09090909090909">
+<rect x="425.45" y="824.00" width="24.562" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="466.55" y="819.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">57.00</text>
+</g>
+<g data-field="series.unity.rows.20.metrics.editor" data-value="55.76" data-max="100" data-span="43.09090909090909">
+<rect x="476.55" y="824.00" width="24.027" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="517.64" y="819.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">55.76</text>
+</g>
+<g data-field="series.unity.rows.20.metrics.scene" data-value="46.98" data-max="100" data-span="43.09090909090909">
+<rect x="527.64" y="824.00" width="20.244" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="568.73" y="819.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">46.98</text>
+</g>
+<g data-field="series.unity.rows.20.metrics.vfx" data-value="62.95" data-max="100" data-span="43.09090909090909">
+<rect x="578.73" y="824.00" width="27.126" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="619.82" y="819.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">62.95</text>
+</g>
+<g data-field="series.unity.rows.20.metrics.physics" data-value="56.07" data-max="100" data-span="43.09090909090909">
+<rect x="629.82" y="824.00" width="24.161" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="670.91" y="819.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">56.07</text>
+</g>
+<g data-field="series.unity.rows.20.metrics.misc" data-value="55.1" data-max="100" data-span="43.09090909090909">
+<rect x="680.91" y="824.00" width="23.743" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="819.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">55.10</text>
+</g>
+<rect x="0.00" y="834.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="851.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">SpaceXAI Grok Build</text>
+<text x="10.00" y="882.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Grok 4.6</text>
+<g data-field="series.unity.rows.21.metrics.overall" data-value="70.62" data-max="100" data-span="43.09090909090909">
+<rect x="170.00" y="887.00" width="30.431" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="211.09" y="882.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">70.62</text>
+</g>
+<g data-field="series.unity.rows.21.metrics.easy" data-value="91.56" data-max="100" data-span="43.09090909090909">
+<rect x="221.09" y="887.00" width="39.454" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="262.18" y="882.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">91.56</text>
+</g>
+<g data-field="series.unity.rows.21.metrics.medium" data-value="66.09" data-max="100" data-span="43.09090909090909">
+<rect x="272.18" y="887.00" width="28.479" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="313.27" y="882.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">66.09</text>
+</g>
+<g data-field="series.unity.rows.21.metrics.hard" data-value="53.57" data-max="100" data-span="43.09090909090909">
+<rect x="323.27" y="887.00" width="23.084" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="364.36" y="882.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">53.57</text>
+</g>
+<g data-field="series.unity.rows.21.metrics.ui" data-value="66.11" data-max="100" data-span="43.09090909090909">
+<rect x="374.36" y="887.00" width="28.487" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="415.45" y="882.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">66.11</text>
+</g>
+<g data-field="series.unity.rows.21.metrics.animation" data-value="78.78" data-max="100" data-span="43.09090909090909">
+<rect x="425.45" y="887.00" width="33.947" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="466.55" y="882.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">78.78</text>
+</g>
+<g data-field="series.unity.rows.21.metrics.editor" data-value="67.78" data-max="100" data-span="43.09090909090909">
+<rect x="476.55" y="887.00" width="29.207" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="517.64" y="882.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">67.78</text>
+</g>
+<g data-field="series.unity.rows.21.metrics.scene" data-value="60.53" data-max="100" data-span="43.09090909090909">
+<rect x="527.64" y="887.00" width="26.083" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="568.73" y="882.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">60.53</text>
+</g>
+<g data-field="series.unity.rows.21.metrics.vfx" data-value="83.04" data-max="100" data-span="43.09090909090909">
+<rect x="578.73" y="887.00" width="35.783" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="619.82" y="882.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">83.04</text>
+</g>
+<g data-field="series.unity.rows.21.metrics.physics" data-value="75.36" data-max="100" data-span="43.09090909090909">
+<rect x="629.82" y="887.00" width="32.473" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="670.91" y="882.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">75.36</text>
+</g>
+<g data-field="series.unity.rows.21.metrics.misc" data-value="58.8" data-max="100" data-span="43.09090909090909">
+<rect x="680.91" y="887.00" width="25.337" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="882.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">58.80</text>
+</g>
+<text x="10.00" y="914.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Grok 4.5</text>
+<rect x="166.00" y="897.00" width="574.000" height="27.00" fill="#f7f7f4" opacity="1.000"/>
+<g data-field="series.unity.rows.22.metrics.overall" data-value="71.19" data-max="100" data-span="43.09090909090909">
+<rect x="170.00" y="919.00" width="30.676" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="211.09" y="914.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">71.19</text>
+</g>
+<g data-field="series.unity.rows.22.metrics.easy" data-value="91.49" data-max="100" data-span="43.09090909090909">
+<rect x="221.09" y="919.00" width="39.424" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="262.18" y="914.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">91.49</text>
+</g>
+<g data-field="series.unity.rows.22.metrics.medium" data-value="70.94" data-max="100" data-span="43.09090909090909">
+<rect x="272.18" y="919.00" width="30.569" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="313.27" y="914.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">70.94</text>
+</g>
+<g data-field="series.unity.rows.22.metrics.hard" data-value="49.43" data-max="100" data-span="43.09090909090909">
+<rect x="323.27" y="919.00" width="21.300" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="364.36" y="914.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">49.43</text>
+</g>
+<g data-field="series.unity.rows.22.metrics.ui" data-value="48.87" data-max="100" data-span="43.09090909090909">
+<rect x="374.36" y="919.00" width="21.059" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="415.45" y="914.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">48.87</text>
+</g>
+<g data-field="series.unity.rows.22.metrics.animation" data-value="81.07" data-max="100" data-span="43.09090909090909">
+<rect x="425.45" y="919.00" width="34.934" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="466.55" y="914.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">81.07</text>
+</g>
+<g data-field="series.unity.rows.22.metrics.editor" data-value="80.81" data-max="100" data-span="43.09090909090909">
+<rect x="476.55" y="919.00" width="34.822" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="517.64" y="914.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">80.81</text>
+</g>
+<g data-field="series.unity.rows.22.metrics.scene" data-value="58.08" data-max="100" data-span="43.09090909090909">
+<rect x="527.64" y="919.00" width="25.027" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="568.73" y="914.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">58.08</text>
+</g>
+<g data-field="series.unity.rows.22.metrics.vfx" data-value="79.94" data-max="100" data-span="43.09090909090909">
+<rect x="578.73" y="919.00" width="34.447" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="619.82" y="914.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">79.94</text>
+</g>
+<g data-field="series.unity.rows.22.metrics.physics" data-value="84.6" data-max="100" data-span="43.09090909090909">
+<rect x="629.82" y="919.00" width="36.455" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="670.91" y="914.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">84.60</text>
+</g>
+<g data-field="series.unity.rows.22.metrics.misc" data-value="62.14" data-max="100" data-span="43.09090909090909">
+<rect x="680.91" y="919.00" width="26.777" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="914.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">62.14</text>
+</g>
+<rect x="0.00" y="929.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="946.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">Google Antigravity</text>
+<text x="10.00" y="977.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Gemini 3.1 Pro</text>
+<g data-field="series.unity.rows.23.metrics.overall" data-value="25.24" data-max="100" data-span="43.09090909090909">
+<rect x="170.00" y="982.00" width="10.876" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="211.09" y="977.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">25.24</text>
+</g>
+<g data-field="series.unity.rows.23.metrics.easy" data-value="42.95" data-max="100" data-span="43.09090909090909">
+<rect x="221.09" y="982.00" width="18.508" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="262.18" y="977.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">42.95</text>
+</g>
+<g data-field="series.unity.rows.23.metrics.medium" data-value="26.89" data-max="100" data-span="43.09090909090909">
+<rect x="272.18" y="982.00" width="11.587" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="313.27" y="977.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">26.89</text>
+</g>
+<g data-field="series.unity.rows.23.metrics.hard" data-value="3.9" data-max="100" data-span="43.09090909090909">
+<rect x="323.27" y="982.00" width="1.681" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="364.36" y="977.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">3.90</text>
+</g>
+<g data-field="series.unity.rows.23.metrics.ui" data-value="18.69" data-max="100" data-span="43.09090909090909">
+<rect x="374.36" y="982.00" width="8.054" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="415.45" y="977.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">18.69</text>
+</g>
+<g data-field="series.unity.rows.23.metrics.animation" data-value="20.89" data-max="100" data-span="43.09090909090909">
+<rect x="425.45" y="982.00" width="9.002" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="466.55" y="977.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">20.89</text>
+</g>
+<g data-field="series.unity.rows.23.metrics.editor" data-value="23.25" data-max="100" data-span="43.09090909090909">
+<rect x="476.55" y="982.00" width="10.019" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="517.64" y="977.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">23.25</text>
+</g>
+<g data-field="series.unity.rows.23.metrics.scene" data-value="9.58" data-max="100" data-span="43.09090909090909">
+<rect x="527.64" y="982.00" width="4.128" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="568.73" y="977.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">9.58</text>
+</g>
+<g data-field="series.unity.rows.23.metrics.vfx" data-value="40.68" data-max="100" data-span="43.09090909090909">
+<rect x="578.73" y="982.00" width="17.529" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="619.82" y="977.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">40.68</text>
+</g>
+<g data-field="series.unity.rows.23.metrics.physics" data-value="46.34" data-max="100" data-span="43.09090909090909">
+<rect x="629.82" y="982.00" width="19.968" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="670.91" y="977.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">46.34</text>
+</g>
+<g data-field="series.unity.rows.23.metrics.misc" data-value="29.63" data-max="100" data-span="43.09090909090909">
+<rect x="680.91" y="982.00" width="12.768" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="977.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">29.63</text>
+</g>
+<text x="10.00" y="1009.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Gemini 3.7 Flash</text>
+<rect x="166.00" y="992.00" width="574.000" height="27.00" fill="#f7f7f4" opacity="1.000"/>
+<g data-field="series.unity.rows.24.metrics.overall" data-value="31.19" data-max="100" data-span="43.09090909090909">
+<rect x="170.00" y="1014.00" width="13.440" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="211.09" y="1009.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">31.19</text>
+</g>
+<g data-field="series.unity.rows.24.metrics.easy" data-value="60.69" data-max="100" data-span="43.09090909090909">
+<rect x="221.09" y="1014.00" width="26.152" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="262.18" y="1009.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">60.69</text>
+</g>
+<g data-field="series.unity.rows.24.metrics.medium" data-value="23.94" data-max="100" data-span="43.09090909090909">
+<rect x="272.18" y="1014.00" width="10.316" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="313.27" y="1009.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">23.94</text>
+</g>
+<g data-field="series.unity.rows.24.metrics.hard" data-value="8.25" data-max="100" data-span="43.09090909090909">
+<rect x="323.27" y="1014.00" width="3.555" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="364.36" y="1009.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8.25</text>
+</g>
+<g data-field="series.unity.rows.24.metrics.ui" data-value="31.26" data-max="100" data-span="43.09090909090909">
+<rect x="374.36" y="1014.00" width="13.470" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="415.45" y="1009.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">31.26</text>
+</g>
+<g data-field="series.unity.rows.24.metrics.animation" data-value="26.28" data-max="100" data-span="43.09090909090909">
+<rect x="425.45" y="1014.00" width="11.324" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="466.55" y="1009.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">26.28</text>
+</g>
+<g data-field="series.unity.rows.24.metrics.editor" data-value="22.84" data-max="100" data-span="43.09090909090909">
+<rect x="476.55" y="1014.00" width="9.842" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="517.64" y="1009.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">22.84</text>
+</g>
+<g data-field="series.unity.rows.24.metrics.scene" data-value="14.28" data-max="100" data-span="43.09090909090909">
+<rect x="527.64" y="1014.00" width="6.153" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="568.73" y="1009.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">14.28</text>
+</g>
+<g data-field="series.unity.rows.24.metrics.vfx" data-value="64.55" data-max="100" data-span="43.09090909090909">
+<rect x="578.73" y="1014.00" width="27.815" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="619.82" y="1009.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">64.55</text>
+</g>
+<g data-field="series.unity.rows.24.metrics.physics" data-value="37.06" data-max="100" data-span="43.09090909090909">
+<rect x="629.82" y="1014.00" width="15.969" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="670.91" y="1009.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">37.06</text>
+</g>
+<g data-field="series.unity.rows.24.metrics.misc" data-value="33.33" data-max="100" data-span="43.09090909090909">
+<rect x="680.91" y="1014.00" width="14.362" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1009.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">33.33</text>
+</g>
+<rect x="0.00" y="1024.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="1041.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">Alibaba Qwen Code</text>
+<text x="10.00" y="1072.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Qwen 3.8 Max</text>
+<g data-field="series.unity.rows.25.metrics.overall" data-value="62.31" data-max="100" data-span="43.09090909090909">
+<rect x="170.00" y="1077.00" width="26.850" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="211.09" y="1072.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">62.31</text>
+</g>
+<g data-field="series.unity.rows.25.metrics.easy" data-value="93.65" data-max="100" data-span="43.09090909090909">
+<rect x="221.09" y="1077.00" width="40.355" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="262.18" y="1072.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">93.65</text>
+</g>
+<g data-field="series.unity.rows.25.metrics.medium" data-value="56.34" data-max="100" data-span="43.09090909090909">
+<rect x="272.18" y="1077.00" width="24.277" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="313.27" y="1072.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">56.34</text>
+</g>
+<g data-field="series.unity.rows.25.metrics.hard" data-value="35.76" data-max="100" data-span="43.09090909090909">
+<rect x="323.27" y="1077.00" width="15.409" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="364.36" y="1072.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">35.76</text>
+</g>
+<g data-field="series.unity.rows.25.metrics.ui" data-value="55.17" data-max="100" data-span="43.09090909090909">
+<rect x="374.36" y="1077.00" width="23.773" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="415.45" y="1072.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">55.17</text>
+</g>
+<g data-field="series.unity.rows.25.metrics.animation" data-value="59.79" data-max="100" data-span="43.09090909090909">
+<rect x="425.45" y="1077.00" width="25.764" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="466.55" y="1072.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">59.79</text>
+</g>
+<g data-field="series.unity.rows.25.metrics.editor" data-value="72.94" data-max="100" data-span="43.09090909090909">
+<rect x="476.55" y="1077.00" width="31.431" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="517.64" y="1072.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">72.94</text>
+</g>
+<g data-field="series.unity.rows.25.metrics.scene" data-value="56.91" data-max="100" data-span="43.09090909090909">
+<rect x="527.64" y="1077.00" width="24.523" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="568.73" y="1072.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">56.91</text>
+</g>
+<g data-field="series.unity.rows.25.metrics.vfx" data-value="81.07" data-max="100" data-span="43.09090909090909">
+<rect x="578.73" y="1077.00" width="34.934" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="619.82" y="1072.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">81.07</text>
+</g>
+<g data-field="series.unity.rows.25.metrics.physics" data-value="57.24" data-max="100" data-span="43.09090909090909">
+<rect x="629.82" y="1077.00" width="24.665" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="670.91" y="1072.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">57.24</text>
+</g>
+<g data-field="series.unity.rows.25.metrics.misc" data-value="32.59" data-max="100" data-span="43.09090909090909">
+<rect x="680.91" y="1077.00" width="14.043" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1072.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">32.59</text>
+</g>
+<text x="10.00" y="1104.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Qwen 3.7 Max</text>
+<rect x="166.00" y="1087.00" width="574.000" height="27.00" fill="#f7f7f4" opacity="1.000"/>
+<g data-field="series.unity.rows.26.metrics.overall" data-value="47.8" data-max="100" data-span="43.09090909090909">
+<rect x="170.00" y="1109.00" width="20.597" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="211.09" y="1104.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">47.80</text>
+</g>
+<g data-field="series.unity.rows.26.metrics.easy" data-value="64.02" data-max="100" data-span="43.09090909090909">
+<rect x="221.09" y="1109.00" width="27.587" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="262.18" y="1104.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">64.02</text>
+</g>
+<g data-field="series.unity.rows.26.metrics.medium" data-value="51.86" data-max="100" data-span="43.09090909090909">
+<rect x="272.18" y="1109.00" width="22.347" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="313.27" y="1104.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">51.86</text>
+</g>
+<g data-field="series.unity.rows.26.metrics.hard" data-value="25.06" data-max="100" data-span="43.09090909090909">
+<rect x="323.27" y="1109.00" width="10.799" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="364.36" y="1104.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">25.06</text>
+</g>
+<g data-field="series.unity.rows.26.metrics.ui" data-value="20.12" data-max="100" data-span="43.09090909090909">
+<rect x="374.36" y="1109.00" width="8.670" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="415.45" y="1104.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">20.12</text>
+</g>
+<g data-field="series.unity.rows.26.metrics.animation" data-value="58.35" data-max="100" data-span="43.09090909090909">
+<rect x="425.45" y="1109.00" width="25.144" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="466.55" y="1104.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">58.35</text>
+</g>
+<g data-field="series.unity.rows.26.metrics.editor" data-value="61.31" data-max="100" data-span="43.09090909090909">
+<rect x="476.55" y="1109.00" width="26.419" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="517.64" y="1104.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">61.31</text>
+</g>
+<g data-field="series.unity.rows.26.metrics.scene" data-value="39.21" data-max="100" data-span="43.09090909090909">
+<rect x="527.64" y="1109.00" width="16.896" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="568.73" y="1104.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">39.21</text>
+</g>
+<g data-field="series.unity.rows.26.metrics.vfx" data-value="48.07" data-max="100" data-span="43.09090909090909">
+<rect x="578.73" y="1109.00" width="20.714" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="619.82" y="1104.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">48.07</text>
+</g>
+<g data-field="series.unity.rows.26.metrics.physics" data-value="60.83" data-max="100" data-span="43.09090909090909">
+<rect x="629.82" y="1109.00" width="26.212" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="670.91" y="1104.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">60.83</text>
+</g>
+<g data-field="series.unity.rows.26.metrics.misc" data-value="44.73" data-max="100" data-span="43.09090909090909">
+<rect x="680.91" y="1109.00" width="19.275" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1104.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">44.73</text>
+</g>
+<text x="10.00" y="1136.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Qwen 3.7 Plus</text>
+<g data-field="series.unity.rows.27.metrics.overall" data-value="38.86" data-max="100" data-span="43.09090909090909">
+<rect x="170.00" y="1141.00" width="16.745" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="211.09" y="1136.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">38.86</text>
+</g>
+<g data-field="series.unity.rows.27.metrics.easy" data-value="66.18" data-max="100" data-span="43.09090909090909">
+<rect x="221.09" y="1141.00" width="28.518" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="262.18" y="1136.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">66.18</text>
+</g>
+<g data-field="series.unity.rows.27.metrics.medium" data-value="31.58" data-max="100" data-span="43.09090909090909">
+<rect x="272.18" y="1141.00" width="13.608" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="313.27" y="1136.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">31.58</text>
+</g>
+<g data-field="series.unity.rows.27.metrics.hard" data-value="18.35" data-max="100" data-span="43.09090909090909">
+<rect x="323.27" y="1141.00" width="7.907" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="364.36" y="1136.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">18.35</text>
+</g>
+<g data-field="series.unity.rows.27.metrics.ui" data-value="14.47" data-max="100" data-span="43.09090909090909">
+<rect x="374.36" y="1141.00" width="6.235" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="415.45" y="1136.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">14.47</text>
+</g>
+<g data-field="series.unity.rows.27.metrics.animation" data-value="41.69" data-max="100" data-span="43.09090909090909">
+<rect x="425.45" y="1141.00" width="17.965" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="466.55" y="1136.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">41.69</text>
+</g>
+<g data-field="series.unity.rows.27.metrics.editor" data-value="46.47" data-max="100" data-span="43.09090909090909">
+<rect x="476.55" y="1141.00" width="20.024" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="517.64" y="1136.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">46.47</text>
+</g>
+<g data-field="series.unity.rows.27.metrics.scene" data-value="29.61" data-max="100" data-span="43.09090909090909">
+<rect x="527.64" y="1141.00" width="12.759" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="568.73" y="1136.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">29.61</text>
+</g>
+<g data-field="series.unity.rows.27.metrics.vfx" data-value="54.03" data-max="100" data-span="43.09090909090909">
+<rect x="578.73" y="1141.00" width="23.282" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="619.82" y="1136.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">54.03</text>
+</g>
+<g data-field="series.unity.rows.27.metrics.physics" data-value="51.07" data-max="100" data-span="43.09090909090909">
+<rect x="629.82" y="1141.00" width="22.007" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="670.91" y="1136.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">51.07</text>
+</g>
+<g data-field="series.unity.rows.27.metrics.misc" data-value="25.93" data-max="100" data-span="43.09090909090909">
+<rect x="680.91" y="1141.00" width="11.173" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1136.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">25.93</text>
+</g>
+<rect x="0.00" y="1151.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="1168.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">Moonshot Kimi Code</text>
+<text x="10.00" y="1199.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Kimi K3</text>
+<rect x="166.00" y="1182.00" width="574.000" height="27.00" fill="#f7f7f4" opacity="1.000"/>
+<g data-field="series.unity.rows.28.metrics.overall" data-value="66.35" data-max="100" data-span="43.09090909090909">
+<rect x="170.00" y="1204.00" width="28.591" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="211.09" y="1199.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">66.35</text>
+</g>
+<g data-field="series.unity.rows.28.metrics.easy" data-value="89.78" data-max="100" data-span="43.09090909090909">
+<rect x="221.09" y="1204.00" width="38.687" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="262.18" y="1199.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">89.78</text>
+</g>
+<g data-field="series.unity.rows.28.metrics.medium" data-value="65.53" data-max="100" data-span="43.09090909090909">
+<rect x="272.18" y="1204.00" width="28.237" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="313.27" y="1199.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">65.53</text>
+</g>
+<g data-field="series.unity.rows.28.metrics.hard" data-value="41.9" data-max="100" data-span="43.09090909090909">
+<rect x="323.27" y="1204.00" width="18.055" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="364.36" y="1199.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">41.90</text>
+</g>
+<g data-field="series.unity.rows.28.metrics.ui" data-value="65.57" data-max="100" data-span="43.09090909090909">
+<rect x="374.36" y="1204.00" width="28.255" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="415.45" y="1199.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">65.57</text>
+</g>
+<g data-field="series.unity.rows.28.metrics.animation" data-value="78.34" data-max="100" data-span="43.09090909090909">
+<rect x="425.45" y="1204.00" width="33.757" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="466.55" y="1199.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">78.34</text>
+</g>
+<g data-field="series.unity.rows.28.metrics.editor" data-value="63.86" data-max="100" data-span="43.09090909090909">
+<rect x="476.55" y="1204.00" width="27.518" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="517.64" y="1199.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">63.86</text>
+</g>
+<g data-field="series.unity.rows.28.metrics.scene" data-value="50.52" data-max="100" data-span="43.09090909090909">
+<rect x="527.64" y="1204.00" width="21.770" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="568.73" y="1199.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">50.52</text>
+</g>
+<g data-field="series.unity.rows.28.metrics.vfx" data-value="77.58" data-max="100" data-span="43.09090909090909">
+<rect x="578.73" y="1204.00" width="33.430" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="619.82" y="1199.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">77.58</text>
+</g>
+<g data-field="series.unity.rows.28.metrics.physics" data-value="73.63" data-max="100" data-span="43.09090909090909">
+<rect x="629.82" y="1204.00" width="31.728" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="670.91" y="1199.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">73.63</text>
+</g>
+<g data-field="series.unity.rows.28.metrics.misc" data-value="58.43" data-max="100" data-span="43.09090909090909">
+<rect x="680.91" y="1204.00" width="25.178" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1199.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">58.43</text>
+</g>
+<text x="10.00" y="1231.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Kimi K2.7 Code</text>
+<g data-field="series.unity.rows.29.metrics.overall" data-value="41.5" data-max="100" data-span="43.09090909090909">
+<rect x="170.00" y="1236.00" width="17.883" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="211.09" y="1231.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">41.50</text>
+</g>
+<g data-field="series.unity.rows.29.metrics.easy" data-value="62.8" data-max="100" data-span="43.09090909090909">
+<rect x="221.09" y="1236.00" width="27.061" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="262.18" y="1231.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">62.80</text>
+</g>
+<g data-field="series.unity.rows.29.metrics.medium" data-value="41.76" data-max="100" data-span="43.09090909090909">
+<rect x="272.18" y="1236.00" width="17.995" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="313.27" y="1231.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">41.76</text>
+</g>
+<g data-field="series.unity.rows.29.metrics.hard" data-value="18.01" data-max="100" data-span="43.09090909090909">
+<rect x="323.27" y="1236.00" width="7.761" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="364.36" y="1231.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">18.01</text>
+</g>
+<g data-field="series.unity.rows.29.metrics.ui" data-value="22.75" data-max="100" data-span="43.09090909090909">
+<rect x="374.36" y="1236.00" width="9.803" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="415.45" y="1231.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">22.75</text>
+</g>
+<g data-field="series.unity.rows.29.metrics.animation" data-value="37.49" data-max="100" data-span="43.09090909090909">
+<rect x="425.45" y="1236.00" width="16.155" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="466.55" y="1231.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">37.49</text>
+</g>
+<g data-field="series.unity.rows.29.metrics.editor" data-value="51.06" data-max="100" data-span="43.09090909090909">
+<rect x="476.55" y="1236.00" width="22.002" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="517.64" y="1231.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">51.06</text>
+</g>
+<g data-field="series.unity.rows.29.metrics.scene" data-value="36.25" data-max="100" data-span="43.09090909090909">
+<rect x="527.64" y="1236.00" width="15.620" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="568.73" y="1231.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">36.25</text>
+</g>
+<g data-field="series.unity.rows.29.metrics.vfx" data-value="51.24" data-max="100" data-span="43.09090909090909">
+<rect x="578.73" y="1236.00" width="22.080" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="619.82" y="1231.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">51.24</text>
+</g>
+<g data-field="series.unity.rows.29.metrics.physics" data-value="50.36" data-max="100" data-span="43.09090909090909">
+<rect x="629.82" y="1236.00" width="21.701" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="670.91" y="1231.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">50.36</text>
+</g>
+<g data-field="series.unity.rows.29.metrics.misc" data-value="40.46" data-max="100" data-span="43.09090909090909">
+<rect x="680.91" y="1236.00" width="17.435" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1231.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">40.46</text>
+</g>
+<rect x="0.00" y="1246.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="1263.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">DeepSeek DS Harness</text>
+<text x="10.00" y="1294.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">DeepSeek V4 Flash</text>
+<rect x="166.00" y="1277.00" width="574.000" height="27.00" fill="#f7f7f4" opacity="1.000"/>
+<g data-field="series.unity.rows.30.metrics.overall" data-value="64.98" data-max="100" data-span="43.09090909090909">
+<rect x="170.00" y="1299.00" width="28.000" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="211.09" y="1294.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">64.98</text>
+</g>
+<g data-field="series.unity.rows.30.metrics.easy" data-value="84.31" data-max="100" data-span="43.09090909090909">
+<rect x="221.09" y="1299.00" width="36.330" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="262.18" y="1294.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">84.31</text>
+</g>
+<g data-field="series.unity.rows.30.metrics.medium" data-value="63.26" data-max="100" data-span="43.09090909090909">
+<rect x="272.18" y="1299.00" width="27.259" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="313.27" y="1294.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">63.26</text>
+</g>
+<g data-field="series.unity.rows.30.metrics.hard" data-value="46.16" data-max="100" data-span="43.09090909090909">
+<rect x="323.27" y="1299.00" width="19.891" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="364.36" y="1294.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">46.16</text>
+</g>
+<g data-field="series.unity.rows.30.metrics.ui" data-value="61.34" data-max="100" data-span="43.09090909090909">
+<rect x="374.36" y="1299.00" width="26.432" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="415.45" y="1294.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">61.34</text>
+</g>
+<g data-field="series.unity.rows.30.metrics.animation" data-value="62.22" data-max="100" data-span="43.09090909090909">
+<rect x="425.45" y="1299.00" width="26.811" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="466.55" y="1294.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">62.22</text>
+</g>
+<g data-field="series.unity.rows.30.metrics.editor" data-value="65.85" data-max="100" data-span="43.09090909090909">
+<rect x="476.55" y="1299.00" width="28.375" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="517.64" y="1294.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">65.85</text>
+</g>
+<g data-field="series.unity.rows.30.metrics.scene" data-value="52.73" data-max="100" data-span="43.09090909090909">
+<rect x="527.64" y="1299.00" width="22.722" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="568.73" y="1294.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">52.73</text>
+</g>
+<g data-field="series.unity.rows.30.metrics.vfx" data-value="80.64" data-max="100" data-span="43.09090909090909">
+<rect x="578.73" y="1299.00" width="34.749" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="619.82" y="1294.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">80.64</text>
+</g>
+<g data-field="series.unity.rows.30.metrics.physics" data-value="73.15" data-max="100" data-span="43.09090909090909">
+<rect x="629.82" y="1299.00" width="31.521" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="670.91" y="1294.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">73.15</text>
+</g>
+<g data-field="series.unity.rows.30.metrics.misc" data-value="68.83" data-max="100" data-span="43.09090909090909">
+<rect x="680.91" y="1299.00" width="29.659" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1294.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">68.83</text>
+</g>
+<text x="10.00" y="1326.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">DeepSeek V4 Pro</text>
+<g data-field="series.unity.rows.31.metrics.overall" data-value="70.5" data-max="100" data-span="43.09090909090909">
+<rect x="170.00" y="1331.00" width="30.379" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="211.09" y="1326.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">70.50</text>
+</g>
+<g data-field="series.unity.rows.31.metrics.easy" data-value="90.45" data-max="100" data-span="43.09090909090909">
+<rect x="221.09" y="1331.00" width="38.976" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="262.18" y="1326.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">90.45</text>
+</g>
+<g data-field="series.unity.rows.31.metrics.medium" data-value="70.91" data-max="100" data-span="43.09090909090909">
+<rect x="272.18" y="1331.00" width="30.556" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="313.27" y="1326.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">70.91</text>
+</g>
+<g data-field="series.unity.rows.31.metrics.hard" data-value="48.31" data-max="100" data-span="43.09090909090909">
+<rect x="323.27" y="1331.00" width="20.817" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="364.36" y="1326.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">48.31</text>
+</g>
+<g data-field="series.unity.rows.31.metrics.ui" data-value="64.39" data-max="100" data-span="43.09090909090909">
+<rect x="374.36" y="1331.00" width="27.746" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="415.45" y="1326.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">64.39</text>
+</g>
+<g data-field="series.unity.rows.31.metrics.animation" data-value="70.8" data-max="100" data-span="43.09090909090909">
+<rect x="425.45" y="1331.00" width="30.508" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="466.55" y="1326.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">70.80</text>
+</g>
+<g data-field="series.unity.rows.31.metrics.editor" data-value="74.35" data-max="100" data-span="43.09090909090909">
+<rect x="476.55" y="1331.00" width="32.038" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="517.64" y="1326.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">74.35</text>
+</g>
+<g data-field="series.unity.rows.31.metrics.scene" data-value="58.35" data-max="100" data-span="43.09090909090909">
+<rect x="527.64" y="1331.00" width="25.144" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="568.73" y="1326.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">58.35</text>
+</g>
+<g data-field="series.unity.rows.31.metrics.vfx" data-value="87.37" data-max="100" data-span="43.09090909090909">
+<rect x="578.73" y="1331.00" width="37.649" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="619.82" y="1326.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">87.37</text>
+</g>
+<g data-field="series.unity.rows.31.metrics.physics" data-value="79.12" data-max="100" data-span="43.09090909090909">
+<rect x="629.82" y="1331.00" width="34.094" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="670.91" y="1326.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">79.12</text>
+</g>
+<g data-field="series.unity.rows.31.metrics.misc" data-value="51.4" data-max="100" data-span="43.09090909090909">
+<rect x="680.91" y="1331.00" width="22.149" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1326.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">51.40</text>
+</g>
+<rect x="0.00" y="1341.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="1358.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">CUA · Simular Agent S</text>
+<text x="10.00" y="1389.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Kimi K3</text>
+<rect x="166.00" y="1372.00" width="574.000" height="27.00" fill="#f7f7f4" opacity="1.000"/>
+<g data-field="series.unity.rows.32.metrics.overall" data-value="5.04" data-max="100" data-span="43.09090909090909">
+<rect x="170.00" y="1394.00" width="2.172" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="211.09" y="1389.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">5.04</text>
+</g>
+<g data-field="series.unity.rows.32.metrics.easy" data-value="3.15" data-max="100" data-span="43.09090909090909">
+<rect x="221.09" y="1394.00" width="1.357" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="262.18" y="1389.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">3.15</text>
+</g>
+<g data-field="series.unity.rows.32.metrics.medium" data-value="5.4" data-max="100" data-span="43.09090909090909">
+<rect x="272.18" y="1394.00" width="2.327" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="313.27" y="1389.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">5.40</text>
+</g>
+<g data-field="series.unity.rows.32.metrics.hard" data-value="6.65" data-max="100" data-span="43.09090909090909">
+<rect x="323.27" y="1394.00" width="2.866" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="364.36" y="1389.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">6.65</text>
+</g>
+<g data-field="series.unity.rows.32.metrics.ui" data-value="5.42" data-max="100" data-span="43.09090909090909">
+<rect x="374.36" y="1394.00" width="2.336" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="415.45" y="1389.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">5.42</text>
+</g>
+<g data-field="series.unity.rows.32.metrics.animation" data-value="1.98" data-max="100" data-span="43.09090909090909">
+<rect x="425.45" y="1394.00" width="0.853" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="466.55" y="1389.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1.98</text>
+</g>
+<g data-field="series.unity.rows.32.metrics.editor" data-value="4.66" data-max="100" data-span="43.09090909090909">
+<rect x="476.55" y="1394.00" width="2.008" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="517.64" y="1389.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">4.66</text>
+</g>
+<g data-field="series.unity.rows.32.metrics.scene" data-value="4.32" data-max="100" data-span="43.09090909090909">
+<rect x="527.64" y="1394.00" width="1.862" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="568.73" y="1389.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">4.32</text>
+</g>
+<g data-field="series.unity.rows.32.metrics.vfx" data-value="4.17" data-max="100" data-span="43.09090909090909">
+<rect x="578.73" y="1394.00" width="1.797" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="619.82" y="1389.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">4.17</text>
+</g>
+<g data-field="series.unity.rows.32.metrics.physics" data-value="12.05" data-max="100" data-span="43.09090909090909">
+<rect x="629.82" y="1394.00" width="5.192" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="670.91" y="1389.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">12.05</text>
+</g>
+<g data-field="series.unity.rows.32.metrics.misc" data-value="0.0" data-max="100" data-span="43.09090909090909">
+<rect x="680.91" y="1394.00" width="0.000" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1389.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.00</text>
+</g>
+<text x="10.00" y="1421.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GPT 5.6 Sol</text>
+<g data-field="series.unity.rows.33.metrics.overall" data-value="22.16" data-max="100" data-span="43.09090909090909">
+<rect x="170.00" y="1426.00" width="9.549" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="211.09" y="1421.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">22.16</text>
+</g>
+<g data-field="series.unity.rows.33.metrics.easy" data-value="31.85" data-max="100" data-span="43.09090909090909">
+<rect x="221.09" y="1426.00" width="13.724" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="262.18" y="1421.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">31.85</text>
+</g>
+<g data-field="series.unity.rows.33.metrics.medium" data-value="23.92" data-max="100" data-span="43.09090909090909">
+<rect x="272.18" y="1426.00" width="10.307" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="313.27" y="1421.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">23.92</text>
+</g>
+<g data-field="series.unity.rows.33.metrics.hard" data-value="9.43" data-max="100" data-span="43.09090909090909">
+<rect x="323.27" y="1426.00" width="4.063" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="364.36" y="1421.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">9.43</text>
+</g>
+<g data-field="series.unity.rows.33.metrics.ui" data-value="22.24" data-max="100" data-span="43.09090909090909">
+<rect x="374.36" y="1426.00" width="9.583" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="415.45" y="1421.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">22.24</text>
+</g>
+<g data-field="series.unity.rows.33.metrics.animation" data-value="7.53" data-max="100" data-span="43.09090909090909">
+<rect x="425.45" y="1426.00" width="3.245" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="466.55" y="1421.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">7.53</text>
+</g>
+<g data-field="series.unity.rows.33.metrics.editor" data-value="29.96" data-max="100" data-span="43.09090909090909">
+<rect x="476.55" y="1426.00" width="12.910" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="517.64" y="1421.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">29.96</text>
+</g>
+<g data-field="series.unity.rows.33.metrics.scene" data-value="18.76" data-max="100" data-span="43.09090909090909">
+<rect x="527.64" y="1426.00" width="8.084" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="568.73" y="1421.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">18.76</text>
+</g>
+<g data-field="series.unity.rows.33.metrics.vfx" data-value="23.48" data-max="100" data-span="43.09090909090909">
+<rect x="578.73" y="1426.00" width="10.118" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="619.82" y="1421.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">23.48</text>
+</g>
+<g data-field="series.unity.rows.33.metrics.physics" data-value="40.76" data-max="100" data-span="43.09090909090909">
+<rect x="629.82" y="1426.00" width="17.564" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="670.91" y="1421.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">40.76</text>
+</g>
+<g data-field="series.unity.rows.33.metrics.misc" data-value="0.0" data-max="100" data-span="43.09090909090909">
+<rect x="680.91" y="1426.00" width="0.000" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1421.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.00</text>
+</g>
+<rect x="0.00" y="1436.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="1453.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">CUA · ByteDance UI-TARS</text>
+<text x="10.00" y="1484.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Kimi K3</text>
+<rect x="166.00" y="1467.00" width="574.000" height="27.00" fill="#f7f7f4" opacity="1.000"/>
+<g data-field="series.unity.rows.34.metrics.overall" data-value="8.77" data-max="100" data-span="43.09090909090909">
+<rect x="170.00" y="1489.00" width="3.779" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="211.09" y="1484.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8.77</text>
+</g>
+<g data-field="series.unity.rows.34.metrics.easy" data-value="16.86" data-max="100" data-span="43.09090909090909">
+<rect x="221.09" y="1489.00" width="7.265" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="262.18" y="1484.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">16.86</text>
+</g>
+<g data-field="series.unity.rows.34.metrics.medium" data-value="3.73" data-max="100" data-span="43.09090909090909">
+<rect x="272.18" y="1489.00" width="1.607" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="313.27" y="1484.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">3.73</text>
+</g>
+<g data-field="series.unity.rows.34.metrics.hard" data-value="6.34" data-max="100" data-span="43.09090909090909">
+<rect x="323.27" y="1489.00" width="2.732" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="364.36" y="1484.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">6.34</text>
+</g>
+<g data-field="series.unity.rows.34.metrics.ui" data-value="5.42" data-max="100" data-span="43.09090909090909">
+<rect x="374.36" y="1489.00" width="2.336" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="415.45" y="1484.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">5.42</text>
+</g>
+<g data-field="series.unity.rows.34.metrics.animation" data-value="10.31" data-max="100" data-span="43.09090909090909">
+<rect x="425.45" y="1489.00" width="4.443" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="466.55" y="1484.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">10.31</text>
+</g>
+<g data-field="series.unity.rows.34.metrics.editor" data-value="3.52" data-max="100" data-span="43.09090909090909">
+<rect x="476.55" y="1489.00" width="1.517" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="517.64" y="1484.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">3.52</text>
+</g>
+<g data-field="series.unity.rows.34.metrics.scene" data-value="3.81" data-max="100" data-span="43.09090909090909">
+<rect x="527.64" y="1489.00" width="1.642" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="568.73" y="1484.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">3.81</text>
+</g>
+<g data-field="series.unity.rows.34.metrics.vfx" data-value="15.13" data-max="100" data-span="43.09090909090909">
+<rect x="578.73" y="1489.00" width="6.520" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="619.82" y="1484.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">15.13</text>
+</g>
+<g data-field="series.unity.rows.34.metrics.physics" data-value="12.05" data-max="100" data-span="43.09090909090909">
+<rect x="629.82" y="1489.00" width="5.192" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="670.91" y="1484.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">12.05</text>
+</g>
+<g data-field="series.unity.rows.34.metrics.misc" data-value="25.93" data-max="100" data-span="43.09090909090909">
+<rect x="680.91" y="1489.00" width="11.173" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1484.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">25.93</text>
+</g>
+<text x="10.00" y="1516.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GPT 5.6 Sol</text>
+<g data-field="series.unity.rows.35.metrics.overall" data-value="23.11" data-max="100" data-span="43.09090909090909">
+<rect x="170.00" y="1521.00" width="9.958" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="211.09" y="1516.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">23.11</text>
+</g>
+<g data-field="series.unity.rows.35.metrics.easy" data-value="38.5" data-max="100" data-span="43.09090909090909">
+<rect x="221.09" y="1521.00" width="16.590" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="262.18" y="1516.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">38.50</text>
+</g>
+<g data-field="series.unity.rows.35.metrics.medium" data-value="21.59" data-max="100" data-span="43.09090909090909">
+<rect x="272.18" y="1521.00" width="9.303" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="313.27" y="1516.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">21.59</text>
+</g>
+<g data-field="series.unity.rows.35.metrics.hard" data-value="8.28" data-max="100" data-span="43.09090909090909">
+<rect x="323.27" y="1521.00" width="3.568" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="364.36" y="1516.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8.28</text>
+</g>
+<g data-field="series.unity.rows.35.metrics.ui" data-value="19.99" data-max="100" data-span="43.09090909090909">
+<rect x="374.36" y="1521.00" width="8.614" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="415.45" y="1516.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">19.99</text>
+</g>
+<g data-field="series.unity.rows.35.metrics.animation" data-value="13.25" data-max="100" data-span="43.09090909090909">
+<rect x="425.45" y="1521.00" width="5.710" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="466.55" y="1516.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">13.25</text>
+</g>
+<g data-field="series.unity.rows.35.metrics.editor" data-value="25.91" data-max="100" data-span="43.09090909090909">
+<rect x="476.55" y="1521.00" width="11.165" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="517.64" y="1516.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">25.91</text>
+</g>
+<g data-field="series.unity.rows.35.metrics.scene" data-value="9.58" data-max="100" data-span="43.09090909090909">
+<rect x="527.64" y="1521.00" width="4.128" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="568.73" y="1516.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">9.58</text>
+</g>
+<g data-field="series.unity.rows.35.metrics.vfx" data-value="28.07" data-max="100" data-span="43.09090909090909">
+<rect x="578.73" y="1521.00" width="12.096" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="619.82" y="1516.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">28.07</text>
+</g>
+<g data-field="series.unity.rows.35.metrics.physics" data-value="57.86" data-max="100" data-span="43.09090909090909">
+<rect x="629.82" y="1521.00" width="24.932" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="670.91" y="1516.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">57.86</text>
+</g>
+<g data-field="series.unity.rows.35.metrics.misc" data-value="0.0" data-max="100" data-span="43.09090909090909">
+<rect x="680.91" y="1521.00" width="0.000" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1516.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.00</text>
+</g>
+</g></svg>

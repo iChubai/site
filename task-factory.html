@@ -1,0 +1,706 @@
+<!doctype html>
+<html class="no-js" lang="en">
+<head>
+<meta charset="utf-8">
+<title>Building a Task Factory for 3D-Game Benchmarks — Jiadong Hou</title>
+<meta name="description" content="Engineering GameIndex: turning open-source 3D games into robust, reproducible benchmark tasks through sandbox reproduction, formal specifications, isolated delivery layers, and mutation-tested verifiers.">
+<meta name="keywords" content="task factory, GameIndex, pipeline design, game benchmarks, verifier design, durable workflows">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="favicon.ico?v=1">
+<link rel="icon" type="image/png" sizes="96x96" href="assets/img/favicon.png?v=1">
+<link rel="alternate" hreflang="zh-CN" href="task-factory.zh.html">
+<link rel="stylesheet" href="assets/css/main.css">
+<link rel="stylesheet" href="assets/css/custom.css?v=63">
+<link rel="stylesheet" href="assets/css/task-factory.css?v=7">
+<link rel="stylesheet" href="assets/css/bgm.css?v=1">
+<script src="assets/js/bgm.js?v=1" defer></script>
+<link href="https://fonts.googleapis.com/css?family=Lato:300,400,700,300italic,400italic" rel="stylesheet" type="text/css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<script src="assets/js/vendor/modernizr-2.6.2.custom.min.js"></script>
+</head>
+<body id="post" class="feature task-factory">
+<nav id="dl-menu" class="dl-menuwrapper" role="navigation">
+  <button class="dl-trigger">Open Menu</button>
+  <ul class="dl-menu">
+    <li><a href="index.html">Home</a></li>
+    <li>
+      <a href="about.html">About</a>
+      <ul class="dl-submenu">
+        <li>
+          <img src="assets/img/profile.png" alt="Profile Photo" style="width:100px;height:100px;border-radius:50%;object-fit:cover;margin:0 auto;display:block;border:2px solid #333;">
+          <h4 style="text-align:center;color:white;margin:10px 0 5px;">Jiadong Hou</h4>
+          <p style="text-align:center;color:#ccc;font-size:0.8em;margin:0;">Junior AI Researcher</p>
+        </li>
+        <li><a href="about.html"><span class="btn btn-inverse">Learn More</span></a></li>
+        <li><a href="mailto:jiadonghou3@gmail.com"><i class="fa fa-fw fa-envelope"></i> Email</a></li>
+        <li><a href="https://github.com/iChubai"><i class="fa fa-fw fa-github"></i> GitHub</a></li>
+        <li><a href="https://www.zhihu.com/people/chu-bai-13-4" target="_blank" rel="noopener"><svg class="brand-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/img/brands.svg?v=2#zhihu" width="24" height="24"/></svg> Zhihu</a></li>
+        <li><a href="https://www.xiaohongshu.com/user/profile/64c21e1e00000000140387d3" target="_blank" rel="noopener"><svg class="brand-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/img/brands.svg?v=2#xiaohongshu" width="24" height="24"/></svg> Xiaohongshu</a></li>
+        <li><a href="https://x.com/home" target="_blank" rel="noopener"><svg class="brand-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/img/brands.svg?v=2#x" width="24" height="24"/></svg> X</a></li>
+        <li><a class="has-note" href="#wechat" data-copy="iChubai_qwq"><i class="fa fa-fw fa-weixin"></i> WeChat<span class="copy-note">iChubai_qwq</span></a></li>
+      </ul>
+    </li>
+    <li><a href="research.html">Research</a></li>
+    <li><a href="software.html">Software</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+  </ul>
+</nav>
+<div class="entry-header">
+  <figure class="entry-image"><img src="assets/img/research-hero.png" alt=""></figure>
+  <header class="header-title">
+    <div class="header-title-wrap">
+      <h1 class="entry-title" style="font-size:44px;line-height:1.25;margin:0 60px;">Building a Task Factory for 3D-Game Benchmarks</h1>
+      <h2 style="font-size:15px;letter-spacing:0.14em;margin-top:16px;"><time datetime="2026-11-03">November 3, 2026</time></h2>
+      <p class="entry-reading-time" style="float:none;margin-top:10px;font-size:12.5px;color:rgba(255,255,255,0.72);"><i class="fa fa-clock-o"></i> Reading time ~33 minutes</p>
+      <nav class="lang-switch" aria-label="Language" style="margin-top:16px;"><a href="task-factory.html" hreflang="en" aria-current="true">EN</a><a href="task-factory.zh.html" hreflang="zh-CN" lang="zh-CN">中文</a></nav>
+    </div>
+  </header>
+</div>
+<div id="main" role="main">
+  <article class="hentry">
+    <div class="entry-content">
+      <p class="article-kicker">GameIndex / System design</p>
+      <p>Agentic 3D and autonomous game development have ignited the frontier AI landscape. With Claude Opus 5.5 surging past 70% on real engine benchmarks<sup id="gap-ref-1-3" role="doc-noteref"><a href="#gap-source-1" class="footnote" rel="footnote">1</a></sup><sup id="gap-ref-opus-1" role="doc-noteref"><a href="#gap-source-opus" class="footnote" rel="footnote">2</a></sup> and GPT-6-Astra producing editable 3D scenes from a brief<sup id="gap-ref-astra-1" role="doc-noteref"><a href="#gap-source-astra" class="footnote" rel="footnote">3</a></sup><sup id="gap-ref-astra-3d-1" role="doc-noteref"><a href="#gap-source-astra-3d" class="footnote" rel="footnote">4</a></sup>, the promise of AI-built games feels imminent. But behind the benchmark euphoria lies a stark engineering reality: what does a high leaderboard score actually prove?</p>
+      <p>Moving from localized code patches to full-scale game production exposes a fundamental measurement gap. Existing benchmarks measure ticket-level bug fixes with fragile evaluators, conflating localized snippets with end-to-end production. GameIndex builds the Task Factory to ground this wave in rigorous engineering: rather than testing multi-line edits, we challenge coding agents to reconstruct complete 3D games from formal gameplay specifications, approved asset closures, and pristine starter scaffolding. This industrial-grade pipeline transforms complex open-source projects into immutable, physically isolated, and self-qualifying benchmark suites.</p>
+      <p class="article-meta">Published <time datetime="2026-11-03">November 3</time> · Implementation snapshot <time datetime="2026-11-04">November 4, 2026</time></p>
+
+      <nav class="article-toc" aria-labelledby="contents-title">
+        <h2 id="contents-title">In this article</h2>
+        <ol>
+          <li><a href="#production-gap">Closing the gap: from isolated demos to full-game production</a></li>
+          <li><a href="#game-agent-design">Training, inference and harness design for 3D game agents</a></li>
+          <li><a href="#contract">Core philosophy: a benchmark task must prove its own validity</a></li>
+          <li><a href="#discover">Automated discovery and evidence-based screening</a></li>
+          <li><a href="#reproduce">Sandbox reproduction: verifying reference playability</a></li>
+          <li><a href="#specify">Task specification: freezing requirements and scaffolding</a></li>
+          <li><a href="#package">Package isolation: separating tasks, verifiers, and references</a></li>
+          <li><a href="#qualify">Verifier qualification: testing the evaluator first</a></li>
+          <li><a href="#revise">Difficulty calibration and root-cause diagnostics</a></li>
+          <li><a href="#control-plane">Control plane: durable orchestration and resource fencing</a></li>
+          <li><a href="#implementation">Current status and known limitations</a></li>
+          <li><a href="#gap-sources">References</a></li>
+        </ol>
+      </nav>
+
+      <section aria-labelledby="production-gap">
+        <h2 id="production-gap">Agents can build game features. What separates that from complete production?</h2>
+        <div class="factory-principle"><p><strong>Shipping a game is not an aggregation of localized scripts; it is the synthesis of a real-time, multi-system simulation under strict latency envelopes, heterogeneous asset pipelines, and platform compliance constraints. Today’s coding agent benchmarks evaluate ticket-level repairs on pre-stabilized architectures, leaving the chasm between feature generation and complete production largely unmeasured.</strong></p></div>
+        <h3 id="gap-work-units">A localized patch is not a finished game</h3>
+        <p>The past few months have witnessed an unprecedented wave of excitement surrounding Agentic 3D and autonomous game engineering. Frontier LLMs have posted striking scores on engine-level benchmarks: on GameDevBench (evaluating 333 Godot tasks spanning GDScript, shaders, UI hierarchies, and scene composition), Claude Opus 5.5 paired with Claude Code at maximum reasoning effort achieved a headline <strong>70.6%</strong> pass@1. <sup id="gap-ref-1-1" role="doc-noteref"><a href="#gap-source-1" class="footnote" rel="footnote">1</a></sup> <sup id="gap-ref-2-1" role="doc-noteref"><a href="#gap-source-2" class="footnote" rel="footnote">5</a></sup> Across technical forums and industry keynotes, the prospect of autonomous game generation feels deceptively imminent: if coding agents can resolve engine issues and edit scene hierarchies, can they not build an entire commercial game?</p>
+        <p>Yet looking beneath the leaderboard telemetry exposes an acute complexity cliff. Today’s headline benchmarks measure localized bug repair and ticket-level interpolation rather than architectural synthesis. In GameDevBench, the ground-truth reference patches average just <strong>4.7 files and 114.1 changed lines</strong>—a substantial fraction of which comprises declarative scene-tree diffs and serialized node metadata rather than structural runtime logic. While pioneering multi-agent frameworks like AutoUE explore end-to-end prototype generation across <strong>20 targeted game scenarios</strong>, these isolated sandboxes deliberately bypass real-world production constraints. <sup id="gap-ref-3-1" role="doc-noteref"><a href="#gap-source-3" class="footnote" rel="footnote">6</a></sup> An agent capable of repairing an isolated raycast query or tweaking a shader uniform inside an existing, human-architected project remains fundamentally disconnected from the engineering demands of authoring an entire, coherent game binary from scratch.</p>
+
+        <details class="atlas-details"><summary>Project, asset and patch details · 19 dimensions</summary>
+        <figure class="production-figure atlas-figure" aria-labelledby="units-title-en" aria-describedby="units-desc-en">
+          <p class="production-kicker">Workload census</p><h4 id="units-title-en">Nineteen project, asset and patch dimensions</h4>
+          <div class="atlas-scroll" tabindex="0" role="region" aria-label="Project statistics, horizontally scrollable"><object data="assets/images/production-atlas/workload.en.svg" type="image/svg+xml" width="740" height="752" aria-label="Mean, median and maximum for nineteen GameDevBench project and patch measurements"><a href="assets/images/production-atlas/workload.en.svg">Open chart</a></object></div>
+          <figcaption id="units-desc-en">Files, script lines, serialized scenes, nodes, images, audio and patch edits retain their own units. The values describe task project states and reference patches. Source: <a href="https://arxiv.org/html/2602.11103v2">GameDevBench, detailed statistics, Table 3</a>.</figcaption>
+        </figure>
+        </details>
+
+<h3 id="gap-content">Code is only a fraction of the pipeline</h3>
+        <p>In standard software engineering, source code defines both the application architecture and its execution logic. In 3D game development, code represents merely the coordinating connective tissue atop an immense, heterogeneous asset iceberg. Modern commercial titles are dominated by staggering content volumes: Rockstar Games disclosed that <em>Red Dead Redemption 2</em> required roughly <strong>300,000 individual animations, 500,000 lines of recorded dialogue, and motion-capture performances from 1,200 actors</strong>, while Larian Studios authored over <strong>174 cinematic hours</strong> and <strong>600 unique spells and actions</strong> for <em>Baldur's Gate 3</em>. <sup id="gap-ref-4-1" role="doc-noteref"><a href="#gap-source-4" class="footnote" rel="footnote">7</a></sup> <sup id="gap-ref-5-1" role="doc-noteref"><a href="#gap-source-5" class="footnote" rel="footnote">8</a></sup></p>
+        <p>Crucially, game engineering is defined by strict cross-discipline coherence across this asset topology. Code cannot execute in a vacuum; it binds dynamically to skeletal hierarchies, blend-shape weights, animation state transitions, spatial audio occlusion buses, and camera-dependent viewports. Similarly, level design couples decorative 3D geometry with invisible, functional contracts: collision hulls, AI navigation meshes, combat engagement bounds, and level-streaming trigger volumes. A trivial script alteration—such as adjusting character movement acceleration or scaling a mesh—ripples through this entire dependency graph, breaking root-motion synchrony, clipping camera occlusion sweeps, and invalidating pathfinding nodes. Production requires maintaining continuous integration across this art-code contract, an operational reality that code-only agents cannot perceive.</p>
+
+        <h3 id="gap-integration">Isolated components rarely work together on first try</h3>
+        <p>The true bottleneck of autonomous game engineering emerges when isolated modules must compose into a unified runtime loop. When benchmarks move from synthetic snippets to multi-system architectures, agent competence drops precipitously. In GameEngineBench—which evaluated 110 native C++ tasks across nine complex Unreal Engine projects—the highest-performing model configuration achieved only <strong>55.5% pass@1</strong>, while <strong>31 tasks</strong> remained completely unsolved across all twelve evaluated model configurations. <sup id="gap-ref-6-1" role="doc-noteref"><a href="#gap-source-6" class="footnote" rel="footnote">9</a></sup> The empirical failure modes were overwhelmingly architectural: lifecycle mismanagement during actor destruction, initialization race conditions across engine tick groups, unhandled network replication authority, and cross-subsystem state corruption.</p>
+        <p>Subsystems that appear flawless in unit isolation frequently collapse when composed under live player interactions. An inventory manager, dialogue tree, combat state machine, and persistence layer must seamlessly arbitrate arbitrary, asynchronous player input sequences across millions of continuous execution frames. Furthermore, in game development, functional execution is only the baseline: gameplay correctness is fundamentally perceptual and temporal. A weapon firing script can compile cleanly and register damage events, yet fail entirely as game design if hit-stop micro-pauses, camera recoil impulses, spatial sound attenuation, and enemy hit-reaction montages desynchronize by even three frames. Coding agents optimized for static code correctness lack the temporal reasoning required to tune game feel.</p>
+
+        <details class="atlas-details"><summary>Unreal result details · 13 configurations</summary>
+        <figure class="production-figure atlas-figure" aria-labelledby="cliff-title-en" aria-describedby="cliff-desc-en">
+          <p class="production-kicker">Native Unreal integration</p><h4 id="cliff-title-en">Every configuration in the released Unreal result figure</h4>
+          <div class="atlas-scroll" tabindex="0" role="region" aria-label="Unreal configuration scores, horizontally scrollable"><object data="assets/images/production-atlas/engine.en.svg" type="image/svg+xml" width="740" height="462" aria-label="Thirteen plotted GameEngineBench configurations and calibrated pass at one"><a href="assets/images/production-atlas/engine.en.svg">Open chart</a></object></div>
+          <figcaption id="cliff-desc-en">The 110-task evaluation retains each model and reasoning-effort setting, including configurations well below the leader. Source: <a href="https://arxiv.org/html/2607.03525v2#S6.F4">GameEngineBench, Figure 4</a>.</figcaption>
+        </figure>
+        </details>
+
+<h3 id="gap-delivery">Hard frame budgets and strict platform compliance</h3>
+        <p>Unlike web backends where latency spikes can be buffered or retried, a real-time game engine executes under uncompromising hardware deadlines. A target of 60 FPS grants an absolute ceiling of <strong>16.7 milliseconds per frame</strong> (33.3 ms at 30 FPS) to orchestrate draw-call submission, physics collision resolution, animation blend trees, AI pathfinding queries, dynamic audio mixing, and background streaming. Code generated by LLM agents—frequently replete with heap allocations inside per-tick updates (such as Godot's <code>_process</code> or Unreal's <code>Tick</code>), unpooled instantiate/destroy churn, and unculled draw calls—may pass a five-second unit harness, only to trigger catastrophic garbage-collection stutter, VRAM fragmentation, or memory leaks under sustained gameplay.</p>
+        <p>Beyond runtime performance, production delivery demands satisfying rigorous platform compliance and certification standards. On Steam, <em>Cyberpunk 2077</em> supports <strong>19 languages</strong>, requiring dynamic layout reflow, bidirectional text formatting, multilingual font fallback caches, and variable-length audio synchronization across dialog systems. <sup id="gap-ref-7-1" role="doc-noteref"><a href="#gap-source-7" class="footnote" rel="footnote">10</a></sup> Console certification suites, such as Microsoft’s Xbox Technical Requirements (XRs), subject the binary to adversarial edge cases: controller battery disconnects during combat, rapid user profile swapping, suspend-to-RAM and resume cycles without resource leakage, and backward-compatible save-data schema migration across game updates. <sup id="gap-ref-8-1" role="doc-noteref"><a href="#gap-source-8" class="footnote" rel="footnote">11</a></sup> An agent cannot be said to "build games" if its outputs disintegrate the moment a gamepad disconnects.</p>
+
+        <h3 id="gap-economics">Comparing API pennies with studio budgets</h3>
+        <p>A frequent talking point in frontier AI commentary is the dramatic cost disparity between LLM token inference and commercial game development budgets. Court filings revealed that Sony spent roughly <strong>$212 million</strong> over five years with a peak team exceeding 300 developers on <em>Horizon Forbidden West</em>, and <strong>$220 million</strong> over six years on <em>The Last of Us Part II</em>. <sup id="gap-ref-9-1" role="doc-noteref"><a href="#gap-source-9" class="footnote" rel="footnote">12</a></sup> By comparison, GameDevBench reports a median inference cost of just <strong>$0.522 per task</strong> for GPT-5.4 with visual feedback. <sup id="gap-ref-2-2" role="doc-noteref"><a href="#gap-source-2" class="footnote" rel="footnote">5</a></sup> Naive commentary often extrapolates this ratio to claim that autonomous AI will soon collapse AAA budgets to near-zero.</p>
+        <p>This comparison conflates micro-scale ticket repair with macro-scale software synthesis. That fifty-cent API receipt buys an isolated patch to an existing codebase where the engine scaffolding, asset pipelines, scene graphs, and gameplay rules were already solved by senior human engineers. Studio budgets are consumed by architectural exploration, iterative feel-tuning, cross-departmental pipeline authoring, continuous QA regression hardening, and performance profiling across thousands of hardware SKUs. Linear extrapolation from localized diff costs to end-to-end game delivery is a fundamental category error.</p>
+        <details class="atlas-details"><summary>Budget, staffing and content details · 13 cases</summary>
+        <figure class="production-figure atlas-figure" aria-labelledby="cost-title-en" aria-describedby="cost-desc-en">
+          <p class="production-kicker">Production inputs</p><h4 id="cost-title-en">Thirteen cases: budgets, years, people and authored content</h4>
+          <div class="atlas-scroll" tabindex="0" role="region" aria-label="Production inputs, horizontally scrollable"><object data="assets/images/production-atlas/production.en.svg" type="image/svg+xml" width="740" height="1135" aria-label="Production budgets, timelines, staffing roles, dialogue, animation and recording"><a href="assets/images/production-atlas/production.en.svg">Open chart</a></object></div>
+          <figcaption id="cost-desc-en">Currency, accounting scope and staffing population are attached to each observation. Control retains its €20–30m range; Hellblade reports an average team, not a peak. Sources: Sony court reporting; CD PROJEKT disclosures; <a href="https://www.pcgamesinsider.biz/news/69553/devcom-2019-budget-for-remedys-control-between-20m-and-30m/">Remedy's Devcom talk</a>; <a href="https://www.unrealengine.com/developer-interviews/exploring-the-mindset-behind-hellblade-senuas-sacrifice">Ninja Theory's interview</a>; <a href="https://bethesda.net/en-US/news/bringing-voice-to-fallout-4">Bethesda's recording account</a>. Per-case sources are retained in the data.</figcaption>
+        </figure>
+        </details>
+
+<p>Empirical industry telemetry corroborates this divide. The 2026 GDC State of the Game Industry survey (spanning over 2,300 game professionals) found that while 36% of developers incorporate generative AI into their workflows, adoption remains strictly concentrated in copilot-style assistance: <strong>47% use it for code suggestions, 35% for rapid ideation and prototyping, and 19% for draft asset generation</strong>. <sup id="gap-ref-10-1" role="doc-noteref"><a href="#gap-source-10" class="footnote" rel="footnote">13</a></sup> Autonomous end-to-end development is simply not occurring in production studios.</p>
+        <p>The decisive benchmark question is therefore not whether an agent can fix an isolated script error inside an established repository, but whether an agent can consume a comprehensive, formal game design specification and independently engineer a coherent, playable 3D game that satisfies engine architecture, asset contracts, and runtime behavioral criteria. Closing this measurement gap is the primary engineering motivation behind GameIndex and the Task Factory.</p>
+
+        <h3 id="gap-delivery-atlas">A broader production sample: 73 released 3D game editions</h3>
+        <p>To quantify the concrete delivery envelopes of real-world 3D titles, our empirical census examines <strong>73 commercially released 3D game editions</strong> spanning major production tiers. Across this dataset, <strong>27</strong> releases demand at least 100 GB of storage, <strong>21</strong> require at least 16 GB of system RAM, <strong>15</strong> support 20 or more localized language/region packages, and <strong>11</strong> provide full audio in only a single primary language. The exact-value storage distribution exhibits a <strong>75 GB median and a 55–125 GB interquartile range</strong>. These figures characterize the publisher-mandated delivery baselines that any autonomous production pipeline must eventually satisfy.<sup id="atlas-ref-steam-2" role="doc-noteref"><a href="#atlas-source-steam" class="footnote" rel="footnote">14</a></sup></p>
+        <figure class="production-figure atlas-figure" aria-labelledby="atlas-distribution-title-en">
+          <p class="production-kicker">Distributions</p><h4 id="atlas-distribution-title-en">Storage, RAM and localization: the full sample distributions</h4>
+          <div class="atlas-scroll" tabindex="0" role="region" aria-label="Release distributions, horizontally scrollable"><object data="assets/images/production-atlas/distribution.en.svg" type="image/svg+xml" width="740" height="446" aria-label="Four distributions with sample sizes, quartiles, medians and ranges"><a href="assets/images/production-atlas/distribution.en.svg">Open chart</a></object></div>
+          <figcaption>Red dots represent sampled releases; blue bands mark the interquartile range, with a median line. Quartiles use inclusive linear interpolation. Exact storage statistics use 69 entries; the full list below retains one 46+ GB entry and three missing storage values. Source: publisher-maintained Steam listings, November 5, 2026.</figcaption>
+        </figure>
+        <details class="atlas-details"><summary>Release-by-release data · 73 editions × four fields</summary>
+        <figure class="production-figure atlas-figure" aria-labelledby="atlas-delivery-title-en">
+          <p class="production-kicker">All sampled releases</p><h4 id="atlas-delivery-title-en">Seventy-three editions × four delivery dimensions</h4>
+          <div class="atlas-scroll" tabindex="0" role="region" aria-label="All release requirements, horizontally scrollable"><object data="assets/images/production-atlas/delivery.en.svg" type="image/svg+xml" width="740" height="2111" aria-label="Storage, minimum RAM, supported locales and full-audio locales for every sampled release"><a href="assets/images/production-atlas/delivery.en.svg">Open chart</a></object></div>
+          <figcaption>Each row is one Steam release/edition, ordered by listed storage. Bars use separate column scales: 200 GB, 16 GB, 30 locales and 20 full-audio locales. Language/locale support and full-audio support are counted separately. App IDs, complete titles, original requirements and source URLs are included in the downloadable data.</figcaption>
+        </figure>
+        </details>
+
+        <h3 id="gap-agent-atlas">Complete result series, not just the winning configurations</h3>
+        <p>Evaluating coding agents purely by peak leaderboard scores creates a distorted perception of engineering capability. To understand how contemporary models actually behave across complex game-development workflows, the following empirical atlas unpacks six benchmark series into <strong>116 distinct benchmark–configuration evaluations</strong>. Spanning 32 native Unity configurations, 28 Godot task variants, 20 gameplay logic setups, 12 project-scale stress tests, and native Unreal integration suites, this dataset records what happens across the entire cohort—including sub-optimal reasoning configurations and severe failure modes.</p>
+
+        <h4>Macro benchmark outcomes and the simulation ceiling</h4>
+        <p>Across all 116 configurations, a stark divergence emerges between localized milestone progression and strict simulation invariance. In isolated testbeds like UnityBench, coding agents achieve a median milestone completion of <strong>62.39%</strong> (with top-tier configurations reaching 72.49%). However, when evaluation demands strict, whole-task simulation pass rates, performance drops sharply: median solve rates fall to <strong>35.85%</strong> on GameDevBench Full and plunge to <strong>30.56%</strong> on GameLogicBench under tick-level invariant verification. In native Unreal C++ (GameEngineBench), the cohort median sits at just <strong>21.82% pass@1</strong>, with 31 tasks remaining completely unsolved across all models.<sup id="design-ref-unitybench-4" role="doc-noteref"><a href="#design-source-unitybench" class="footnote" rel="footnote">15</a></sup></p>
+        <p>Crucially, the data reveals a profound penalty for interface modality. On UnityBench, computer-use agents (relying on raw visual GUI control) suffer a catastrophic drop to a median of <strong>15.47%</strong> milestone completion—trailing programmatic code-editing agents by nearly 47 percentage points. Furthermore, when full-game generation is judged on holistic rubric quality (GameCraft-Bench), the cohort median reaches only <strong>24.10 out of 100</strong>, reflecting superficial prototypes that lack playable depth. Most tellingly, on realistic repository scales (JamBench), runtime stability drops to a median of <strong>5.00%</strong>: when dropped into large multi-file architectures, agents produce code that crashes or desynchronizes within 30 seconds 95% of the time.<sup id="design-ref-unitybench-5" role="doc-noteref"><a href="#design-source-unitybench" class="footnote" rel="footnote">15</a></sup><sup id="production-ref-gamecraft-2" role="doc-noteref"><a href="#production-source-gamecraft" class="footnote" rel="footnote">16</a></sup></p>
+
+        <details class="atlas-details"><summary>Benchmark outcome distributions · Seven evaluation cohorts</summary>
+        <figure class="production-figure atlas-figure" aria-labelledby="atlas-performance-summary-en">
+          <p class="production-kicker">Outcome distributions</p><h4 id="atlas-performance-summary-en">Medians, quartiles and ranges across reported configurations</h4>
+          <div class="atlas-scroll" tabindex="0" role="region" aria-label="Outcome distributions"><object data="assets/images/production-atlas/performance.en.svg" type="image/svg+xml" width="740" height="495" aria-label="Configuration outcome distributions for seven cohorts"><a href="assets/images/production-atlas/performance.en.svg">Open chart</a></object></div>
+          <figcaption>Whiskers show minimum–maximum, blue bands Q1–Q3 and red lines the median. Each cohort retains its own task, milestone, rubric or runtime-stability metric.</figcaption>
+        </figure>
+        </details>
+
+        <h4>Skill asymmetry, difficulty cliffs, and repository scale decay</h4>
+        <p>Disaggregating performance across 23 granular metric dimensions exposes where coding agents hit architectural ceilings. The most pronounced effect is the steep <strong>difficulty cliff</strong>: on UnityBench, coding configurations achieve an <strong>84.85% median milestone score on Easy tasks</strong>, dropping to <strong>59.93% on Medium</strong>, and collapsing to <strong>37.85% on Hard</strong> (with some configurations bottoming out at 3.90%). Agents handle isolated, predictable logic with high competence, but experience catastrophic failure when tasks require cross-system orchestration.<sup id="design-ref-unitybench-6" role="doc-noteref"><a href="#design-source-unitybench" class="footnote" rel="footnote">15</a></sup></p>
+        <p>This fragility mirrors a clear <strong>engine skill asymmetry</strong>. In UnityBench, agents score highest in tasks with high syntax regularity and self-contained scope: Editor tooling (median <strong>75.80%</strong>) and Particle/Shader effects (median <strong>76.79%</strong>). Conversely, performance deteriorates in multi-component domain areas: UI layout (<strong>58.75%</strong>), Animation blend trees (<strong>62.70%</strong>), and reaches its nadir in <strong>Scene hierarchy and graph construction (48.67% median)</strong>. Agents struggle fundamentally with establishing spatial parent-child transforms, prefab references, and inspector bindings across scene graphs.<sup id="design-ref-unitybench-7" role="doc-noteref"><a href="#design-source-unitybench" class="footnote" rel="footnote">15</a></sup></p>
+        <p>This structural weakness is amplified by <strong>repository scale</strong>. JamBench's controlled code-masking ablations show that on small projects, missing function completion achieves an <strong>80.4% median runtime stability</strong>. On medium projects, this drops to <strong>38.9%</strong>; on large projects, stability collapses to <strong>5.0%</strong> (and just 1.8% when reconstructing entire script files). In subjective evaluation (GameCraft), while agents achieve a modest 32.33/100 on basic mechanics, they score only <strong>22.59/100 on content depth</strong> and <strong>18.73/100 on artistic polish</strong>. Current agents can generate isolated toy mechanics, but their architectural cohesion dissolves as project volume expands.<sup id="gap-ref-12-2" role="doc-noteref"><a href="#gap-source-12" class="footnote" rel="footnote">17</a></sup><sup id="production-ref-gamecraft-3" role="doc-noteref"><a href="#production-source-gamecraft" class="footnote" rel="footnote">16</a></sup></p>
+
+        <details class="atlas-details"><summary>Metric distributions · Difficulty tiers, development skills, and project scale (23 dimensions)</summary>
+        <figure class="production-figure atlas-figure" aria-labelledby="atlas-dimension-summary-en">
+          <p class="production-kicker">Twenty-three metric distributions</p><h4 id="atlas-dimension-summary-en">Difficulty, development skills, content quality and project scale</h4>
+          <div class="atlas-scroll" tabindex="0" role="region" aria-label="Skill and difficulty distributions"><object data="assets/images/production-atlas/dimensions.en.svg" type="image/svg+xml" width="740" height="899" aria-label="Twenty-three distributions across difficulty tiers, Unity skills, rubric categories and project masks"><a href="assets/images/production-atlas/dimensions.en.svg">Open chart</a></object></div>
+          <figcaption>Unity covers 32 coding configurations; GameCraft seven rubric-scored configurations; JamBench nine direct-generation configurations, including one SFT model. JamBench's 2D runtime-stability metric checks 30 seconds without input. All score scales run from 0 to 100.</figcaption>
+        </figure>
+        </details>
+
+        <h4>Operational economics: multi-turn exploration and heavy context churn</h4>
+        <p>Examining resource telemetry across twelve operational indicators dismantles the misconception that agentic game generation operates as a rapid, zero-shot pipeline. Solving real engine tasks requires extensive, iterative search loops: on GameLogicBench, sessions average a median of <strong>37.2 dialogue turns and 38.1 tool invocations per task</strong> (reaching up to 57.8 turns and 56.9 tool calls in complex scenarios).<sup id="gap-ref-13-2" role="doc-noteref"><a href="#gap-source-13" class="footnote" rel="footnote">18</a></sup></p>
+        <p>This multi-turn reasoning imposes substantial computational and temporal overhead. In GameLogicBench, the mean context footprint per task requires <strong>184.4k new input tokens, 35.9k output tokens, and an immense 1.63 million cached context-read tokens</strong> (peaking at over 5.1 million tokens on protracted debugging trajectories). In UnityBench, where agents must inspect scene graphs, edit C# files, and invoke compiler checks, the median execution time is <strong>37.2 wall-clock minutes per task</strong> (with configurations routinely exceeding an hour), driving mean API costs to a median of <strong>$17.43 per task</strong> (and up to $62.77). Autonomous game engineering is not instantaneous code generation; it is a heavy, compute-intensive process of hypothesis formulation, execution trial, and compilation recovery.<sup id="gap-ref-13-3" role="doc-noteref"><a href="#gap-source-13" class="footnote" rel="footnote">18</a></sup><sup id="design-ref-unitybench-8" role="doc-noteref"><a href="#design-source-unitybench" class="footnote" rel="footnote">15</a></sup></p>
+
+        <details class="atlas-details"><summary>Resource distributions · Cost, execution time, tool invocations, and token traffic (12 metrics)</summary>
+        <figure class="production-figure atlas-figure" aria-labelledby="atlas-resource-summary-en">
+          <p class="production-kicker">Twelve resource distributions</p><h4 id="atlas-resource-summary-en">Cost, wall-clock time, tool calls and context traffic</h4>
+          <div class="atlas-scroll" tabindex="0" role="region" aria-label="Resource distributions"><object data="assets/images/production-atlas/resource_summary.en.svg" type="image/svg+xml" width="740" height="567" aria-label="Twelve resource distributions with configuration sample sizes"><a href="assets/images/production-atlas/resource_summary.en.svg">Open chart</a></object></div>
+          <figcaption>Each row's interval uses its own zero-to-maximum scale. Units distinguish per-task means, per-task medians and the GameLogicBench total over 72 tasks. Missing prices are excluded from that row's sample size. Sources and individual observations are available in the expanded details and JSON.</figcaption>
+        </figure>
+        </details>
+        <details class="atlas-details"><summary>Complete per-configuration results, costs and tool profiles</summary>
+        <figure class="production-figure atlas-figure" aria-labelledby="atlas-unity-title-en">
+          <p class="production-kicker">Unity · native 3D</p><h4 id="atlas-unity-title-en">Thirty-six configurations × eleven score dimensions</h4>
+          <div class="atlas-scroll" tabindex="0" role="region" aria-label="Complete Unity results, horizontally scrollable"><object data="assets/images/production-atlas/unity.en.svg" type="image/svg+xml" width="740" height="1539" aria-label="All UnityBench coding and computer-use configurations, difficulty tiers and seven skill categories"><a href="assets/images/production-atlas/unity.en.svg">Open chart</a></object></div>
+          <figcaption>32 coding configurations and four computer-use configurations on 77 tasks. All score cells are task-averaged milestone percentages. Skill columns cover UI, animation, editor operations, scenes, particles/shaders, physics and miscellaneous workflows. Source: <a href="https://arxiv.org/html/2610.35980v1#S4.T3">UnityBench-Mini3D, Table 3</a>.</figcaption>
+        </figure>
+        <figure class="production-figure atlas-figure" aria-labelledby="atlas-logic-title-en">
+          <p class="production-kicker">Runtime mechanics</p><h4 id="atlas-logic-title-en">Twenty configurations: Atom, Combo, Repo, turns and cost</h4>
+          <div class="atlas-scroll" tabindex="0" role="region" aria-label="Complete game-logic results, horizontally scrollable"><object data="assets/images/production-atlas/logic.en.svg" type="image/svg+xml" width="740" height="779" aria-label="All GameLogicBench configurations with four solve rates, mean turns and total evaluation cost"><a href="assets/images/production-atlas/logic.en.svg">Open chart</a></object></div>
+          <figcaption>Atom, Combo and Repo contain 21, 28 and 23 tasks. Turns are means per task; USD is the total over all 72 tasks. Source: <a href="https://arxiv.org/html/2609.21562v2#S4.T3">GameLogicBench, Table 3</a>.</figcaption>
+        </figure>
+        <figure class="production-figure atlas-figure" aria-labelledby="atlas-completion-title-en">
+          <p class="production-kicker">Quality rubric</p><h4 id="atlas-completion-title-en">Seven engine-game stacks across five rubric dimensions</h4>
+          <div class="atlas-scroll" tabindex="0" role="region" aria-label="Complete completion and quality results, horizontally scrollable"><object data="assets/images/production-atlas/completion.en.svg" type="image/svg+xml" width="740" height="362" aria-label="All GameCraft rubric categories for 140 Godot tasks"><a href="assets/images/production-atlas/completion.en.svg">Open chart</a></object></div>
+          <figcaption>Mean rubric scores out of 100 across 140 Godot tasks, split into overall, mechanics, depth, functional visuals and art. These are averaged ratings, not strict whole-task success rates. Source: <a href="https://arxiv.org/html/2606.17861v1">GameCraft-Bench, Table 4</a>.</figcaption>
+        </figure>
+        <figure class="production-figure atlas-figure" aria-labelledby="atlas-jamer-title-en">
+          <p class="production-kicker">Scale and completion scope</p><h4 id="atlas-jamer-title-en">Twelve configurations × three project sizes × three masks</h4>
+          <div class="atlas-scroll" tabindex="0" role="region" aria-label="Complete project-scale results, horizontally scrollable"><object data="assets/images/production-atlas/jamer.en.svg" type="image/svg+xml" width="740" height="503" aria-label="JamBench runtime stability across models, code agents, project sizes and completion masks"><a href="assets/images/production-atlas/jamer.en.svg">Open chart</a></object></div>
+          <figcaption>Eight base models, one SFT model and three Claude Code configurations. Function, Script and All refer to the missing-code mask. L3a measures 30-second runtime stability without input; these are 2D Godot projects. Source: <a href="https://arxiv.org/html/2606.19830v2#A2.T6">JAMER, Appendix B, Table 6</a>.</figcaption>
+        </figure>
+        <figure class="production-figure atlas-figure" aria-labelledby="atlas-gamedev-title-en">
+          <p class="production-kicker">Observation and inference</p><h4 id="atlas-gamedev-title-en">All twenty-eight paper configurations, including media ablations</h4>
+          <div class="atlas-scroll" tabindex="0" role="region" aria-label="Complete GameDevBench results, horizontally scrollable"><object data="assets/images/production-atlas/gamedev.en.svg" type="image/svg+xml" width="740" height="1010" aria-label="All GameDevBench paper configurations with core/full success, median tokens and cost"><a href="assets/images/production-atlas/gamedev.en.svg">Open chart</a></object></div>
+          <figcaption>S = screenshot access; V = video instructions. Core is the original task set; Full adds derived task variants. They are different task populations. Tokens and USD are per-task medians. Source: <a href="https://arxiv.org/html/2602.11103v2#A8.T4">GameDevBench, Appendix H.1, Table 4</a>.</figcaption>
+        </figure>
+        <figure class="production-figure atlas-figure" aria-labelledby="atlas-resources-title-en">
+          <p class="production-kicker">Resource profiles</p><h4 id="atlas-resources-title-en">Cost and wall-clock time across thirty-six configurations</h4>
+          <div class="atlas-scroll" tabindex="0" role="region" aria-label="Complete resource profiles, horizontally scrollable"><object data="assets/images/production-atlas/resources.en.svg" type="image/svg+xml" width="740" height="1544" aria-label="Per-task Unity API costs and wall-clock times"><a href="assets/images/production-atlas/resources.en.svg">Open chart</a></object></div>
+          <figcaption>Mean API USD and wall-clock minutes per task for every UnityBench configuration. Bars scale independently within each column. Source: <a href="https://arxiv.org/html/2610.35980v1#S4.T3">UnityBench, Table 3</a>.</figcaption>
+        </figure>
+        <figure class="production-figure atlas-figure" aria-labelledby="atlas-inference-title-en">
+          <p class="production-kicker">Harness behavior</p><h4 id="atlas-inference-title-en">Twenty tool-use profiles and their context traffic</h4>
+          <div class="atlas-scroll" tabindex="0" role="region" aria-label="Tool and token profiles, horizontally scrollable"><object data="assets/images/production-atlas/inference.en.svg" type="image/svg+xml" width="740" height="740" aria-label="Inspection, modification, execution and other tool shares, call counts and token traffic"><a href="assets/images/production-atlas/inference.en.svg">Open chart</a></object></div>
+          <figcaption>Stack colors run left-to-right: inspection, modification, execution, other. Calls are mean tool calls per session; new-input, cache-read and output are mean thousand tokens per task. Sources: <a href="https://arxiv.org/html/2609.21562v2">GameLogicBench, Tables 8 and 11</a>.</figcaption>
+        </figure>
+        </details>
+
+        <h3 id="gap-data">Data and metric definitions</h3>
+        <details class="factory-details production-source-table">
+          <summary>Detailed figures, task scopes and scoring units</summary>
+        <div class="table-wrap">
+          <table class="article-table" id="production-gap-data">
+            <caption>Public agent evaluations and production examples. Live results are recorded as of November 4, 2026; paper results retain their evaluation dates.</caption>
+            <thead><tr><th scope="col">Dimension</th><th scope="col">Reported figures</th><th scope="col">What is counted</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Godot task performance</th><td>333 tasks; best live score 70.6%.</td><td>Task-level pass@1, not whole-game completion. <sup id="gap-ref-1-2" role="doc-noteref"><a href="#gap-source-1" class="footnote" rel="footnote">1</a></sup></td></tr>
+              <tr><th scope="row">Task size</th><td>Reference patches average 4.7 files and 114.1 changed lines.</td><td>Script and scene-file changes, not exclusively program code. <sup id="gap-ref-2-3" role="doc-noteref"><a href="#gap-source-2" class="footnote" rel="footnote">5</a></sup></td></tr>
+              <tr><th scope="row">Visual development</th><td>Gameplay 51.4%; 3D graphics 38.4%; 2D graphics/animation 33.0%; UI 32.0%.</td><td>June paper's averages across eight agents with visual feedback, not the current leader's category scores. <sup id="gap-ref-2-4" role="doc-noteref"><a href="#gap-source-2" class="footnote" rel="footnote">5</a></sup></td></tr>
+              <tr><th scope="row">UE integration</th><td>9 projects, 110 tasks; best 55.5%; 31 unsolved by all configurations.</td><td>12 configurations in the July paper. <sup id="gap-ref-6-2" role="doc-noteref"><a href="#gap-source-6" class="footnote" rel="footnote">9</a></sup></td></tr>
+              <tr><th scope="row">End-to-end generation</th><td>AutoUE evaluates 20 game-generation tasks.</td><td>Scene, interaction and code generation; primarily LLM-based judging. <sup id="gap-ref-3-2" role="doc-noteref"><a href="#gap-source-3" class="footnote" rel="footnote">6</a></sup></td></tr>
+              <tr><th scope="row">Per-task model cost</th><td>GPT-5.4 with visual feedback: $0.522 median; 52.0% pass@1.</td><td>A particular configuration in the June paper; not a full game's total cost. <sup id="gap-ref-2-5" role="doc-noteref"><a href="#gap-source-2" class="footnote" rel="footnote">5</a></sup></td></tr>
+              <tr><th scope="row">AAA budget and staffing</th><td><em>Horizon Forbidden West</em>: $212m / 5 years / 300+ peak FTEs. <em>The Last of Us Part II</em>: $220m / roughly 6 years / around 200 peak FTEs.</td><td>Development excludes marketing. Peak employees are not the cumulative count of all contributors. <sup id="gap-ref-9-2" role="doc-noteref"><a href="#gap-source-9" class="footnote" rel="footnote">12</a></sup></td></tr>
+              <tr><th scope="row">Animation and dialogue</th><td><em>Red Dead Redemption 2</em>: about 300,000 animations, 500,000 dialogue lines and 1,200 actors.</td><td>Production figures disclosed in a 2018 interview. <sup id="gap-ref-4-2" role="doc-noteref"><a href="#gap-source-4" class="footnote" rel="footnote">7</a></sup></td></tr>
+              <tr><th scope="row">Narrative and interactions</th><td><em>Baldur's Gate 3</em>: 174+ cinematic hours and 600+ spells/actions.</td><td>Total cinematic content, not one playthrough's duration. <sup id="gap-ref-5-2" role="doc-noteref"><a href="#gap-source-5" class="footnote" rel="footnote">8</a></sup></td></tr>
+              <tr><th scope="row">Localization</th><td><em>Cyberpunk 2077</em>: 19 supported languages on Steam.</td><td>Language support does not imply full voice-over in every language. <sup id="gap-ref-7-2" role="doc-noteref"><a href="#gap-source-7" class="footnote" rel="footnote">10</a></sup></td></tr>
+              <tr><th scope="row">Industry adoption</th><td>2,300+ survey respondents; 36% use generative AI. Among users: code assistance 47%, prototyping 35%, assets 19%.</td><td>Self-reported use; application categories allow multiple answers. <sup id="gap-ref-10-2" role="doc-noteref"><a href="#gap-source-10" class="footnote" rel="footnote">13</a></sup></td></tr>
+                          <tr><th scope="row">Task granularity (comparator)</th><td>SWE-bench Verified: 500 instances; average 1.25 files and 14.3 changed lines.</td><td>Computed from the public instances, not an agent score. <sup id="gap-ref-11-1" role="doc-noteref"><a href="#gap-source-11" class="footnote" rel="footnote">19</a></sup></td></tr>
+              <tr><th scope="row">Project-level reconstruction</th><td>JamBench: 300 verified Godot projects; runtime pass 80.4% on small projects against 5.7% on large ones, across 9 models.</td><td>Compile and behaviour scores from a deterministic pipeline; the small/large split follows the paper's Task2a. <sup id="gap-ref-12-1" role="doc-noteref"><a href="#gap-source-12" class="footnote" rel="footnote">17</a></sup></td></tr>
+              <tr><th scope="row">Gameplay rules</th><td>GameLogicBench: 72 tasks, 403 scenarios, 1,451 test cases; best 52.8%.</td><td>Rules checked at every simulation tick; scenarios are evaluator-selected. <sup id="gap-ref-13-1" role="doc-noteref"><a href="#gap-source-13" class="footnote" rel="footnote">18</a></sup></td></tr>
+              <tr><th scope="row">Multi-turn lifecycle</th><td>GameXpert-Bench: 97 generation tasks, 100 repair tasks and 17 six-turn chains; best repair Strict score 39.0/100.</td><td>Strict summarizes near-complete multi-bug repair across three runs; it is not a simple percentage of bugs fixed. <sup id="gap-ref-15-1" role="doc-noteref"><a href="#gap-source-15" class="footnote" rel="footnote">20</a></sup></td></tr>
+</tbody>
+          </table>
+        </div>
+        </details>
+        <div class="factory-note atlas-methods"><p><strong>Sampling and source differences.</strong> The Steam sample is purposive and includes distinct editions, not 73 independent development projects. Requirements are publisher declarations, not measured installation sizes or performance. GameEngineBench's prose says twelve configurations while Figure 4 plots thirteen; the atlas transcribes all thirteen. GameDevBench's overview and detailed table differ on edited-node statistics; the workload chart uses the detailed Table 3. Missing values stay missing; budget scopes, currencies and staffing populations remain separate.</p></div>
+        <div class="factory-note">
+          <p><strong>Reading the comparison.</strong> Pass@1 counts one complete agent attempt per task; that attempt may include multiple edits and tool calls. The task scores, content totals, survey responses and historical budgets measure different things. The AAA examples are not industry averages, and these data do not establish a like-for-like production saving or a number of years until autonomous AAA delivery.</p>
+        </div>
+      </section>
+
+      <section aria-labelledby="game-agent-design">
+        <h2 id="game-agent-design">Training, inference, and harness design: what changes for 3D games?</h2>
+        <p class="article-meta">Research snapshot: <time datetime="2026-11-05">November 5, 2026</time>. Distinguishing empirical findings in recent literature from our architectural design decisions.</p>
+        <div class="factory-principle"><p><strong>Adapting coding agents to 3D games requires retaining repository-level tools while integrating engine-native telemetry: inspectable scene hierarchies, controllable simulation stepping, and programmatic execution evidence. Streaming raw screenshots cannot substitute for structured state.</strong></p></div>
+
+        <h3 id="design-state">The core shift: deep engine state rather than code-versus-image dualism</h3>
+        <p>Development agents differ fundamentally from gameplay agents. A gameplay policy selects runtime actions to navigate or complete levels; a development agent modifies source files, scene graphs, and asset configurations to satisfy a system specification. Automated playthroughs provide useful diagnostic telemetry, but navigating a level does not prove that underlying mechanics are correctly implemented. In software engineering, repository repair frameworks (such as SWE-agent) established the importance of dedicated tool interfaces. Visual interfaces are likewise not unique to games: SWE-bench Multimodal evaluated visual JavaScript applications using GUI evidence. <sup id="design-ref-aci-1" role="doc-noteref"><a href="#design-source-aci" class="footnote" rel="footnote">21</a></sup> <sup id="design-ref-multimodal-1" role="doc-noteref"><a href="#design-source-multimodal" class="footnote" rel="footnote">22</a></sup></p>
+        <p>3D game development introduces deeply coupled runtime state: source code, asset metadata, import caches, scene graphs, spatial transforms, physics layers, animation blend trees, and camera-dependent viewports. Much of this configuration serializes to disk as text, but a syntactically valid file edit does not ensure proper deserialization or runtime simulation. UnityBench-Mini3D demonstrates this across <strong>77 project tasks and 1,178 held-out milestone checks</strong> covering scene hierarchy, component fields, and runtime logic: programmatic assertions remain effective, provided they query internal engine state directly. <sup id="design-ref-unitybench-1" role="doc-noteref"><a href="#design-source-unitybench" class="footnote" rel="footnote">15</a></sup></p>
+
+        <h3 id="design-training">Training and evaluation units: executable project episodes over static code</h3>
+        <p>Software engineering benchmarks synthesize training tasks by combining executable environments with objective repair criteria, as seen in SWE-smith's <strong>50,000 instances across 128 repositories</strong> and DeepSWE's test-driven reinforcement learning. <sup id="design-ref-swesmith-1" role="doc-noteref"><a href="#design-source-swesmith" class="footnote" rel="footnote">23</a></sup> <sup id="design-ref-deepswe-1" role="doc-noteref"><a href="#design-source-deepswe" class="footnote" rel="footnote">24</a></sup> In 3D game engines, static code diffs are insufficient: the atomic unit of learning and evaluation must be an <strong>executable project episode</strong> containing a formal gameplay specification, initial scene assets, engine inspection interfaces, and verifiable player interaction traces. OpenGame demonstrated component-level RL on isolated 2D web modules evaluated by unit tests, but multi-system 3D engine projects require evaluating integrated scene graphs and cross-script state transitions. <sup id="design-ref-opengame-1" role="doc-noteref"><a href="#design-source-opengame" class="footnote" rel="footnote">25</a></sup></p>
+        <p>Effective synthetic tasks must isolate behavioral defects—such as broken animation transitions, inverted collision layers, or missing GUID references—within compiling projects. Reference implementations must demonstrate intended gameplay, while synthetic mutations must measurably fail specific assertions. Benchmark evaluation must enforce functional completion strictly: cosmetic visual fidelity cannot compensate for broken underlying mechanics.</p>
+
+        <h3 id="design-inference">Inference strategies: hypothesis-driven experiments over blind edits</h3>
+        <p>While visual telemetry can aid diagnosis—lifting GPT-5.4's pass@1 from <strong>41.1% to 52.0%</strong> on GameDevBench—streaming full editor screenshots at every step is computationally inefficient and often uninformative. <sup id="design-ref-gamedevbench-1" role="doc-noteref"><a href="#gap-source-2" class="footnote" rel="footnote">5</a></sup> In UnityBench-Mini3D, removing vision inputs actually improved Kimi K3's pass rate (by <strong>+1.89 points in Codely and +1.46 in OpenCode</strong>), whereas stripping engine inspection tools reduced GLM 5.2's score by <strong>7.44 points</strong>. These findings confirm that structured access to engine internals is the primary lever of competence; visual rendering is valuable primarily when evaluating spatial occlusion or presentation defects that state queries cannot capture. <sup id="design-ref-unitybench-2" role="doc-noteref"><a href="#design-source-unitybench" class="footnote" rel="footnote">15</a></sup></p>
+        <p>Consider a character that jumps but cannot jump again after landing. A screenshot cannot distinguish whether the collision sweep failed, the state machine remained airborne, or the jump counter failed to reset. Efficient diagnosis requires a step-controlled experiment: logging vertical velocity, ground-normal contacts, and state flags across the jump trajectory, then querying collision masks. Rendered frames serve a complementary purpose: checking camera framing, animation blending, or material artifacts. Agents must query state or visual modalities based on specific diagnostic hypotheses.</p>
+
+        <h3 id="design-verification">Verification architectures: decoupling functional mechanics from perceptual aesthetics</h3>
+        <p>Evaluating game implementations requires separating functional mechanics from aesthetic assessment. Data from SWE-Game highlights this boundary: across <strong>1,200 human-annotated assertions in 100 generated games</strong>, programmatic assertions achieved <strong>92.59% balanced accuracy</strong>, compared to <strong>78.41%</strong> for video-based VLM evaluators. Conversely, for presentation quality, rubric-guided visual judges correlated closely with human evaluations across 200 clips (<strong>Spearman ρ = 0.829</strong>). This supports a decoupled architecture: programmatic harnesses evaluate state and rule adherence, while visual rubrics evaluate rendering and readability. <sup id="design-ref-swegame-1" role="doc-noteref"><a href="#design-source-swegame" class="footnote" rel="footnote">26</a></sup></p>
+        <p>In the jump mechanic scenario, the test harness must verify lift-off, collision touchdown, and subsequent input responsiveness under step-controlled physics, rather than merely checking whether an animation asset is bound. Baseline runs without input verify that the character does not drift or bounce spontaneously. Furthermore, an automated player failing an obstacle course does not prove an implementation bug: pathfinding or input latency may be responsible. Preserving distinct traces for agent edits, player inputs, and verification probes ensures unambiguous failure attribution. Perceptual scores can then grade visual presentation without masking functional regressions.</p>
+
+        <h3 id="design-harness">Test harnesses: dual-loop execution and true graphics backends</h3>
+        <p>A 3D test harness coordinates two coupled execution loops: an <em>authoring loop</em> (inspecting project files, modifying scripts or scene assets, saving, and awaiting engine re-import and compilation) and an <em>interactive simulation loop</em> (resetting scenes, injecting timed input sequences over bounded simulation steps, and recording state telemetry and rendered frames). Tool outputs should tag the project commit, scene name, and exact simulation tick. State persistence is critical: UnityBench-Mini3D evaluates submissions by clearing intermediate library caches, re-importing assets, and executing both EditMode and PlayMode suites. Uncommitted editor state is insufficient; evaluation must run against clean project builds. <sup id="design-ref-unitybench-3" role="doc-noteref"><a href="#design-source-unitybench" class="footnote" rel="footnote">15</a></sup></p>
+        <p>Automated execution must also be distinguished from headless rendering. In Unity, <code>-batchmode</code> enables unattended command-line execution, while <code>-nographics</code> disables graphics initialization entirely. Passing compilation and physics tests under <code>-nographics</code> provides no assurance of shader compilation or material rendering. Visual evaluations require headless rendering with genuine graphics device emulation (such as Xvfb with Vulkan software rasterization). <sup id="design-ref-unity-cli-1" role="doc-noteref"><a href="#design-source-unity-cli" class="footnote" rel="footnote">27</a></sup></p>
+        <p>Resource profiling must record engine import and compilation latency, simulation duration, frame capture overhead, GPU memory footprint, and scene reset times alongside token usage. Running lightweight static checks prior to lengthy playthroughs conserves compute, while isolating model inference from engine execution preserves cluster throughput.</p>
+
+        <h3 id="design-comparison">Architectural comparison: SWE agents versus 3D game agents</h3>
+        <div class="table-wrap">
+          <table class="article-table" id="game-agent-design-data">
+            <caption>Design implications relative to repository-repair agents. These represent architectural recommendations grounded in published findings.</caption>
+            <thead><tr><th scope="col">Dimension</th><th scope="col">Reuse from SWE</th><th scope="col">Required additions for 3D game development</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Training examples</th><td>Executable environments, validated faults and successful repair trajectories.</td><td>Assets, scene configuration, import state and interaction evidence alongside the patch.</td></tr>
+              <tr><th scope="row">Observations</th><td>Code search, diffs, logs and test diagnostics.</td><td>Scene/component queries, spatial and temporal state, and targeted frames or clips.</td></tr>
+              <tr><th scope="row">Actions</th><td>File edits, shell execution and explicit tool schemas.</td><td>Persistent engine operations, scene reset, timed inputs and bounded simulation.</td></tr>
+              <tr><th scope="row">Reward and evaluation</th><td>Repair checks, regression checks and held-out evaluation.</td><td>Mechanic and progression checks plus a separate visual rubric; no cosmetic compensation for missing requirements.</td></tr>
+              <tr><th scope="row">Inference budget</th><td>Hypothesis-driven debugging and test-time candidate selection.</td><td>Choose between state inspection, a short intervention and a longer playthrough based on the unresolved question.</td></tr>
+              <tr><th scope="row">Runtime resources</th><td>Pinned dependencies, isolation, time limits and failure attribution.</td><td>Engine/import versions, rendering backend, graphics resources and simulation/reset costs.</td></tr>
+              <tr><th scope="row">Generalization</th><td>Project-separated training and evaluation.</td><td>Explicit tests of new mechanic combinations, layouts and asset families instead of only new faults in familiar games.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3 id="design-priority">Strategic priority: solve the environment and oracle first</h3>
+        <p>In designing GameIndex, our immediate priority is to build upon the established terminal and file-editing primitives of modern SWE agents by augmenting them with persistent engine introspection, resettable simulation loops, and contract-grounded verification oracles. Only after gathering rich diagnostic trajectories that thoroughly exercise these interfaces does specialized post-training or reinforcement learning become viable. Domain pre-training and end-to-end RL yield meaningful returns only when agent failures stem from reasoning limitations rather than sensory deprivation or broken evaluation harnesses.</p>
+        <div class="factory-note"><p><strong>Evidence boundary.</strong> The surveyed literature reflects heterogeneous task scopes and evaluation protocols; their scores cannot be combined into a unified leaderboard. OpenGame's empirical training results apply to 2D web games, while UnityBench-Mini3D and SWE-Game evaluate agents and verification harnesses. The native 3D training curriculum and dual-loop harness proposed above represent architectural deductions, not a demonstrated turnkey solution for autonomous AAA game production.</p></div>
+      </section>
+
+      <section aria-labelledby="contract">
+        <h2 id="contract">Core architecture: every task must prove its own validity</h2>
+        <p>A benchmark requires mutual alignment among three core components:</p>
+        <ol style="margin: 14px 0 18px 24px; line-height: 1.7;">
+          <li><strong>The specification</strong>: public requirements and constraints given to the agent.</li>
+          <li><strong>The reference implementation</strong>: observable runtime behavior of the original project.</li>
+          <li><strong>The verifier</strong>: automated test suites measuring state transitions and acceptance criteria.</li>
+        </ol>
+        <p>Clean compilation and zero runtime errors do not prove that gameplay mechanics work, nor do they confirm that the test suite can detect broken implementations.</p>
+        <p>Rather than relying on unverified exit codes, the pipeline collects structured audit evidence at every phase: discovery screens for genuine 3D engine logic; sandbox reproduction verifies deterministic reference execution; package isolation separates public prompts from private test suites; verifier qualification tests the evaluator against deliberate mutations; and calibration establishes difficulty baselines across reference models.</p>
+        <div class="factory-principle"><p><strong>Each pipeline stage hands off an immutable, content-addressed artifact backed by reproducible logs, leaving no ambiguity for the next stage.</strong></p></div>
+
+        <figure class="diagram pipeline-overview" aria-labelledby="pipeline-caption">
+          <svg class="pipeline-map" viewBox="0 0 720 566" role="img" aria-labelledby="pipeline-title pipeline-desc">
+            <title id="pipeline-title">From a pinned game source to a frozen benchmark release</title>
+            <desc id="pipeline-desc">Seven connected stages: discover and pin, reproduce, specify, materialize, qualify the task, calibrate and revise, then review and release. Solid nodes represent implemented source workflows or draft outputs. Open red nodes represent planned task-level gates.</desc>
+            <defs>
+              <marker id="pipeline-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--figure-ink)"/></marker>
+              <marker id="pipeline-arrow-planned" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--figure-accent)"/></marker>
+            </defs>
+            <g font-family="Lato, Calibri, Arial, sans-serif" fill="var(--figure-ink)">
+              <g fill="none" stroke="var(--figure-line)" marker-end="url(#pipeline-arrow)">
+                <path d="M20 50V110"/><path d="M20 124V184"/><path d="M20 198V258"/>
+                <path d="M346 44H432"/><path d="M346 118H432"/><path d="M346 192H432"/><path d="M346 266H432"/>
+              </g>
+              <g fill="none" stroke="var(--figure-accent)" stroke-dasharray="4 4" marker-end="url(#pipeline-arrow-planned)">
+                <path d="M20 272V332"/><path d="M20 346V406"/><path d="M20 420V480"/>
+                <path d="M346 340H432"/><path d="M346 414H432"/><path d="M346 488H432"/>
+              </g>
+              <g fill="var(--figure-ink)"><circle cx="20" cy="44" r="4"/><circle cx="20" cy="118" r="4"/><circle cx="20" cy="192" r="4"/><circle cx="20" cy="266" r="4"/></g>
+              <g fill="none" stroke="var(--figure-accent)" stroke-width="1.5"><circle cx="20" cy="340" r="4"/><circle cx="20" cy="414" r="4"/><circle cx="20" cy="488" r="4"/></g>
+              <g font-size="13" font-weight="700">
+                <a href="#discover"><text x="40" y="48">discover &amp; pin <tspan font-size="10.5" font-weight="400" fill="var(--figure-muted)">· implemented</tspan></text></a>
+                <a href="#reproduce"><text x="40" y="122">reproduce <tspan font-size="10.5" font-weight="400" fill="var(--figure-muted)">· source workflow implemented</tspan></text></a>
+                <a href="#specify"><text x="40" y="196">specify <tspan font-size="10.5" font-weight="400" fill="var(--figure-muted)">· draft pipeline implemented</tspan></text></a>
+                <a href="#package"><text x="40" y="270">package &amp; isolate <tspan font-size="10.5" font-weight="400" fill="var(--figure-muted)">· draft export only</tspan></text></a>
+                <a href="#qualify"><text x="40" y="344">qualify verifier <tspan font-size="10.5" font-weight="400" fill="var(--figure-accent)">· planned</tspan></text></a>
+                <a href="#revise"><text x="40" y="418">calibrate &amp; revise <tspan font-size="10.5" font-weight="400" fill="var(--figure-accent)">· planned</tspan></text></a>
+                <a href="#implementation"><text x="40" y="492">review &amp; release <tspan font-size="10.5" font-weight="400" fill="var(--figure-accent)">· planned</tspan></text></a>
+              </g>
+              <g font-size="11.5" fill="var(--figure-muted)">
+                <text x="40" y="68">identity · commit · inventory · grounded verdict</text>
+                <text x="40" y="142">source snapshot · runtime recipe · player route</text>
+                <text x="40" y="216">features · cases · evidence · starter contract</text>
+                <text x="40" y="290">public inputs · private verifier · author reference</text>
+                <text x="40" y="364">reference · starter · faults · repeat controls</text>
+                <text x="40" y="438">fixed trials · diagnosis · child revisions</text>
+                <text x="40" y="512">human approval of a frozen task revision</text>
+              </g>
+              <g fill="none" stroke="var(--figure-line)"><rect x="440" y="29" width="264" height="30" rx="3"/><rect x="440" y="103" width="264" height="30" rx="3"/><rect x="440" y="177" width="264" height="30" rx="3"/><rect x="440" y="251" width="264" height="30" rx="3"/></g>
+              <g fill="none" stroke="var(--figure-accent)" stroke-dasharray="4 3"><rect x="440" y="325" width="264" height="30" rx="3"/><rect x="440" y="399" width="264" height="30" rx="3"/><rect x="440" y="473" width="264" height="30" rx="3"/></g>
+              <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">
+                <text x="452" y="48">pinned source + screening receipt</text>
+                <text x="452" y="122">snapshot + runtime evidence</text>
+                <text x="452" y="196">frozen plan + specifications</text>
+                <text x="452" y="270">draft package (blocked/78)</text>
+                <text x="452" y="344">task qualification evidence</text>
+                <text x="452" y="418">trials + revision proposals</text>
+                <text x="452" y="492">approved immutable release</text>
+              </g>
+              <text x="20" y="550" font-size="10.5" fill="var(--figure-muted)">Solid nodes: implemented workflows or draft outputs. Open red nodes: planned task gates.</text>
+            </g>
+          </svg>
+          <figcaption id="pipeline-caption">The GameIndex production lifecycle. Stages represent dependency gates: task specifications can be drafted from inspected sources, but evaluator qualification requires a runnable sandbox reference. When an issue is discovered, revisions return to the exact affected stage.</figcaption>
+        </figure>
+        <p>The target scope of each game is locked in during initial selection. We will clarify ambiguities or fix environment dependencies, but we will not remove combat systems, level progression, or save mechanics simply because an agent struggles with them. Doing so would redefine success around model weaknesses, defeating the purpose of the benchmark.</p>
+      </section>
+
+      <section aria-labelledby="discover">
+        <h2 id="discover">1. Automated discovery and evidence-based screening</h2>
+        <p>The discovery crawler indexes GitHub repositories and curated game catalogs, deduplicating by repository identity while recording source provenance. Instead of filtering on star counts or archive status—which often filters out functional game jam entries and technical prototypes—the pipeline screens directly for runtime gameplay evidence.</p>
+        <p>Before inspection, the system pins the repository's commit hash and tree state. A screening agent then extracts targeted manifests, scene hierarchies, input maps, and main loop entry points. To bound resource costs, intake applies strict quotas: at most 10 files, 48 selective reads, 16 KiB snippet limits, and a 96 KiB context envelope from an initial download under 8 MiB.</p>
+        <p>Candidate screening evaluates three core criteria backed by line-level citations:</p>
+        <ol style="margin: 14px 0 18px 24px; line-height: 1.7;">
+          <li><strong>Is this a complete game project?</strong> (Excluding engine tutorials, component libraries, and UI templates).</li>
+          <li><strong>Does it feature genuine 3D rendering?</strong> (Distinguishing full 3D coordinate space and projection from 2D isometric sprites).</li>
+          <li><strong>Is there verifiable gameplay logic?</strong> (Verifying player controllers, update loops, and win/loss states).</li>
+        </ol>
+        <p>Acceptance requires exact line citations from scene files and source code for all three criteria. Deterministic heuristic filters (flagging documentation-only repositories or known non-game dependencies) run prior to any LLM calls. Repositories exceeding size limits or lacking conclusive snippets are deferred for manual inspection rather than rejected automatically.</p>
+        <details class="factory-details">
+          <summary>Screening campaign benchmark: 1,088 assignments, 996 model calls</summary>
+          <div class="table-wrap">
+            <table class="article-table">
+              <caption>November 2, 2026 campaign results. Counts refer to evaluated assignments.</caption>
+              <thead><tr><th scope="col">Outcome</th><th scope="col">Count</th><th scope="col">Next action</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Accepted</th><td>67</td><td>Promote to sandbox runtime preparation.</td></tr>
+                <tr><th scope="row">Rejected</th><td>765</td><td>Retain decision and citations in registry.</td></tr>
+                <tr><th scope="row">Uncertain</th><td>167</td><td>Queue for targeted evidence re-inspection.</td></tr>
+                <tr><th scope="row">Deferred</th><td>85</td><td>Allocate extended context allowance for manual review.</td></tr>
+                <tr><th scope="row">Unknown call outcome</th><td>1</td><td>Reconcile API receipt before re-attempting.</td></tr>
+                <tr><th scope="row">Source unavailable (404)</th><td>3</td><td>Log source repository as deleted or privatized.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Acceptance was 6.2% of total candidate assignments. These 67 accepted projects represent vetted source candidates—not yet fully qualified benchmark tasks.</p>
+        </details>
+        <p><strong>Stage Handoff:</strong> A verified repository identity, pinned commit hash, citation evidence pack, and structured intake receipt. Dependency licenses are recorded separately for legal distribution review.</p>
+      </section>
+
+      <section aria-labelledby="reproduce">
+        <h2 id="reproduce">2. Sandbox reproduction: verifying reference playability</h2>
+        <p>A source repository serves as a valid benchmark reference only if it builds, executes, and plays deterministically in an automated container.</p>
+        <p>During intake, the pipeline validates archive integrity, checking for unexpanded Git LFS pointers, missing submodules, or corrupt asset files. Projects are paired with container runtime profiles specifying the engine build (e.g., Godot 4.3, Unreal 5.4), virtual display drivers (Xvfb with software Vulkan), CPU/memory bounds, execution timeouts, and launch commands.</p>
+        <figure class="diagram runtime-flow" aria-labelledby="runtime-caption">
+          <svg viewBox="0 0 720 292" role="img" aria-labelledby="runtime-title runtime-desc">
+            <title id="runtime-title">Four runtime phases and the evidence needed for source qualification</title>
+            <desc id="runtime-desc">Build, launch, drive and observe must each exit zero. The report also needs the source snapshot, phase logs, matching observations, at least two frames, cleanup and no errors. Source qualification keeps evaluation readiness false and rights pending review.</desc>
+            <defs><marker id="runtime-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--figure-ink)"/></marker></defs>
+            <g font-family="Lato, Calibri, Arial, sans-serif" fill="var(--figure-ink)">
+              <g fill="none" stroke="var(--figure-line)"><rect x="16" y="38" width="140" height="52" rx="3"/><rect x="188" y="38" width="140" height="52" rx="3"/><rect x="360" y="38" width="140" height="52" rx="3"/><rect x="532" y="38" width="140" height="52" rx="3"/></g>
+              <g font-size="12.5" font-weight="700"><text x="30" y="60">build</text><text x="202" y="60">launch</text><text x="374" y="60">drive</text><text x="546" y="60">observe</text></g>
+              <g font-size="10.5" fill="var(--figure-muted)"><text x="30" y="79">exit 0</text><text x="202" y="79">exit 0</text><text x="374" y="79">exit 0</text><text x="546" y="79">exit 0</text></g>
+              <g stroke="var(--figure-ink)" fill="none" marker-end="url(#runtime-arrow)"><path d="M156 64H184"/><path d="M328 64H356"/><path d="M500 64H528"/><path d="M602 90V112"/></g>
+              <rect x="16" y="116" width="656" height="96" rx="3" fill="none" stroke="var(--figure-line)"/>
+              <text x="30" y="138" font-size="10.5" fill="var(--figure-muted)">A QUALIFIED SOURCE REPORT MUST ALSO CARRY</text>
+              <g fill="none" stroke="var(--figure-line)"><rect x="30" y="152" width="118" height="26" rx="3"/><rect x="158" y="152" width="104" height="26" rx="3"/><rect x="272" y="152" width="112" height="26" rx="3"/><rect x="394" y="152" width="96" height="26" rx="3"/><rect x="500" y="152" width="90" height="26" rx="3"/><rect x="600" y="152" width="58" height="26" rx="3"/></g>
+              <g font-size="10.5"><text x="42" y="169">source snapshot</text><text x="170" y="169">phase logs</text><text x="284" y="169">observation</text><text x="406" y="169">2 frames</text><text x="512" y="169">cleanup</text><text x="607" y="169">0 errors</text></g>
+              <text x="30" y="199" font-size="10.5" fill="var(--figure-muted)">Matching engine, version and route; measured state must satisfy the frozen checks.</text>
+              <g fill="none" stroke="var(--figure-accent)"><rect x="16" y="238" width="272" height="30" rx="3"/><rect x="300" y="238" width="272" height="30" rx="3"/></g>
+              <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="var(--figure-accent)"><text x="28" y="257">ready_for_evaluation = false</text><text x="312" y="257">rights_status = pending_review</text></g>
+              <text x="590" y="257" font-size="10.5" fill="var(--figure-muted)">source route only</text>
+            </g>
+          </svg>
+          <figcaption id="runtime-caption">Sandbox source reproduction proves that a specific player route runs cleanly under a target container profile. It establishes baseline feasibility, not full-game verifier coverage.</figcaption>
+        </figure>
+        <p>Execution runs in offline Docker containers isolated from orchestration infrastructure across four sequential phases:</p>
+        <ol style="margin: 14px 0 18px 24px; line-height: 1.7;">
+          <li><strong>Build</strong>: Compiles source code, imports assets, and generates project caches (exit code 0).</li>
+          <li><strong>Launch</strong>: Boots the engine under the virtual display device (exit code 0).</li>
+          <li><strong>Drive</strong>: Injects timed input sequences (keyboard events, axis vectors, action triggers).</li>
+          <li><strong>Observe</strong>: Records runtime game state, captures framebuffers across at least two distinct ticks, and verifies expected state transitions (position updates, scoring, scene transitions).</li>
+        </ol>
+        <p>Source qualification requires all four phases to complete cleanly without uncaught exceptions, producing verified execution logs, rendered frames, and container cleanup receipts.</p>
+        <p><strong>Stage Handoff:</strong> Source snapshot, runtime profile identity, execution logs, framebuffer captures, and container cleanup receipts. This confirms that the baseline game functions as advertised.</p>
+      </section>
+
+      <section aria-labelledby="specify">
+        <h2 id="specify">3. Task specification: freezing requirements and scaffolding</h2>
+        <p>Benchmarks must evaluate whether an agent can construct required game mechanics rather than guess internal identifiers or arbitrary script hierarchies. Specifications define player-observable behavior, interaction rules, and interface boundaries.</p>
+        <p>Each task establishes formal traceability across three layers:</p>
+        <ul style="margin: 14px 0 18px 24px; line-height: 1.7;">
+          <li><strong>Features (<code>Fxx</code>)</strong>: Observable gameplay mechanics (e.g., <code>F01: Character Movement</code>, <code>F02: Key Collection and Door State</code>) mapped to reference behavior.</li>
+          <li><strong>Acceptance Criteria (<code>ACxx</code>)</strong>: Black-box conditions specifying completed behavior.</li>
+          <li><strong>Test Cases</strong>: Formal specifications of preconditions, input sequences, expected state transitions, and inspection probes.</li>
+        </ul>
+        <p>Player-facing text (menus, HUD elements, interaction prompts, subtitles) is normalized to English across all tasks to maintain prompt consistency. Non-English games are translated while preserving original source licensing.</p>
+        <p>To prevent drift and hallucination during authoring, task generation is split into two stages coupled by an immutable intermediate plan:</p>
+        <figure class="diagram author-flow" aria-labelledby="author-caption">
+          <svg viewBox="0 0 720 286" role="img" aria-labelledby="author-title author-desc">
+            <title id="author-title">Two authoring calls joined by one frozen plan</title>
+            <desc id="author-desc">The specification call writes five specification documents and a plan. Validation freezes feature, case, evidence and starter mappings and renders public acceptance. The delivery call can write only its documents and the approved starter paths.</desc>
+            <defs>
+              <marker id="author-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--figure-ink)"/></marker>
+              <marker id="author-arrow-frozen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--figure-accent)"/></marker>
+            </defs>
+            <g font-family="Lato, Calibri, Arial, sans-serif" fill="var(--figure-ink)">
+              <g fill="none" stroke="var(--figure-line)"><rect x="16" y="38" width="200" height="166" rx="3"/><rect x="504" y="38" width="200" height="166" rx="3"/></g>
+              <rect x="260" y="38" width="200" height="166" rx="3" fill="none" stroke="var(--figure-accent)" stroke-dasharray="5 3"/>
+              <g font-size="12.5" font-weight="700"><text x="28" y="64">call 1 · specification</text><text x="272" y="64" fill="var(--figure-accent)">frozen plan</text><text x="516" y="64">call 2 · delivery</text></g>
+              <g font-size="11" fill="var(--figure-muted)">
+                <text x="28" y="94">five specification documents</text><text x="28" y="115">features · cases · evidence</text><text x="28" y="136">blockers · starter paths</text><text x="28" y="170">no starter files</text>
+                <text x="272" y="94">features ↔ cases ↔ evidence</text><text x="272" y="115">starter contract fixed</text><text x="272" y="136">acceptance = render(cases)</text><text x="272" y="170">validated before delivery</text>
+                <text x="516" y="94">delivery documents</text><text x="516" y="115">approved starter paths only</text><text x="516" y="136">no plan changes</text><text x="516" y="170">extra files fail validation</text>
+              </g>
+              <path d="M216 121H256" fill="none" stroke="var(--figure-ink)" marker-end="url(#author-arrow)"/>
+              <path d="M460 121H500" fill="none" stroke="var(--figure-accent)" marker-end="url(#author-arrow-frozen)"/>
+              <rect x="16" y="234" width="688" height="36" rx="3" fill="none" stroke="var(--figure-line)"/>
+              <text x="28" y="257" font-size="11">Exact file ownership · 2 MiB text cap · one repair per stage by default</text>
+            </g>
+          </svg>
+          <figcaption id="author-caption">The two-stage authoring protocol. Call 1 establishes the specification and freezes the plan. Call 2 produces only approved starter scaffolding and evaluator stubs. Any unexpected file modification fails static validation.</figcaption>
+        </figure>
+        <aside class="factory-note" aria-label="Illustrative task contract">
+          <p><strong>Example: Key-and-Door Game.</strong> Consider a 3D puzzle where exiting requires collecting a key. A feature mandates that the exit door opens only when the key is held. One public test case attempts to open the door without the key and asserts that it stays shut; another case collects the key first and verifies that the door unlocks. The private verifier asserts purely against observable door states, giving the agent full architectural freedom to implement its own inventory and collision logic.</p>
+        </aside>
+        <p>The starter scaffold provides minimal project boilerplate without leaking implementation code. Binary assets (materials, meshes, audio banks) are pre-packaged and verified offline. Each stage allows bounded repair attempts (one retry by default) to guarantee deterministic termination.</p>
+        <p><strong>Stage Handoff:</strong> A validated specification package, feature-to-case test mappings, private evidence correlations, and explicitly declared starter files ready for packaging.</p>
+      </section>
+
+      <section aria-labelledby="package">
+        <h2 id="package">4. Package isolation: separating tasks, verifiers, and references</h2>
+        <p>A benchmark task must prevent solution leakage while guaranteeing reproducible offline execution. The Task Factory physically isolates candidate inputs, evaluation suites, and reference solutions across three distinct directories with strict filesystem mount policies:</p>
+        <dl class="package-surfaces">
+          <div><dt>Public task (<code>environment/</code>)</dt><dd>Mounted read-only (<code>ro</code>) into the agent's workspace. Contains public prompts, gameplay specifications, approved binary assets, engine project skeletons, and container configurations.</dd></div>
+          <div><dt>Private verifier (<code>tests/</code>)</dt><dd>Never mounted during agent execution. Attached exclusively during the subsequent evaluation run in an ephemeral, network-isolated container to execute automated drivers and telemetry probes.</dd></div>
+          <div><dt>Author reference (<code>solution/</code> &amp; <code>authoring/</code>)</dt><dd>Retained privately on the benchmark host. Stores the verified reference project, provenance metadata, calibration logs, and qualification proofs.</dd></div>
+        </dl>
+        <pre aria-label="Task package layout"><code>task/
+├── instruction.md        # Public task prompt and acceptance overview
+├── task.toml             # Immutable task metadata, engine tags, and limits
+├── environment/          # Candidate-visible inputs (mounted read-only)
+│   ├── game/             # Starter project framework
+│   ├── assets/           # Approved binary assets (textures, audio, meshes)
+│   └── specs/            # Formal gameplay specifications (Fxx / ACxx)
+├── tests/                # Private verifier suite (evaluation phase only)
+│   ├── drivers/          # Timed player input injectors and route runners
+│   ├── probes/           # Engine state introspection and telemetry hooks
+│   └── scoring.py        # Programmatic assertion gates and reward logic
+├── solution/             # Reference implementation entrypoint (author-only)
+└── authoring/            # Source commit receipts, mutation configs, and evidence</code></pre>
+        <p><strong>Sanitization and anti-leakage:</strong> The packaging exporter runs automated sanitization passes across all public files. Git metadata directories (<code>.git/</code>), remote repository URLs, commit hashes, original author handles, and issue tracker references are scrubbed via AST and regex filters to eliminate memorization or web-lookup shortcuts. Binary assets (textures, 3D meshes, audio clips) have EXIF and authoring tool metadata stripped and are indexed by cryptographic hashes.</p>
+        <p><strong>Sealed dependency closure:</strong> To prevent flakiness and guarantee long-term evaluation longevity, every package bundles its dependencies offline. Engine binaries, container base images, language package caches (NuGet, pip, npm, Godot addons), and virtual display configurations are fully materialized. Evaluation containers run with host networking disabled (<code>--net=none</code>), ensuring that candidate builds succeed or fail based solely on code correctness rather than upstream network availability.</p>
+        <p><strong>Stage Handoff:</strong> A sealed, content-addressed archive containing verified public starter skeletons, isolated private verifiers, and author reference solutions ready for qualification.</p>
+      </section>
+
+      <section aria-labelledby="qualify">
+        <h2 id="qualify">5. Verifier qualification: testing the evaluator first</h2>
+        <p>A benchmark result is only as reliable as the evaluator measuring it. If a test suite crashes on unexpected code structures, grants false positives to empty scaffolding, or fails to detect missing mechanics, leaderboard metrics become meaningless. To guarantee measurement integrity, every candidate task must undergo an automated qualification battery before being released to benchmark runs.</p>
+        <div class="table-wrap">
+          <table class="article-table">
+            <caption>Task qualification controls and expected behaviors.</caption>
+            <thead><tr><th scope="col">Control</th><th scope="col">Required evidence</th><th scope="col">Failure action</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Clean build &amp; inputs</th><td>Starter scaffolding and assets compile cleanly in the offline sandbox.</td><td>Fix container environment or asset paths; do not evaluate agents.</td></tr>
+              <tr><th scope="row">Reference solution</th><td>The verified reference passes all checks (Reward = 1.0).</td><td>Diagnose specification, reference, or verifier bug.</td></tr>
+              <tr><th scope="row">Empty starter (Nop)</th><td>The unmodified starter skeleton fails all completion checks (Reward = 0.0).</td><td>Eliminate free passes or overhaul ineffective test assertions.</td></tr>
+              <tr><th scope="row">Targeted fault injection</th><td>Mutations with deliberate gameplay bugs are rejected by the verifier (Kill Rate = 100%).</td><td>Add missing state assertions or refine observation probes.</td></tr>
+              <tr><th scope="row">Repeatability control</th><td>Repeated runs yield identical scores under unchanged conditions (Variance = 0.0).</td><td>Diagnose timing race conditions, frame variance, or sandbox instability.</td></tr>
+              <tr><th scope="row">Specification review</th><td>Public requirements and verifier checks align without leaking private implementation details.</td><td>Revise the contract or decouple test assertions.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><strong>The synthetic mutation gauntlet:</strong> Traditional test coverage measures executed lines, not assertion effectiveness. To verify that test probes actually distinguish correct mechanics from broken ones, the qualification harness injects a battery of deliberate mutations into the reference codebase:</p>
+        <ul style="margin: 14px 0 18px 24px; line-height: 1.7;">
+          <li><em>Logic mutations:</em> Inverting condition checks (e.g. key requirement bypassed, collision damage zeroed, jump reset logic omitted).</li>
+          <li><em>Scene graph mutations:</em> Disconnecting node signal bindings, altering collision layer bitmasks, or misconfiguring camera viewports.</li>
+          <li><em>State mutations:</em> Desynchronizing player inventory flags, corrupting save state schemas, or disabling physics normal checks.</li>
+        </ul>
+        <p>A task verifier is certified only when <strong>100% of injected mutations are killed</strong> (Reward &lt; 1.0). If a mutation that breaks gameplay still passes the suite—such as the key-and-door game where the door opens without the key—the verifier is rejected for insufficient assertion depth and routed back to specification authoring.</p>
+        <p><strong>Repeatability and physical determinism:</strong> 3D game engines are prone to nondeterministic timing variance across frames. To eliminate evaluation flakiness, the qualification runner executes the reference solution across multiple independent trials (default: 3 runs) under fixed simulation timesteps (<code>fixed_fps = 60</code>, <code>delta = 0.016667s</code>) and headless virtual display synchronization. Any run showing non-zero score variance triggers an automatic sandbox timing audit.</p>
+        <p><strong>Stage Handoff:</strong> A qualification certificate binding immutable hashes of the task specification, verifier suite, container profile, and mutation receipts. Any subsequent edit to verifier scripts invalidates this certificate and requires a full qualification rerun.</p>
+      </section>
+
+      <section aria-labelledby="revise">
+        <h2 id="revise">6. Difficulty calibration and root-cause diagnostics</h2>
+        <p>Once a task is qualified, it enters difficulty calibration. The objective of calibration is not to adjust task difficulty to accommodate model weaknesses, but to establish reliable baseline performance curves and verify that task failures stem from genuine model reasoning limits rather than environment defects or prompt ambiguities.</p>
+        <p><strong>The calibration matrix:</strong> Each qualified task is evaluated across a standardized baseline panel of frontier coding agents (spanning low, medium, and high reasoning configurations) under fixed token budgets and explicit tool definitions. All runs execute from pristine container snapshots. The harness aggregates per-task telemetry: compilation success rate, tool invocation distributions, error recovery sequences, and pass@1 distributions.</p>
+        <div class="table-wrap">
+          <table class="article-table">
+            <caption>Root-cause diagnostic classification and remediation routing.</caption>
+            <thead><tr><th scope="col">Root cause</th><th scope="col">Diagnostic criteria</th><th scope="col">Remediation policy</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Environment defect</th><td>Compilation failures due to missing SDK headers, asset path mismatches, or container permission faults.</td><td>Fix container environment or asset paths; re-verify clean build and reference execution.</td></tr>
+              <tr><th scope="row">Specification ambiguity</th><td>Models consistently fail on an unstated assumption (e.g., whether an item is consumed on use or dropped).</td><td>Clarify prompt descriptions based on reference behavior without weakening acceptance criteria; re-run affected cases.</td></tr>
+              <tr><th scope="row">Verifier defect</th><td>Test suite fails the reference implementation or asserts against private class structures rather than observable behavior.</td><td>Repair assertion logic; re-run full Stage 5 mutation qualification battery.</td></tr>
+              <tr><th scope="row">Solver limitation</th><td>Model generates syntax-valid code that fails logical state transitions or multi-system coordination.</td><td>Retain task and score without modification; recorded as valid benchmark capability data.</td></tr>
+              <tr><th scope="row">Scope or legal hold</th><td>Unresolved third-party asset licenses or engine features requiring non-redistributable proprietary SDKs.</td><td>Quarantine task branch pending administrative licensing review.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><strong>Strict governance against moving the goalposts:</strong> The fundamental rule of task revision is that benchmark difficulty must remain invariant to model competence. If an agent struggles with an inventory system, a navmesh patrol routine, or collision filtering, the pipeline never removes those requirements to artificially inflate leaderboard scores. Revisions are restricted strictly to resolving environment defects, clarifying prompt ambiguities against the frozen reference, or repairing verifier over-specification.</p>
+        <p>Calibration runs are strictly isolated from public evaluation leaderboards to prevent prompt contamination. Only frozen task packages that pass calibration audit receive release promotion.</p>
+        <p><strong>Stage Handoff:</strong> Empirical difficulty ratings, baseline agent trajectories, verified prompt revisions, and release readiness sign-off.</p>
+      </section>
+
+      <section aria-labelledby="control-plane">
+        <h2 id="control-plane">Control plane: durable orchestration and resource fencing</h2>
+        <p>Engine compilation, asset processing, and multi-turn model execution exceed standard HTTP lifecycles. GameIndex structures state across three dedicated tiers:</p>
+        <div class="table-wrap">
+          <table class="article-table">
+            <caption>Storage tiers and system responsibilities.</caption>
+            <thead><tr><th scope="col">Component</th><th scope="col">System responsibility</th><th scope="col">Recovery &amp; reconciliation</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">PostgreSQL</th><td>Immutable task registrations, lineage relationships, budget caps, and verified receipts.</td><td>Reuses existing record identities; conflicting payload content triggers explicit conflict errors.</td></tr>
+              <tr><th scope="row">Object storage</th><td>Raw source snapshots, container builds, model completion logs, frame captures, and task packages.</td><td>Point-in-time reads via exact object versions; idempotent put-once writes verify content hashes.</td></tr>
+              <tr><th scope="row">Temporal</th><td>Distributed workflow execution, activity scheduling, retry timers, and graceful cancellations.</td><td>Resumes orchestration from recorded event history; reconciles existing artifacts without duplicate execution.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Workflows exchange identifiers, parameters, and artifact URIs rather than transferring large archives or raw logs inline. API services, CLI utilities, and administrative workers consume identical database records and execution receipts. Worker restarts check committed receipts prior to scheduling expensive build or generation tasks.</p>
+
+        <h3>Accounting and fault tolerance for model invocations</h3>
+        <p>Before dispatching requests to LLM APIs, transactions acquire concurrency leases, verify credit limits, and persist a unique <code>call_id</code>. If an upstream connection drops or times out with ambiguous status, the reservation remains held rather than immediately retried. Authoring workers pause dispatch for operator reconciliation, preventing duplicate billing or unbounded retry cascades.</p>
+        <figure class="diagram">
+          <svg viewBox="0 0 720 236" role="img" aria-labelledby="call-title call-desc">
+            <title id="call-title">Author-call ownership and unknown-outcome recovery</title>
+            <desc id="call-desc">An author call moves from reserved to launch authorized, running and provider terminal. A running call with an unknown outcome halts the author pool. Operator reconciliation precedes any explicitly approved new attempt.</desc>
+            <defs>
+              <marker id="call-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="var(--figure-ink)"/></marker>
+              <marker id="call-arrow-critical" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="var(--figure-accent)"/></marker>
+            </defs>
+            <g font-family="Lato, Calibri, Arial, sans-serif" font-size="12" fill="var(--figure-ink)">
+              <g fill="none" stroke="var(--figure-line)"><rect x="12" y="24" width="112" height="42" rx="3"/><rect x="156" y="24" width="164" height="42" rx="3"/><rect x="352" y="24" width="112" height="42" rx="3"/><rect x="496" y="24" width="210" height="42" rx="3"/></g>
+              <text x="27" y="50">reserved</text><text x="171" y="50">launch_authorized</text><text x="367" y="50">running</text><text x="511" y="50">provider_terminal</text>
+              <g stroke="var(--figure-ink)" fill="none" marker-end="url(#call-arrow)"><path d="M124 45H152"/><path d="M320 45H348"/><path d="M464 45H492"/></g>
+              <path d="M408 66V105" stroke="var(--figure-accent)" fill="none" marker-end="url(#call-arrow-critical)"/>
+              <rect x="352" y="110" width="354" height="42" rx="3" fill="none" stroke="var(--figure-accent)"/>
+              <text x="367" y="136" fill="var(--figure-accent)">unknown → halt author pool</text>
+              <g fill="var(--figure-muted)"><text x="12" y="113">A worker restart is not</text><text x="12" y="133">permission to launch again.</text></g>
+              <rect x="12" y="181" width="694" height="38" rx="3" fill="none" stroke="var(--figure-line)"/>
+              <path d="M529 152V177" stroke="var(--figure-accent)" fill="none" marker-end="url(#call-arrow-critical)"/>
+              <text x="27" y="205">reconcile original invocation → explicitly approve a new attempt row</text>
+            </g>
+          </svg>
+          <figcaption>Author execution lifecycle. Call authorization is strictly decoupled from worker restarts: an existing completed receipt is reused, and an indeterminate API call halts execution until reconciled.</figcaption>
+        </figure>
+        <p>Execution subprocesses run decoupled from orchestration workers and stream heartbeats to the database. Missing heartbeat signals pause task dispatch for the affected campaign pending inspection. Batch resumption preserves historical invocation counters against global budget caps.</p>
+
+        <h3>Workload segregation across worker queues</h3>
+        <p>Workloads are partitioned across dedicated queues: metadata discovery, snippet extraction, LLM interactions, and containerized engine builds run on isolated worker pools. Compilation and headless game execution run on dedicated GPU/CPU nodes, ensuring that long-running builds do not delay API requests or rate-limit model dispatches.</p>
+        <p>Dynamic rate limiters regulate API dispatches per provider, model, and reasoning tier. Provider errors trigger backoff (halving concurrency with a 15-second delay), while consecutive successful calls gradually restore capacity. Concurrency state, error streaks, and backoff windows persist across worker restarts, requiring valid response payloads and token receipts before marking calls complete.</p>
+        <p>These mechanisms enforce budget boundaries at the storage layer, isolate workloads at the queue layer, and maintain auditability across the lifecycle.</p>
+      </section>
+
+      <section aria-labelledby="implementation">
+        <h2 id="implementation">Current status and known limitations</h2>
+        <p>As of November 2026, GameIndex operates as a modular pipeline of verified stage workflows. Candidate discovery, evidence screening, two-stage authoring, and Docker-based sandbox qualification are implemented; autonomous end-to-end promotion from raw repository to finalized benchmark release is in active development.</p>
+        <div class="table-wrap">
+          <table class="article-table">
+            <caption>Implementation status across factory layers.</caption>
+            <thead><tr><th scope="col">Pipeline layer</th><th scope="col">Implemented capabilities</th><th scope="col">Current engineering boundary</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Discovery &amp; intake</th><td>Durable search crawler, grounded 3D/gameplay screening, pinned commit hashes, and file inventories.</td><td>Identifies vetted source candidates; does not confer benchmark readiness.</td></tr>
+              <tr><th scope="row">Draft authoring</th><td>Two-stage authoring protocol with frozen intermediate plans, static file validation, and reproducible task package exports.</td><td>Verifier and reference runner entrypoints remain blocked (exit code 78).</td></tr>
+              <tr><th scope="row">Sandbox qualification</th><td>CLI/API controls, Temporal workflow orchestration, Docker runtime worker, and versioned evidence collection.</td><td>Generates route-specific sandbox reports for supported Linux containers.</td></tr>
+              <tr><th scope="row">Verifier qualification &amp; calibration</th><td>Architectural requirements, fault-mutation design, and audit protocols.</td><td>Automated mutation gauntlets and closed-loop difficulty revision are in active development.</td></tr>
+              <tr><th scope="row">Benchmark release</th><td>Formal human sign-off boundary and licensing audit checklist.</td><td>No automatic publication or unreviewed readiness promotion.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The registry tracks <strong>80 tasks and 989 gameplay scenarios</strong>, prioritizing evaluation rigor over raw task counts. Test suites validate stage contracts, checkpoint restoration, and headless browser execution with synthetic input, WebGL rendering, state assertions, and container teardown.</p>
+        <ul style="margin: 14px 0 18px 24px; line-height: 1.7;">
+          <li><strong>Engine coverage:</strong> Four engine targets implement the specification contract. Godot 4 and WebGL games run in headless Linux containers; native Unreal Engine and Unity projects require dedicated GPU container images and virtual display pipelines.</li>
+          <li><strong>Asset closure and redistribution:</strong> External assets (Git LFS pointers, submodules) must be mirrored locally, and open-source licenses verified for benchmark redistribution.</li>
+          <li><strong>Resource scheduling:</strong> Rate limiting and sandbox allocation currently operate at the local worker pool level; cluster-wide GPU scheduling and centralized license management are planned for subsequent milestones.</li>
+          <li><strong>Snippet sampling limits:</strong> Screening relies on bounded code and scene samples. While cost-effective, bounded context windows can miss entry points in non-standard project layouts.</li>
+        </ul>
+        <p class="article-ending">A benchmark's utility depends on measurement integrity rather than task volume. By structuring discovery, specification, sandbox execution, and difficulty calibration into verifiable stages, GameIndex establishes a reproducible framework for evaluating coding agents on full 3D game implementations.</p>
+      </section>
+
+      <aside class="production-evidence-note" aria-labelledby="production-evidence-title">
+        <h3 id="production-evidence-title">Evidence coverage</h3>
+        <p>The source collection covers <strong>11 game-development benchmarks, a SWE comparator and 13 commercial production cases</strong>. It also records GameCraft-Bench's complete-game rubric results, CD PROJEKT's company disclosures and separately scoped Call of Duty lifecycle figures. <sup id="production-ref-gamecraft-1" role="doc-noteref"><a href="#production-source-gamecraft" class="footnote" rel="footnote">16</a></sup> <sup id="production-ref-witcher-1" role="doc-noteref"><a href="#production-source-witcher" class="footnote" rel="footnote">28</a></sup> <sup id="production-ref-cyberpunk-1" role="doc-noteref"><a href="#production-source-cyberpunk" class="footnote" rel="footnote">29</a></sup> <sup id="production-ref-phantom-1" role="doc-noteref"><a href="#production-source-phantom" class="footnote" rel="footnote">30</a></sup> <sup id="production-ref-lifecycle-1" role="doc-noteref"><a href="#production-source-lifecycle" class="footnote" rel="footnote">31</a></sup></p>
+        <p>The atlas with expandable raw details covers 73 Steam releases/editions, 116 benchmark–configuration entries and 1,394 distinct source-bound numeric fields. Storefront, Control, Hellblade and Fallout recording sources are indexed below. <sup id="atlas-ref-steam-1" role="doc-noteref"><a href="#atlas-source-steam" class="footnote" rel="footnote">14</a></sup> <sup id="atlas-ref-control-1" role="doc-noteref"><a href="#atlas-source-control" class="footnote" rel="footnote">32</a></sup> <sup id="atlas-ref-hellblade-1" role="doc-noteref"><a href="#atlas-source-hellblade" class="footnote" rel="footnote">33</a></sup> <sup id="atlas-ref-fallout-1" role="doc-noteref"><a href="#atlas-source-fallout" class="footnote" rel="footnote">34</a></sup></p>
+        <p><a href="assets/data/game-production-statistics.json" download>Download the complete statistics and sources (JSON)</a> — values, units, populations, paper versions and source locations.</p>
+      </aside>
+
+      <section aria-labelledby="gap-sources">
+        <h2 id="gap-sources">References</h2>
+        <div class="footnotes" role="doc-endnotes">
+          <ol>
+<li id="gap-source-1" role="doc-endnote"><p>Chi et al., “<a href="https://waynechi.com/gamedevbench/">GameDevBench</a>”, official leaderboard, 2026. Accessed November 4, 2026. <a href="#gap-ref-1-1" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 1, occurrence 1">↩</a> <a href="#gap-ref-1-2" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 1, occurrence 2">↩2</a> <a href="#gap-ref-1-3" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 1, occurrence 3">↩3</a></p></li>
+<li id="gap-source-opus" role="doc-endnote"><p>Anthropic, “<a href="https://www.anthropic.com/claude-opus-5-5">Introducing Claude Opus 5.5</a>”, September 22, 2026. Model announcement and release date. <a href="#gap-ref-opus-1" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 2">↩</a></p></li>
+<li id="gap-source-astra" role="doc-endnote"><p>OpenAI, “<a href="https://openai.com/index/gpt-6-astra/">GPT-6 Astra: A new generation of intelligence</a>”, September 3, 2026. Model announcement and rollout. <a href="#gap-ref-astra-1" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 3">↩</a></p></li>
+<li id="gap-source-astra-3d" role="doc-endnote"><p>OpenAI Developers, “<a href="https://developers.openai.com/blog/architectural-visualization-with-astra">Architectural visualization with Astra</a>”, 2026. A first-party account of generating an editable 3D scene with Astra. <a href="#gap-ref-astra-3d-1" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 4">↩</a></p></li>
+<li id="gap-source-2" role="doc-endnote"><p>Chi, Fang, Yayavaram, Yayavaram, Karten, Wei, Chen, Wang, Chen, Talwalkar and Donahue, “<a href="https://arxiv.org/html/2602.11103v2">GameDevBench: Evaluating Agentic Capabilities Through Game Development</a>”, arXiv:2602.11103v2, 2026. Task statistics, category results and Appendix H cost table. <a href="#gap-ref-2-1" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 5, occurrence 1">↩</a> <a href="#gap-ref-2-2" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 5, occurrence 2">↩2</a> <a href="#gap-ref-2-3" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 5, occurrence 3">↩3</a> <a href="#gap-ref-2-4" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 5, occurrence 4">↩4</a> <a href="#gap-ref-2-5" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 5, occurrence 5">↩5</a> <a href="#design-ref-gamedevbench-1" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 5, occurrence 6">↩6</a></p></li>
+<li id="gap-source-3" role="doc-endnote"><p>Yin, Cheng, Qin, Huang, Li and Ding, “<a href="https://arxiv.org/html/2603.07106v2">AutoUE: Automated Generation of 3D Games in Unreal Engine via Multi-Agent Systems</a>”, arXiv:2603.07106v2, 2026. Sections 4.1–4.2. <a href="#gap-ref-3-1" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 6, occurrence 1">↩</a> <a href="#gap-ref-3-2" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 6, occurrence 2">↩2</a></p></li>
+<li id="gap-source-4" role="doc-endnote"><p>Goldberg, “<a href="https://www.vulture.com/2018/10/the-making-of-rockstar-games-red-dead-redemption-2.html">The Making of Rockstar Games’ Red Dead Redemption 2</a>”, Vulture, 2018. <a href="#gap-ref-4-1" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 7, occurrence 1">↩</a> <a href="#gap-ref-4-2" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 7, occurrence 2">↩2</a></p></li>
+<li id="gap-source-5" role="doc-endnote"><p>Larian Studios, “<a href="https://baldursgate3.game/about">Baldur's Gate 3</a>”, official game description. Accessed November 4, 2026. <a href="#gap-ref-5-1" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 8, occurrence 1">↩</a> <a href="#gap-ref-5-2" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 8, occurrence 2">↩2</a></p></li>
+<li id="gap-source-6" role="doc-endnote"><p>La, Chang, Kim, Bae, Beg, Chang, Gonzalez-Pumariega and Goyal, “<a href="https://arxiv.org/html/2607.03525v2">GameEngineBench: Evaluating Coding Agents on Real C++ Runtime Environments</a>”, arXiv:2607.03525v2, 2026. <a href="#gap-ref-6-1" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 9, occurrence 1">↩</a> <a href="#gap-ref-6-2" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 9, occurrence 2">↩2</a></p></li>
+<li id="gap-source-7" role="doc-endnote"><p>CD PROJEKT RED, “<a href="https://store.steampowered.com/app/1091500/Cyberpunk_2077/?l=english">Cyberpunk 2077</a>”, Steam store listing. Language support accessed November 4, 2026. <a href="#gap-ref-7-1" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 10, occurrence 1">↩</a> <a href="#gap-ref-7-2" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 10, occurrence 2">↩2</a></p></li>
+<li id="gap-source-8" role="doc-endnote"><p>Microsoft, “<a href="https://learn.microsoft.com/en-us/gaming/gdk/docs/store/policies/xr/xr123?view=gdk-2510">Certification Tested Xbox Requirements for Xbox Games</a>”, Microsoft Game Development Kit. Accessed November 4, 2026. <a href="#gap-ref-8-1" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 11, occurrence 1">↩</a></p></li>
+<li id="gap-source-9" role="doc-endnote"><p>Sony Interactive Entertainment, <a href="https://www.thewrap.com/wp-content/uploads/2023/06/Sony-redactions.jpg">court filing, paragraph 21</a>, 2023. See also <a href="https://www.thewrap.com/sony-redactions-reveal-playstation-game-budgets/">TheWrap's report</a>. <a href="#gap-ref-9-1" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 12, occurrence 1">↩</a> <a href="#gap-ref-9-2" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 12, occurrence 2">↩2</a></p></li>
+<li id="gap-source-10" role="doc-endnote"><p>GDC, “<a href="https://investgame.net/wp-content/uploads/2026/01/2026-01-29-dec052f4_d88e_48ce_9f83_a18ce2f2a6e5_541400_GDC26_PDF_SOTI_Report.pdf">2026 State of the Game Industry</a>”, 2026, pp. 19–20. See also the <a href="https://gdconf.com/article/gdc-2026-state-of-the-game-industry-reveals-impact-of-layoffs-generative-ai-and-more/">official summary</a>. <a href="#gap-ref-10-1" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 13, occurrence 1">↩</a> <a href="#gap-ref-10-2" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 13, occurrence 2">↩2</a></p></li>
+<li id="atlas-source-steam" role="doc-endnote"><p>Valve and participating publishers, “<a href="https://store.steampowered.com/api/appdetails?appids=1091500&amp;l=english&amp;cc=us">Steam store application details</a>”, 73 release/edition records, accessed November 5, 2026. App IDs, per-title URLs, language declarations and original minimum requirements are retained in the dataset. <a href="#atlas-ref-steam-1" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 14">↩</a> <a href="#atlas-ref-steam-2" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 14, occurrence 2">↩2</a></p></li>
+<li id="design-source-unitybench" role="doc-endnote"><p>Zhou et al., “<a href="https://arxiv.org/html/2610.35980v1">UnityBench-Mini3D: Evaluating LLM Agents for 3D Game Development in Unity</a>”, arXiv:2610.35980v1, 2026. Sections 3.3 and 4.4. <a href="#design-ref-unitybench-1" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 15, occurrence 1">↩</a> <a href="#design-ref-unitybench-2" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 15, occurrence 2">↩2</a> <a href="#design-ref-unitybench-3" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 15, occurrence 3">↩3</a> <a href="#design-ref-unitybench-4" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 15, occurrence 4">↩4</a> <a href="#design-ref-unitybench-5" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 15, occurrence 5">↩5</a> <a href="#design-ref-unitybench-6" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 15, occurrence 6">↩6</a> <a href="#design-ref-unitybench-7" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 15, occurrence 7">↩7</a> <a href="#design-ref-unitybench-8" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 15, occurrence 8">↩8</a></p></li>
+<li id="production-source-gamecraft" role="doc-endnote"><p>Luo et al., “<a href="https://arxiv.org/html/2606.17861v1">GameCraft-Bench: Can Agents Build Playable Games End-to-End in a Real Game Engine?</a>”, arXiv:2606.17861v1, 2026. <a href="#production-ref-gamecraft-1" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 16">↩</a> <a href="#production-ref-gamecraft-2" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 16, occurrence 2">↩2</a> <a href="#production-ref-gamecraft-3" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 16, occurrence 3">↩3</a></p></li>
+<li id="gap-source-12" role="doc-endnote"><p>“<a href="https://arxiv.org/abs/2606.19830">JAMER: Project-Level Code Framework Dataset and Benchmark on Professional Game Engines</a>”, arXiv:2606.19830, 2026. 300 verified projects form JamBench; the 80.4%/5.7% split and the 9-model evaluation are from Task2a. <a href="#gap-ref-12-1" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 17">↩</a> <a href="#gap-ref-12-2" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 17, occurrence 2">↩2</a></p></li>
+<li id="gap-source-13" role="doc-endnote"><p>Che et al., “<a href="https://arxiv.org/html/2609.21562v2">GameLogicBench: Evaluating Coding Agents on Runtime Game Logic with Tick-Level State Assertions</a>”, arXiv:2609.21562v2, 2026. Sections 2.4, 4.1 and 4.5. <a href="#gap-ref-13-1" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 18">↩</a> <a href="#gap-ref-13-2" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 18, occurrence 2">↩2</a> <a href="#gap-ref-13-3" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 18, occurrence 3">↩3</a></p></li>
+<li id="gap-source-11" role="doc-endnote"><p>Ganhotra, “<a href="https://jatinganhotra.dev/blog/swe-agents/2025/04/15/swe-bench-verified-easy-medium-hard.html">Cracking the Code: How Difficult Are SWE-Bench-Verified Tasks Really?</a>”, 2025. File and line statistics computed over the 500 public instances; dataset card at <a href="https://huggingface.co/datasets/SWE-bench/SWE-bench_Verified">SWE-bench Verified</a>. <a href="#gap-ref-11-1" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 19">↩</a></p></li>
+<li id="gap-source-15" role="doc-endnote"><p>Chen et al., “<a href="https://arxiv.org/html/2608.21833v1">GameXpert-Bench: How Far Are Coding Agents from Expert Game Development?</a>”, arXiv:2608.21833v1, 2026. Sections 5.3–5.4 define the repair Strict score. <a href="#gap-ref-15-1" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 20">↩</a></p></li>
+<li id="design-source-aci" role="doc-endnote"><p>Yang et al., “<a href="https://arxiv.org/html/2405.15793v3">SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering</a>”, arXiv:2405.15793v3, 2024. <a href="#design-ref-aci-1" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 21">↩</a></p></li>
+<li id="design-source-multimodal" role="doc-endnote"><p>Yang et al., “<a href="https://arxiv.org/html/2410.03859v1">SWE-bench Multimodal: Do AI Systems Generalize to Visual Software Domains?</a>”, arXiv:2410.03859v1, 2024. <a href="#design-ref-multimodal-1" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 22">↩</a></p></li>
+<li id="design-source-swesmith" role="doc-endnote"><p>Yang et al., “<a href="https://arxiv.org/html/2504.21798v2">SWE-smith: Scaling Data for Software Engineering Agents</a>”, arXiv:2504.21798v2, 2025. <a href="#design-ref-swesmith-1" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 23">↩</a></p></li>
+<li id="design-source-deepswe" role="doc-endnote"><p>Agentica, “<a href="https://huggingface.co/agentica-org/DeepSWE-Preview">DeepSWE-Preview</a>”, model card, training recipe and environment description. Accessed November 5, 2026. <a href="#design-ref-deepswe-1" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 24">↩</a></p></li>
+<li id="design-source-opengame" role="doc-endnote"><p>Jiang et al., “<a href="https://arxiv.org/html/2604.18394v2">OpenGame: Open Agentic Coding for Games</a>”, arXiv:2604.18394v2, 2026. Sections 3.1–3.2. <a href="#design-ref-opengame-1" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 25">↩</a></p></li>
+<li id="design-source-swegame" role="doc-endnote"><p>Chen et al., “<a href="https://arxiv.org/html/2609.33678v3">SWE-Game: Can Coding Agents Build the Games We Want?</a>”, arXiv:2609.33678v3, 2026. Sections 3.3–3.4 and 4.5. <a href="#design-ref-swegame-1" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 26">↩</a></p></li>
+<li id="design-source-unity-cli" role="doc-endnote"><p>Unity Technologies, “<a href="https://docs.unity3d.com/cn/6000.0/Manual/EditorCommandLineArguments.html">Unity Editor command line arguments</a>”, Unity 6.0 Manual. Accessed November 5, 2026. <a href="#design-ref-unity-cli-1" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 27">↩</a></p></li>
+<li id="production-source-witcher" role="doc-endnote"><p>CD PROJEKT, “<a href="https://www.cdprojekt.com/en/media/news/the-cd-projekt-group-summarizes-the-release-of-the-witcher-3/">The CD PROJEKT Group summarizes the release of The Witcher 3</a>”, August 26, 2015. <a href="#production-ref-witcher-1" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 28">↩</a></p></li>
+<li id="production-source-cyberpunk" role="doc-endnote"><p>CD PROJEKT, “<a href="https://www.cdprojekt.com/en/wp-content/uploads-en/2021/04/fy-2020-presentation-1.pdf">FY2020 earnings presentation</a>”, April 22, 2021, slides 4, 5, 7 and 24. <a href="#production-ref-cyberpunk-1" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 29">↩</a></p></li>
+<li id="production-source-phantom" role="doc-endnote"><p>CD PROJEKT, “<a href="https://www.cdprojekt.com/en/investors/regulatory-announcements/current-report-no-38-2023/">Current report no. 38/2023</a>”, October 5, 2023. Preliminary direct production and company marketing expenditure for Phantom Liberty. <a href="#production-ref-phantom-1" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 30">↩</a></p></li>
+<li id="production-source-lifecycle" role="doc-endnote"><p>“<a href="https://gamelud.com/2025/01/07/call-of-duty-black-ops-cold-war-cost-700m-to-make/">Call of Duty: Black Ops Cold War cost $700M to make</a>”, reproduction of Polygon's court-filing report, January 7, 2025. Lifecycle development figures, not launch-only budgets. <a href="#production-ref-lifecycle-1" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 31">↩</a></p></li>
+<li id="atlas-source-control" role="doc-endnote"><p>Forbes-Calvin, “<a href="https://www.pcgamesinsider.biz/news/69553/devcom-2019-budget-for-remedys-control-between-20m-and-30m/">Devcom 2019 — Budget for Remedy's Control between €20m and €30m</a>”, PC Games Insider, August 19, 2019. <a href="#atlas-ref-control-1" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 32">↩</a></p></li>
+<li id="atlas-source-hellblade" role="doc-endnote"><p>Ninja Theory, “<a href="https://www.unrealengine.com/developer-interviews/exploring-the-mindset-behind-hellblade-senuas-sacrifice">Exploring the Mindset Behind Hellblade: Senua’s Sacrifice</a>”, Unreal Engine developer interview, 2017. <a href="#atlas-ref-hellblade-1" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 33">↩</a></p></li>
+<li id="atlas-source-fallout" role="doc-endnote"><p>Bethesda Game Studios, “<a href="https://bethesda.net/en-US/news/bringing-voice-to-fallout-4">Bringing Voice to Fallout 4</a>”, Bethesda.net, 2015. <a href="#atlas-ref-fallout-1" class="reversefootnote" role="doc-backlink" aria-label="Back to reference 34">↩</a></p></li>
+</ol>
+        </div>
+      </section>
+    </div>
+  </article>
+</div>
+<div class="footer-wrapper">
+  <footer role="contentinfo" class="entry-wrapper">
+    <span>&copy; 2026 Jiadong Hou. Powered by <a href="http://jekyllrb.com" rel="nofollow">Jekyll</a> using the <a href="https://mademistakes.com/work/hpstr-jekyll-theme/" rel="nofollow">HPSTR Theme</a>.</span>
+    <div class="social-icons">
+      <a href="https://github.com/iChubai" title="Jiadong Hou on Github" target="_blank"><i class="fa fa-github-square fa-2x"></i></a>
+      <a href="mailto:jiadonghou3@gmail.com" title="Email Jiadong Hou"><i class="fa fa-envelope-square fa-2x"></i></a>
+      <a href="https://www.zhihu.com/people/chu-bai-13-4" target="_blank" rel="noopener" title="Zhihu"><svg class="brand-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/img/brands.svg?v=2#zhihu" width="24" height="24"/></svg></a>
+      <a href="https://www.xiaohongshu.com/user/profile/64c21e1e00000000140387d3" target="_blank" rel="noopener" title="Xiaohongshu"><svg class="brand-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/img/brands.svg?v=2#xiaohongshu" width="24" height="24"/></svg></a>
+      <a href="https://x.com/home" target="_blank" rel="noopener" title="X"><svg class="brand-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/img/brands.svg?v=2#x" width="24" height="24"/></svg></a>
+      <a href="#wechat" data-copy="iChubai_qwq" title="WeChat: iChubai_qwq"><i class="fa fa-weixin fa-2x"></i></a>
+    </div>
+  </footer>
+</div>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js"></script>
+<script>window.jQuery || document.write('<script src="assets/js/vendor/jquery-1.9.1.min.js"><\/script>')</script>
+<script src="assets/js/scripts.min.js"></script>
+<script src="assets/js/contact.js?v=2"></script>
+</body>
+</html>

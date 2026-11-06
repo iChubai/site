@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="495" viewBox="0 0 740 495" role="img" aria-labelledby="title description">
+<title id="title">各配置队列的结果分布</title><desc id="description">Inclusive quartiles over equally weighted reported configurations; missing values excluded. These are descriptive cohort distributions, not confidence intervals.</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<text x="10.00" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">指标及原始统计单位</text>
+<text x="307.00" y="18.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">n</text>
+<text x="405.00" y="18.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="middle">四分位区间 · 中位数</text>
+<text x="566.00" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">最小</text>
+<text x="646.00" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">中位</text>
+<text x="726.00" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">最大</text>
+<path d="M0.00,31.00 L740.00,31.00" stroke="#d8d8d2" fill="none"/>
+<rect x="0.00" y="39.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="56.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">GameEngineBench</text>
+<text x="10.00" y="87.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">审计后任务通过率 %</text>
+<g data-field="summary.records.engine_pass.n" data-value="13">
+<text x="307.00" y="87.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">13</text>
+</g>
+<path d="M320.00,85.00 L490.00,85.00" stroke="#ecece7" fill="none"/>
+<path d="M324.59,85.00 L414.35,85.00" stroke="#60615e" fill="none"/>
+<rect x="332.41" y="79.00" width="20.060" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.engine_pass.metrics.q1" data-value="7.3"><title>q1: 7.3</title>
+<path d="M332.41,78.00 L332.41,92.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.engine_pass.metrics.q3" data-value="19.1"><title>q3: 19.1</title>
+<path d="M352.47,78.00 L352.47,92.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.engine_pass.metrics.median" data-value="10.0"><title>median: 10</title>
+<path d="M337.00,75.00 L337.00,95.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.engine_pass.metrics.minimum" data-value="2.7">
+<text x="566.00" y="87.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">2.70</text>
+</g>
+<g data-field="summary.records.engine_pass.metrics.median" data-value="10.0">
+<text x="646.00" y="87.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">10.00</text>
+</g>
+<g data-field="summary.records.engine_pass.metrics.maximum" data-value="55.5">
+<text x="726.00" y="87.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">55.50</text>
+</g>
+<rect x="0.00" y="103.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="120.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">UnityBench · 编码</text>
+<text x="10.00" y="151.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">整体里程碑完成 %</text>
+<g data-field="summary.records.unity_coding.n" data-value="32">
+<text x="307.00" y="151.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">32</text>
+</g>
+<path d="M320.00,149.00 L490.00,149.00" stroke="#ecece7" fill="none"/>
+<path d="M361.50,149.00 L443.23,149.00" stroke="#60615e" fill="none"/>
+<rect x="407.93" y="143.00" width="25.045" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.unity_coding.metrics.q1" data-value="51.722500000000004"><title>q1: 51.7225</title>
+<path d="M407.93,142.00 L407.93,156.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.unity_coding.metrics.q3" data-value="66.455"><title>q3: 66.455</title>
+<path d="M432.97,142.00 L432.97,156.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.unity_coding.metrics.median" data-value="62.39"><title>median: 62.39</title>
+<path d="M426.06,139.00 L426.06,159.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.unity_coding.metrics.minimum" data-value="24.41">
+<text x="566.00" y="151.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">24.41</text>
+</g>
+<g data-field="summary.records.unity_coding.metrics.median" data-value="62.39">
+<text x="646.00" y="151.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">62.39</text>
+</g>
+<g data-field="summary.records.unity_coding.metrics.maximum" data-value="72.49">
+<text x="726.00" y="151.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">72.49</text>
+</g>
+<rect x="0.00" y="167.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="184.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">UnityBench · 电脑操作</text>
+<text x="10.00" y="215.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">整体里程碑完成 %</text>
+<g data-field="summary.records.unity_cua.n" data-value="4">
+<text x="307.00" y="215.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">4</text>
+</g>
+<path d="M320.00,213.00 L490.00,213.00" stroke="#ecece7" fill="none"/>
+<path d="M328.57,213.00 L359.29,213.00" stroke="#60615e" fill="none"/>
+<rect x="333.32" y="207.00" width="24.752" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.unity_cua.metrics.q1" data-value="7.8374999999999995"><title>q1: 7.8375</title>
+<path d="M333.32,206.00 L333.32,220.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.unity_cua.metrics.q3" data-value="22.3975"><title>q3: 22.3975</title>
+<path d="M358.08,206.00 L358.08,220.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.unity_cua.metrics.median" data-value="15.465"><title>median: 15.465</title>
+<path d="M346.29,203.00 L346.29,223.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.unity_cua.metrics.minimum" data-value="5.04">
+<text x="566.00" y="215.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">5.04</text>
+</g>
+<g data-field="summary.records.unity_cua.metrics.median" data-value="15.465">
+<text x="646.00" y="215.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">15.46</text>
+</g>
+<g data-field="summary.records.unity_cua.metrics.maximum" data-value="23.11">
+<text x="726.00" y="215.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">23.11</text>
+</g>
+<rect x="0.00" y="231.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="248.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">GameLogicBench</text>
+<text x="10.00" y="279.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">严格任务成功率 %</text>
+<g data-field="summary.records.logic_overall.n" data-value="20">
+<text x="307.00" y="279.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">20</text>
+</g>
+<path d="M320.00,277.00 L490.00,277.00" stroke="#ecece7" fill="none"/>
+<path d="M348.34,277.00 L409.73,277.00" stroke="#60615e" fill="none"/>
+<rect x="362.50" y="271.00" width="19.478" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.logic_overall.metrics.q1" data-value="25.0"><title>q1: 25</title>
+<path d="M362.50,270.00 L362.50,284.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.logic_overall.metrics.q3" data-value="36.457499999999996"><title>q3: 36.4575</title>
+<path d="M381.98,270.00 L381.98,284.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.logic_overall.metrics.median" data-value="30.555"><title>median: 30.555</title>
+<path d="M371.94,267.00 L371.94,287.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.logic_overall.metrics.minimum" data-value="16.67">
+<text x="566.00" y="279.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">16.67</text>
+</g>
+<g data-field="summary.records.logic_overall.metrics.median" data-value="30.555">
+<text x="646.00" y="279.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">30.55</text>
+</g>
+<g data-field="summary.records.logic_overall.metrics.maximum" data-value="52.78">
+<text x="726.00" y="279.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">52.78</text>
+</g>
+<rect x="0.00" y="295.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="312.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">GameDevBench</text>
+<text x="10.00" y="343.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Full 任务集合通过率 %</text>
+<g data-field="summary.records.gamedev_full.n" data-value="28">
+<text x="307.00" y="343.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">28</text>
+</g>
+<path d="M320.00,341.00 L490.00,341.00" stroke="#ecece7" fill="none"/>
+<path d="M328.67,341.00 L411.46,341.00" stroke="#60615e" fill="none"/>
+<rect x="351.24" y="335.00" width="42.585" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.gamedev_full.metrics.q1" data-value="18.375"><title>q1: 18.375</title>
+<path d="M351.24,334.00 L351.24,348.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.gamedev_full.metrics.q3" data-value="43.425000000000004"><title>q3: 43.425</title>
+<path d="M393.82,334.00 L393.82,348.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.gamedev_full.metrics.median" data-value="35.849999999999994"><title>median: 35.85</title>
+<path d="M380.94,331.00 L380.94,351.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.gamedev_full.metrics.minimum" data-value="5.1">
+<text x="566.00" y="343.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">5.10</text>
+</g>
+<g data-field="summary.records.gamedev_full.metrics.median" data-value="35.849999999999994">
+<text x="646.00" y="343.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">35.85</text>
+</g>
+<g data-field="summary.records.gamedev_full.metrics.maximum" data-value="53.8">
+<text x="726.00" y="343.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">53.80</text>
+</g>
+<rect x="0.00" y="359.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="376.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">GameCraft-Bench</text>
+<text x="10.00" y="407.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">整体 rubric /100</text>
+<g data-field="summary.records.craft_overall.n" data-value="7">
+<text x="307.00" y="407.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">7</text>
+</g>
+<path d="M320.00,405.00 L490.00,405.00" stroke="#ecece7" fill="none"/>
+<path d="M323.65,405.00 L390.48,405.00" stroke="#60615e" fill="none"/>
+<rect x="344.85" y="399.00" width="34.765" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.craft_overall.metrics.q1" data-value="14.62"><title>q1: 14.62</title>
+<path d="M344.85,398.00 L344.85,412.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.craft_overall.metrics.q3" data-value="35.07"><title>q3: 35.07</title>
+<path d="M379.62,398.00 L379.62,412.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.craft_overall.metrics.median" data-value="24.1"><title>median: 24.1</title>
+<path d="M360.97,395.00 L360.97,415.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.craft_overall.metrics.minimum" data-value="2.15">
+<text x="566.00" y="407.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">2.15</text>
+</g>
+<g data-field="summary.records.craft_overall.metrics.median" data-value="24.1">
+<text x="646.00" y="407.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">24.10</text>
+</g>
+<g data-field="summary.records.craft_overall.metrics.maximum" data-value="41.46">
+<text x="726.00" y="407.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">41.46</text>
+</g>
+<rect x="0.00" y="423.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="440.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">JamBench · 直接生成</text>
+<text x="10.00" y="471.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">大项目 / 函数补全稳定性 %</text>
+<g data-field="summary.records.jamer_large_function.n" data-value="9">
+<text x="307.00" y="471.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">9</text>
+</g>
+<path d="M320.00,469.00 L490.00,469.00" stroke="#ecece7" fill="none"/>
+<path d="M320.00,469.00 L340.40,469.00" stroke="#60615e" fill="none"/>
+<rect x="326.80" y="463.00" width="5.100" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.jamer_large_function.metrics.q1" data-value="4.0"><title>q1: 4</title>
+<path d="M326.80,462.00 L326.80,476.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.jamer_large_function.metrics.q3" data-value="7.0"><title>q3: 7</title>
+<path d="M331.90,462.00 L331.90,476.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.jamer_large_function.metrics.median" data-value="5.0"><title>median: 5</title>
+<path d="M328.50,459.00 L328.50,479.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.jamer_large_function.metrics.minimum" data-value="0.0">
+<text x="566.00" y="471.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.00</text>
+</g>
+<g data-field="summary.records.jamer_large_function.metrics.median" data-value="5.0">
+<text x="646.00" y="471.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">5.00</text>
+</g>
+<g data-field="summary.records.jamer_large_function.metrics.maximum" data-value="12.0">
+<text x="726.00" y="471.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">12.00</text>
+</g>
+</g></svg>

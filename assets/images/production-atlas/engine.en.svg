@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="462" viewBox="0 0 740 462" role="img" aria-labelledby="title description">
+<title id="title">GameEngineBench · all 13 plotted configurations</title><desc id="description">Calibrated task pass@1</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<text x="459.00" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="middle">Calibrated pass@1 %</text>
+<path d="M0.00,30.00 L740.00,30.00" stroke="#d8d8d2" fill="none"/>
+<text x="10.00" y="55.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Fable 5 · max</text>
+<rect x="190.00" y="38.00" width="550.000" height="27.00" fill="#f7f7f4" opacity="1.000"/>
+<g data-field="series.engine.rows.0.metrics.pass" data-value="55.5" data-max="100" data-span="530.0">
+<rect x="194.00" y="60.00" width="294.150" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="55.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">55.5</text>
+</g>
+<text x="10.00" y="87.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GPT-5.5 · xhigh</text>
+<g data-field="series.engine.rows.1.metrics.pass" data-value="29.1" data-max="100" data-span="530.0">
+<rect x="194.00" y="92.00" width="154.230" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="87.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">29.1</text>
+</g>
+<text x="10.00" y="119.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Opus 4.8 · max</text>
+<rect x="190.00" y="102.00" width="550.000" height="27.00" fill="#f7f7f4" opacity="1.000"/>
+<g data-field="series.engine.rows.2.metrics.pass" data-value="23.6" data-max="100" data-span="530.0">
+<rect x="194.00" y="124.00" width="125.080" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="119.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">23.6</text>
+</g>
+<text x="10.00" y="151.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GPT-5.5 · high</text>
+<g data-field="series.engine.rows.3.metrics.pass" data-value="19.1" data-max="100" data-span="530.0">
+<rect x="194.00" y="156.00" width="101.230" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="151.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">19.1</text>
+</g>
+<text x="10.00" y="183.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Gemini 3.1 · High</text>
+<rect x="190.00" y="166.00" width="550.000" height="27.00" fill="#f7f7f4" opacity="1.000"/>
+<g data-field="series.engine.rows.4.metrics.pass" data-value="18.2" data-max="100" data-span="530.0">
+<rect x="194.00" y="188.00" width="96.460" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="183.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">18.2</text>
+</g>
+<text x="10.00" y="215.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Opus 4.8 · high</text>
+<g data-field="series.engine.rows.5.metrics.pass" data-value="12.7" data-max="100" data-span="530.0">
+<rect x="194.00" y="220.00" width="67.310" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="215.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">12.7</text>
+</g>
+<text x="10.00" y="247.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Opus 4.7 · high</text>
+<rect x="190.00" y="230.00" width="550.000" height="27.00" fill="#f7f7f4" opacity="1.000"/>
+<g data-field="series.engine.rows.6.metrics.pass" data-value="10.0" data-max="100" data-span="530.0">
+<rect x="194.00" y="252.00" width="53.000" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="247.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">10.0</text>
+</g>
+<text x="10.00" y="279.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GPT-5.5 · medium</text>
+<g data-field="series.engine.rows.7.metrics.pass" data-value="9.1" data-max="100" data-span="530.0">
+<rect x="194.00" y="284.00" width="48.230" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="279.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">9.1</text>
+</g>
+<text x="10.00" y="311.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Kimi</text>
+<rect x="190.00" y="294.00" width="550.000" height="27.00" fill="#f7f7f4" opacity="1.000"/>
+<g data-field="series.engine.rows.8.metrics.pass" data-value="8.2" data-max="100" data-span="530.0">
+<rect x="194.00" y="316.00" width="43.460" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="311.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8.2</text>
+</g>
+<text x="10.00" y="343.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Sonnet 4.6 · high</text>
+<g data-field="series.engine.rows.9.metrics.pass" data-value="7.3" data-max="100" data-span="530.0">
+<rect x="194.00" y="348.00" width="38.690" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="343.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">7.3</text>
+</g>
+<text x="10.00" y="375.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Qwen 3.7</text>
+<rect x="190.00" y="358.00" width="550.000" height="27.00" fill="#f7f7f4" opacity="1.000"/>
+<g data-field="series.engine.rows.10.metrics.pass" data-value="3.6" data-max="100" data-span="530.0">
+<rect x="194.00" y="380.00" width="19.080" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="375.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">3.6</text>
+</g>
+<text x="10.00" y="407.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">DeepSeek 4</text>
+<g data-field="series.engine.rows.11.metrics.pass" data-value="2.7" data-max="100" data-span="530.0">
+<rect x="194.00" y="412.00" width="14.310" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="407.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">2.7</text>
+</g>
+<text x="10.00" y="439.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GLM 5.2</text>
+<rect x="190.00" y="422.00" width="550.000" height="27.00" fill="#f7f7f4" opacity="1.000"/>
+<g data-field="series.engine.rows.12.metrics.pass" data-value="2.7" data-max="100" data-span="530.0">
+<rect x="194.00" y="444.00" width="14.310" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="439.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">2.7</text>
+</g>
+</g></svg>

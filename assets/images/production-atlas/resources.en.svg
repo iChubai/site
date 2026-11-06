@@ -1,0 +1,362 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="1544" viewBox="0 0 740 1544" role="img" aria-labelledby="title description">
+<title id="title">API cost and execution time</title><desc id="description">Per-task means for UnityBench. Columns retain their units.</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<rect x="0.00" y="0.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="17.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">UnityBench-Mini3D</text>
+<text x="399.50" y="48.00" font-size="13" fill="#202020" font-weight="700" text-anchor="middle">USD/task</text>
+<text x="618.50" y="48.00" font-size="13" fill="#202020" font-weight="700" text-anchor="middle">Minutes/task</text>
+<text x="10.00" y="75.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Claude Opus 5</text>
+<text x="10.00" y="92.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">TJ Codely</text>
+<g data-field="series.unity.rows.0.metrics.cost_usd" data-value="49.98" data-max="49.98" data-span="211.0">
+<rect x="294.00" y="82.00" width="211.000" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="503.00" y="77.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">49.98</text>
+</g>
+<g data-field="series.unity.rows.0.metrics.minutes" data-value="31.09" data-max="48.11" data-span="211.0">
+<rect x="513.00" y="82.00" width="136.354" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="77.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">31.09</text>
+</g>
+<text x="10.00" y="116.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GPT 5.6 Sol</text>
+<text x="10.00" y="133.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">TJ Codely</text>
+<g data-field="series.unity.rows.1.metrics.cost_usd" data-value="19.14" data-max="49.98" data-span="211.0">
+<rect x="294.00" y="123.00" width="80.803" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="503.00" y="118.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">19.14</text>
+</g>
+<g data-field="series.unity.rows.1.metrics.minutes" data-value="38.67" data-max="48.11" data-span="211.0">
+<rect x="513.00" y="123.00" width="169.598" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="118.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">38.67</text>
+</g>
+<text x="10.00" y="157.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Kimi K3</text>
+<text x="10.00" y="174.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">TJ Codely</text>
+<g data-field="series.unity.rows.2.metrics.cost_usd" data-value="17.29" data-max="49.98" data-span="211.0">
+<rect x="294.00" y="164.00" width="72.993" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="503.00" y="159.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">17.29</text>
+</g>
+<g data-field="series.unity.rows.2.metrics.minutes" data-value="37.37" data-max="48.11" data-span="211.0">
+<rect x="513.00" y="164.00" width="163.897" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="159.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">37.37</text>
+</g>
+<text x="10.00" y="198.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">DeepSeek V4 Pro</text>
+<text x="10.00" y="215.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">TJ Codely</text>
+<g data-field="series.unity.rows.3.metrics.cost_usd" data-value="8.25" data-max="49.98" data-span="211.0">
+<rect x="294.00" y="205.00" width="34.829" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="503.00" y="200.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8.25</text>
+</g>
+<g data-field="series.unity.rows.3.metrics.minutes" data-value="34.69" data-max="48.11" data-span="211.0">
+<rect x="513.00" y="205.00" width="152.143" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="200.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">34.69</text>
+</g>
+<text x="10.00" y="239.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">DeepSeek V4 Flash</text>
+<text x="10.00" y="256.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">TJ Codely</text>
+<g data-field="series.unity.rows.4.metrics.cost_usd" data-value="4.03" data-max="49.98" data-span="211.0">
+<rect x="294.00" y="246.00" width="17.013" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="503.00" y="241.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">4.03</text>
+</g>
+<g data-field="series.unity.rows.4.metrics.minutes" data-value="35.13" data-max="48.11" data-span="211.0">
+<rect x="513.00" y="246.00" width="154.073" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="241.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">35.13</text>
+</g>
+<text x="10.00" y="280.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">MiniMax M3</text>
+<text x="10.00" y="297.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">TJ Codely</text>
+<g data-field="series.unity.rows.5.metrics.cost_usd" data-value="5.28" data-max="49.98" data-span="211.0">
+<rect x="294.00" y="287.00" width="22.291" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="503.00" y="282.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">5.28</text>
+</g>
+<g data-field="series.unity.rows.5.metrics.minutes" data-value="23.53" data-max="48.11" data-span="211.0">
+<rect x="513.00" y="287.00" width="103.197" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="282.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">23.53</text>
+</g>
+<text x="10.00" y="321.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GLM 5.2</text>
+<text x="10.00" y="338.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">TJ Codely</text>
+<g data-field="series.unity.rows.6.metrics.cost_usd" data-value="12.27" data-max="49.98" data-span="211.0">
+<rect x="294.00" y="328.00" width="51.800" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="503.00" y="323.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">12.27</text>
+</g>
+<g data-field="series.unity.rows.6.metrics.minutes" data-value="30.37" data-max="48.11" data-span="211.0">
+<rect x="513.00" y="328.00" width="133.196" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="323.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">30.37</text>
+</g>
+<text x="10.00" y="362.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Qwen 3.8 Max</text>
+<text x="10.00" y="379.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">TJ Codely</text>
+<g data-field="series.unity.rows.7.metrics.cost_usd" data-value="13.28" data-max="49.98" data-span="211.0">
+<rect x="294.00" y="369.00" width="56.064" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="503.00" y="364.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">13.28</text>
+</g>
+<g data-field="series.unity.rows.7.metrics.minutes" data-value="33.87" data-max="48.11" data-span="211.0">
+<rect x="513.00" y="369.00" width="148.546" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="364.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">33.87</text>
+</g>
+<text x="10.00" y="403.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Grok 4.6</text>
+<text x="10.00" y="420.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">TJ Codely</text>
+<g data-field="series.unity.rows.8.metrics.cost_usd" data-value="7.08" data-max="49.98" data-span="211.0">
+<rect x="294.00" y="410.00" width="29.890" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="503.00" y="405.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">7.08</text>
+</g>
+<g data-field="series.unity.rows.8.metrics.minutes" data-value="24.62" data-max="48.11" data-span="211.0">
+<rect x="513.00" y="410.00" width="107.978" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="405.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">24.62</text>
+</g>
+<text x="10.00" y="444.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Hunyuan 3</text>
+<text x="10.00" y="461.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">TJ Codely</text>
+<g data-field="series.unity.rows.9.metrics.cost_usd" data-value="0.81" data-max="49.98" data-span="211.0">
+<rect x="294.00" y="451.00" width="3.420" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="503.00" y="446.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.81</text>
+</g>
+<g data-field="series.unity.rows.9.metrics.minutes" data-value="26.46" data-max="48.11" data-span="211.0">
+<rect x="513.00" y="451.00" width="116.048" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="446.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">26.46</text>
+</g>
+<text x="10.00" y="485.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Seed 2.1 Pro</text>
+<text x="10.00" y="502.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">TJ Codely</text>
+<g data-field="series.unity.rows.10.metrics.cost_usd" data-value="1.44" data-max="49.98" data-span="211.0">
+<rect x="294.00" y="492.00" width="6.079" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="503.00" y="487.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1.44</text>
+</g>
+<g data-field="series.unity.rows.10.metrics.minutes" data-value="14.59" data-max="48.11" data-span="211.0">
+<rect x="513.00" y="492.00" width="63.989" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="487.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">14.59</text>
+</g>
+<text x="10.00" y="526.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Kimi K3</text>
+<text x="10.00" y="543.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">Anomaly OpenCode</text>
+<g data-field="series.unity.rows.11.metrics.cost_usd" data-value="10.29" data-max="49.98" data-span="211.0">
+<rect x="294.00" y="533.00" width="43.441" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="503.00" y="528.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">10.29</text>
+</g>
+<g data-field="series.unity.rows.11.metrics.minutes" data-value="38.59" data-max="48.11" data-span="211.0">
+<rect x="513.00" y="533.00" width="169.247" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="528.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">38.59</text>
+</g>
+<text x="10.00" y="567.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GPT 5.6 Sol</text>
+<text x="10.00" y="584.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">Anomaly OpenCode</text>
+<g data-field="series.unity.rows.12.metrics.cost_usd" data-value="20.46" data-max="49.98" data-span="211.0">
+<rect x="294.00" y="574.00" width="86.376" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="503.00" y="569.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">20.46</text>
+</g>
+<g data-field="series.unity.rows.12.metrics.minutes" data-value="33.58" data-max="48.11" data-span="211.0">
+<rect x="513.00" y="574.00" width="147.275" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="569.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">33.58</text>
+</g>
+<text x="10.00" y="608.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GLM 5.2</text>
+<text x="10.00" y="625.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">Anomaly OpenCode</text>
+<g data-field="series.unity.rows.13.metrics.cost_usd" data-value="7.49" data-max="49.98" data-span="211.0">
+<rect x="294.00" y="615.00" width="31.620" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="503.00" y="610.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">7.49</text>
+</g>
+<g data-field="series.unity.rows.13.metrics.minutes" data-value="29.87" data-max="48.11" data-span="211.0">
+<rect x="513.00" y="615.00" width="131.003" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="610.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">29.87</text>
+</g>
+<text x="10.00" y="649.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">DeepSeek V4 Flash</text>
+<text x="10.00" y="666.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">Anomaly OpenCode</text>
+<g data-field="series.unity.rows.14.metrics.cost_usd" data-value="1.09" data-max="49.98" data-span="211.0">
+<rect x="294.00" y="656.00" width="4.602" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="503.00" y="651.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1.09</text>
+</g>
+<g data-field="series.unity.rows.14.metrics.minutes" data-value="10.9" data-max="48.11" data-span="211.0">
+<rect x="513.00" y="656.00" width="47.805" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="651.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">10.90</text>
+</g>
+<text x="10.00" y="690.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GPT 5.6 Sol</text>
+<text x="10.00" y="707.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">OpenAI Codex</text>
+<g data-field="series.unity.rows.15.metrics.cost_usd" data-value="24.88" data-max="49.98" data-span="211.0">
+<rect x="294.00" y="697.00" width="105.036" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="503.00" y="692.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">24.88</text>
+</g>
+<g data-field="series.unity.rows.15.metrics.minutes" data-value="19.09" data-max="48.11" data-span="211.0">
+<rect x="513.00" y="697.00" width="83.725" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="692.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">19.09</text>
+</g>
+<text x="10.00" y="731.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GPT 5.6 Terra</text>
+<text x="10.00" y="748.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">OpenAI Codex</text>
+<g data-field="series.unity.rows.16.metrics.cost_usd" data-value="14.06" data-max="49.98" data-span="211.0">
+<rect x="294.00" y="738.00" width="59.357" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="503.00" y="733.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">14.06</text>
+</g>
+<g data-field="series.unity.rows.16.metrics.minutes" data-value="20.78" data-max="48.11" data-span="211.0">
+<rect x="513.00" y="738.00" width="91.137" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="733.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">20.78</text>
+</g>
+<text x="10.00" y="772.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GPT 5.6 Luna</text>
+<text x="10.00" y="789.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">OpenAI Codex</text>
+<g data-field="series.unity.rows.17.metrics.cost_usd" data-value="1.94" data-max="49.98" data-span="211.0">
+<rect x="294.00" y="779.00" width="8.190" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="503.00" y="774.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1.94</text>
+</g>
+<g data-field="series.unity.rows.17.metrics.minutes" data-value="20.42" data-max="48.11" data-span="211.0">
+<rect x="513.00" y="779.00" width="89.558" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="774.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">20.42</text>
+</g>
+<text x="10.00" y="813.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GPT 5.5</text>
+<text x="10.00" y="830.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">OpenAI Codex</text>
+<g data-field="series.unity.rows.18.metrics.cost_usd" data-value="22.59" data-max="49.98" data-span="211.0">
+<rect x="294.00" y="820.00" width="95.368" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="503.00" y="815.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">22.59</text>
+</g>
+<g data-field="series.unity.rows.18.metrics.minutes" data-value="13.24" data-max="48.11" data-span="211.0">
+<rect x="513.00" y="820.00" width="58.068" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="815.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">13.24</text>
+</g>
+<text x="10.00" y="854.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Claude Opus 5</text>
+<text x="10.00" y="871.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">Anthropic Claude Code</text>
+<g data-field="series.unity.rows.19.metrics.cost_usd" data-value="49.81" data-max="49.98" data-span="211.0">
+<rect x="294.00" y="861.00" width="210.282" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="503.00" y="856.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">49.81</text>
+</g>
+<g data-field="series.unity.rows.19.metrics.minutes" data-value="33.99" data-max="48.11" data-span="211.0">
+<rect x="513.00" y="861.00" width="149.073" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="856.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">33.99</text>
+</g>
+<text x="10.00" y="895.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Claude Sonnet 5</text>
+<text x="10.00" y="912.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">Anthropic Claude Code</text>
+<g data-field="series.unity.rows.20.metrics.cost_usd" data-value="17.0" data-max="49.98" data-span="211.0">
+<rect x="294.00" y="902.00" width="71.769" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="503.00" y="897.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">17.00</text>
+</g>
+<g data-field="series.unity.rows.20.metrics.minutes" data-value="31.59" data-max="48.11" data-span="211.0">
+<rect x="513.00" y="902.00" width="138.547" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="897.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">31.59</text>
+</g>
+<text x="10.00" y="936.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Grok 4.6</text>
+<text x="10.00" y="953.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">SpaceXAI Grok Build</text>
+<g data-field="series.unity.rows.21.metrics.cost_usd" data-value="11.63" data-max="49.98" data-span="211.0">
+<rect x="294.00" y="943.00" width="49.098" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="503.00" y="938.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">11.63</text>
+</g>
+<g data-field="series.unity.rows.21.metrics.minutes" data-value="19.22" data-max="48.11" data-span="211.0">
+<rect x="513.00" y="943.00" width="84.295" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="938.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">19.22</text>
+</g>
+<text x="10.00" y="977.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Grok 4.5</text>
+<text x="10.00" y="994.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">SpaceXAI Grok Build</text>
+<g data-field="series.unity.rows.22.metrics.cost_usd" data-value="7.99" data-max="49.98" data-span="211.0">
+<rect x="294.00" y="984.00" width="33.731" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="503.00" y="979.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">7.99</text>
+</g>
+<g data-field="series.unity.rows.22.metrics.minutes" data-value="14.23" data-max="48.11" data-span="211.0">
+<rect x="513.00" y="984.00" width="62.410" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="979.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">14.23</text>
+</g>
+<text x="10.00" y="1018.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Gemini 3.1 Pro</text>
+<text x="10.00" y="1035.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">Google Antigravity</text>
+<g data-field="series.unity.rows.23.metrics.cost_usd" data-value="1.81" data-max="49.98" data-span="211.0">
+<rect x="294.00" y="1025.00" width="7.641" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="503.00" y="1020.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1.81</text>
+</g>
+<g data-field="series.unity.rows.23.metrics.minutes" data-value="4.82" data-max="48.11" data-span="211.0">
+<rect x="513.00" y="1025.00" width="21.139" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1020.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">4.82</text>
+</g>
+<text x="10.00" y="1059.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Gemini 3.7 Flash</text>
+<text x="10.00" y="1076.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">Google Antigravity</text>
+<g data-field="series.unity.rows.24.metrics.cost_usd" data-value="6.48" data-max="49.98" data-span="211.0">
+<rect x="294.00" y="1066.00" width="27.357" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="503.00" y="1061.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">6.48</text>
+</g>
+<g data-field="series.unity.rows.24.metrics.minutes" data-value="4.89" data-max="48.11" data-span="211.0">
+<rect x="513.00" y="1066.00" width="21.446" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1061.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">4.89</text>
+</g>
+<text x="10.00" y="1100.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Qwen 3.8 Max</text>
+<text x="10.00" y="1117.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">Alibaba Qwen Code</text>
+<g data-field="series.unity.rows.25.metrics.cost_usd" data-value="13.19" data-max="49.98" data-span="211.0">
+<rect x="294.00" y="1107.00" width="55.684" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="503.00" y="1102.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">13.19</text>
+</g>
+<g data-field="series.unity.rows.25.metrics.minutes" data-value="41.1" data-max="48.11" data-span="211.0">
+<rect x="513.00" y="1107.00" width="180.256" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1102.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">41.10</text>
+</g>
+<text x="10.00" y="1141.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Qwen 3.7 Max</text>
+<text x="10.00" y="1158.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">Alibaba Qwen Code</text>
+<g data-field="series.unity.rows.26.metrics.cost_usd" data-value="5.74" data-max="49.98" data-span="211.0">
+<rect x="294.00" y="1148.00" width="24.232" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="503.00" y="1143.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">5.74</text>
+</g>
+<g data-field="series.unity.rows.26.metrics.minutes" data-value="13.28" data-max="48.11" data-span="211.0">
+<rect x="513.00" y="1148.00" width="58.243" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1143.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">13.28</text>
+</g>
+<text x="10.00" y="1182.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Qwen 3.7 Plus</text>
+<text x="10.00" y="1199.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">Alibaba Qwen Code</text>
+<g data-field="series.unity.rows.27.metrics.cost_usd" data-value="1.16" data-max="49.98" data-span="211.0">
+<rect x="294.00" y="1189.00" width="4.897" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="503.00" y="1184.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1.16</text>
+</g>
+<g data-field="series.unity.rows.27.metrics.minutes" data-value="15.62" data-max="48.11" data-span="211.0">
+<rect x="513.00" y="1189.00" width="68.506" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1184.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">15.62</text>
+</g>
+<text x="10.00" y="1223.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Kimi K3</text>
+<text x="10.00" y="1240.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">Moonshot Kimi Code</text>
+<g data-field="series.unity.rows.28.metrics.cost_usd" data-value="11.06" data-max="49.98" data-span="211.0">
+<rect x="294.00" y="1230.00" width="46.692" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="503.00" y="1225.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">11.06</text>
+</g>
+<g data-field="series.unity.rows.28.metrics.minutes" data-value="29.79" data-max="48.11" data-span="211.0">
+<rect x="513.00" y="1230.00" width="130.652" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1225.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">29.79</text>
+</g>
+<text x="10.00" y="1264.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Kimi K2.7 Code</text>
+<text x="10.00" y="1281.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">Moonshot Kimi Code</text>
+<g data-field="series.unity.rows.29.metrics.cost_usd" data-value="4.29" data-max="49.98" data-span="211.0">
+<rect x="294.00" y="1271.00" width="18.111" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="503.00" y="1266.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">4.29</text>
+</g>
+<g data-field="series.unity.rows.29.metrics.minutes" data-value="12.0" data-max="48.11" data-span="211.0">
+<rect x="513.00" y="1271.00" width="52.629" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1266.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">12.00</text>
+</g>
+<text x="10.00" y="1305.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">DeepSeek V4 Flash</text>
+<text x="10.00" y="1322.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">DeepSeek DS Harness</text>
+<g data-field="series.unity.rows.30.metrics.cost_usd" data-value="4.98" data-max="49.98" data-span="211.0">
+<rect x="294.00" y="1312.00" width="21.024" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="503.00" y="1307.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">4.98</text>
+</g>
+<g data-field="series.unity.rows.30.metrics.minutes" data-value="30.79" data-max="48.11" data-span="211.0">
+<rect x="513.00" y="1312.00" width="135.038" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1307.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">30.79</text>
+</g>
+<text x="10.00" y="1346.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">DeepSeek V4 Pro</text>
+<text x="10.00" y="1363.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">DeepSeek DS Harness</text>
+<g data-field="series.unity.rows.31.metrics.cost_usd" data-value="10.3" data-max="49.98" data-span="211.0">
+<rect x="294.00" y="1353.00" width="43.483" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="503.00" y="1348.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">10.30</text>
+</g>
+<g data-field="series.unity.rows.31.metrics.minutes" data-value="38.37" data-max="48.11" data-span="211.0">
+<rect x="513.00" y="1353.00" width="168.282" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1348.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">38.37</text>
+</g>
+<text x="10.00" y="1387.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Kimi K3</text>
+<text x="10.00" y="1404.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">Simular Agent S</text>
+<text x="503.00" y="1389.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">—</text>
+<g data-field="series.unity.rows.32.metrics.minutes" data-value="7.31" data-max="48.11" data-span="211.0">
+<rect x="513.00" y="1394.00" width="32.060" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1389.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">7.31</text>
+</g>
+<text x="10.00" y="1428.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GPT 5.6 Sol</text>
+<text x="10.00" y="1445.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">Simular Agent S</text>
+<text x="503.00" y="1430.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">—</text>
+<g data-field="series.unity.rows.33.metrics.minutes" data-value="24.04" data-max="48.11" data-span="211.0">
+<rect x="513.00" y="1435.00" width="105.434" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1430.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">24.04</text>
+</g>
+<text x="10.00" y="1469.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Kimi K3</text>
+<text x="10.00" y="1486.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">ByteDance UI-TARS</text>
+<g data-field="series.unity.rows.34.metrics.cost_usd" data-value="2.02" data-max="49.98" data-span="211.0">
+<rect x="294.00" y="1476.00" width="8.528" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="503.00" y="1471.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">2.02</text>
+</g>
+<g data-field="series.unity.rows.34.metrics.minutes" data-value="48.11" data-max="48.11" data-span="211.0">
+<rect x="513.00" y="1476.00" width="211.000" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1471.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">48.11</text>
+</g>
+<text x="10.00" y="1510.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GPT 5.6 Sol</text>
+<text x="10.00" y="1527.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">ByteDance UI-TARS</text>
+<g data-field="series.unity.rows.35.metrics.cost_usd" data-value="3.74" data-max="49.98" data-span="211.0">
+<rect x="294.00" y="1517.00" width="15.789" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="503.00" y="1512.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">3.74</text>
+</g>
+<g data-field="series.unity.rows.35.metrics.minutes" data-value="44.34" data-max="48.11" data-span="211.0">
+<rect x="513.00" y="1517.00" width="194.466" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1512.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">44.34</text>
+</g>
+</g></svg>

@@ -1,0 +1,706 @@
+<!doctype html>
+<html class="no-js" lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>为 3D 游戏基准构建 Task Factory — Jiadong Hou</title>
+<meta name="description" content="GameIndex 的工程设计：从开源 3D 游戏出发，通过沙箱复现、形式化规格定义、三层交付隔离与定向缺陷校验，自动化构建严谨可复查的基准评测任务。">
+<meta name="keywords" content="task factory, GameIndex, 流水线设计, 游戏基准, 验收器设计, 持久化工作流">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="favicon.ico?v=1">
+<link rel="icon" type="image/png" sizes="96x96" href="assets/img/favicon.png?v=1">
+<link rel="alternate" hreflang="en" href="task-factory.html">
+<link rel="stylesheet" href="assets/css/main.css">
+<link rel="stylesheet" href="assets/css/custom.css?v=63">
+<link rel="stylesheet" href="assets/css/task-factory.css?v=7">
+<link rel="stylesheet" href="assets/css/bgm.css?v=1">
+<script src="assets/js/bgm.js?v=1" defer></script>
+<link href="https://fonts.googleapis.com/css?family=Lato:300,400,700,300italic,400italic" rel="stylesheet" type="text/css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<script src="assets/js/vendor/modernizr-2.6.2.custom.min.js"></script>
+</head>
+<body id="post" class="feature task-factory lang-zh">
+<nav id="dl-menu" class="dl-menuwrapper" role="navigation">
+  <button class="dl-trigger">Open Menu</button>
+  <ul class="dl-menu">
+    <li><a href="index.html">Home</a></li>
+    <li>
+      <a href="about.html">About</a>
+      <ul class="dl-submenu">
+        <li>
+          <img src="assets/img/profile.png" alt="Profile Photo" style="width:100px;height:100px;border-radius:50%;object-fit:cover;margin:0 auto;display:block;border:2px solid #333;">
+          <h4 style="text-align:center;color:white;margin:10px 0 5px;">Jiadong Hou</h4>
+          <p style="text-align:center;color:#ccc;font-size:0.8em;margin:0;">Junior AI Researcher</p>
+        </li>
+        <li><a href="about.html"><span class="btn btn-inverse">Learn More</span></a></li>
+        <li><a href="mailto:jiadonghou3@gmail.com"><i class="fa fa-fw fa-envelope"></i> Email</a></li>
+        <li><a href="https://github.com/iChubai"><i class="fa fa-fw fa-github"></i> GitHub</a></li>
+        <li><a href="https://www.zhihu.com/people/chu-bai-13-4" target="_blank" rel="noopener"><svg class="brand-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/img/brands.svg?v=2#zhihu" width="24" height="24"/></svg> Zhihu</a></li>
+        <li><a href="https://www.xiaohongshu.com/user/profile/64c21e1e00000000140387d3" target="_blank" rel="noopener"><svg class="brand-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/img/brands.svg?v=2#xiaohongshu" width="24" height="24"/></svg> Xiaohongshu</a></li>
+        <li><a href="https://x.com/home" target="_blank" rel="noopener"><svg class="brand-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/img/brands.svg?v=2#x" width="24" height="24"/></svg> X</a></li>
+        <li><a class="has-note" href="#wechat" data-copy="iChubai_qwq"><i class="fa fa-fw fa-weixin"></i> WeChat<span class="copy-note">iChubai_qwq</span></a></li>
+      </ul>
+    </li>
+    <li><a href="research.html">Research</a></li>
+    <li><a href="software.html">Software</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+  </ul>
+</nav>
+<div class="entry-header">
+  <figure class="entry-image"><img src="assets/img/research-hero.png" alt=""></figure>
+  <header class="header-title">
+    <div class="header-title-wrap">
+      <h1 class="entry-title" style="font-size:38px;line-height:1.25;margin:0 60px;">为 3D 游戏基准构建 Task Factory</h1>
+      <h2 style="font-size:15px;letter-spacing:0.14em;margin-top:16px;"><time datetime="2026-11-03">2026 年 11 月 3 日</time></h2>
+      <p class="entry-reading-time" style="float:none;margin-top:10px;font-size:12.5px;color:rgba(255,255,255,0.72);"><i class="fa fa-clock-o"></i> 阅读时间约 34 分钟</p>
+      <nav class="lang-switch" aria-label="语言" style="margin-top:16px;"><a href="task-factory.html" hreflang="en">EN</a><a href="task-factory.zh.html" hreflang="zh-CN" lang="zh-CN" aria-current="true">中文</a></nav>
+    </div>
+  </header>
+</div>
+<div id="main" role="main">
+  <article class="hentry">
+    <div class="entry-content">
+      <p class="article-kicker">GameIndex / 系统设计</p>
+      <p>Agentic 3D 与 Agentic Game 正在引爆前沿 AI 的新一轮竞逐。随着 Claude Opus 5.5 在引擎基准上突破 70% 的高分<sup id="gap-ref-1-3" role="doc-noteref"><a href="#gap-source-1" class="footnote" rel="footnote">1</a></sup><sup id="gap-ref-opus-1" role="doc-noteref"><a href="#gap-source-opus" class="footnote" rel="footnote">2</a></sup>，以及 GPT-6-Astra 能从一句需求生成可编辑的 3D 场景<sup id="gap-ref-astra-1" role="doc-noteref"><a href="#gap-source-astra" class="footnote" rel="footnote">3</a></sup><sup id="gap-ref-astra-3d-1" role="doc-noteref"><a href="#gap-source-astra-3d" class="footnote" rel="footnote">4</a></sup>，“AI 独立研发 3D 游戏”看似近在咫尺。但在狂欢背后，高分榜单与真实工业级制作之间究竟横亘着多大的鸿沟？</p>
+      <p>从代码补丁到整款游戏的生产，核心瓶颈已不仅是模型的单点推理，而是缺乏能够真实度量 3D 游戏复杂工程能力的评测基建。现存的测试集大多混淆了单点工单修复与整作交付，评测套件自身更充斥着脆弱断言与静态度量。GameIndex 构建的 Task Factory 旨在终结这种失真：我们不测局部几行代码的缝补，而是要求 Coding Agent 在给定完整玩法规格契约、获准素材闭包与最小初始骨架的前提下，独立重建整款 3D 游戏。这套工业级造题流水线把复杂的开源项目工程化地转化为版本固化、环境隔离且自证有效的基准试炼场。</p>
+      <p class="article-meta">发布于 <time datetime="2026-11-03">11 月 3 日</time> · 实现状态截至 <time datetime="2026-11-04">2026 年 11 月 4 日</time></p>
+
+      <nav class="article-toc" aria-labelledby="contents-title">
+        <h2 id="contents-title">文章目录</h2>
+        <ol>
+          <li><a href="#production-gap">Agent 造游戏与 3A 制作的差距</a></li>
+          <li><a href="#game-agent-design">3D 游戏 agent 的训练、推理与 harness 设计</a></li>
+          <li><a href="#contract">架构核心：每道基准题都必须自证有效</a></li>
+          <li><a href="#discover">规模化检索与基于源码证据的初筛</a></li>
+          <li><a href="#reproduce">沙箱复现：验证原作的可运行性</a></li>
+          <li><a href="#specify">任务规格制定：固化清晰的研发契约</a></li>
+          <li><a href="#package">任务打包：三层交付界面的物理隔离</a></li>
+          <li><a href="#qualify">验收器自检：评测模型前先验证评测套件</a></li>
+          <li><a href="#revise">难度校准与根因诊断：绝不向模型妥协测试难度</a></li>
+          <li><a href="#control-plane">工程底座：高可靠编排与严格的资源防护</a></li>
+          <li><a href="#implementation">当前落地进展与技术局限</a></li>
+          <li><a href="#gap-sources">参考文献</a></li>
+        </ol>
+      </nav>
+
+      <section aria-labelledby="production-gap">
+        <h2 id="production-gap">Agent 能写游戏逻辑了，离真正的商业级制作还差多远？</h2>
+        <div class="factory-principle"><p><strong>研发商业级游戏绝非孤立代码的堆砌，而是让多系统运行时逻辑、异构资产管线、严苛帧率预算与平台合规契约在统一的二进制中协同运转。当前 Agent 基准测试仅衡量了这一漫长管线中最狭窄的工单切片。</strong></p></div>
+        <h3 id="gap-work-units">局部代码修复并不等同于完成整款游戏</h3>
+        <p>过去几个月，Agentic 3D 与自主游戏研发领域掀起了空前的关注热潮。前沿大语言模型在游戏引擎基准测试中接连刷新纪录：在涵盖 GDScript 脚本、着色器、UI 树与场景组装的 GameDevBench（共 333 项 Godot 任务）上，Claude Opus 5.5 搭配 Claude Code 在最高推理强度下刷出了惊人的 <strong>70.6%</strong> pass@1。<sup id="gap-ref-1-1" role="doc-noteref"><a href="#gap-source-1" class="footnote" rel="footnote">1</a></sup> <sup id="gap-ref-2-1" role="doc-noteref"><a href="#gap-source-2" class="footnote" rel="footnote">5</a></sup> 行业内外充斥着乐观预期：既然模型能自主修 Bug、写蓝图，是否意味着“AI 独立研发 3D 游戏”已指日可待？</p>
+        <p>然而，穿透榜单头条深入评测底层的遥测数据，便会撞见一道陡峭的工程复杂度断层。现存的明星基准本质上衡量的是高度局域化的工单填空与局部排错，而非宏观的系统级架构生产。以 GameDevBench 为例，标准参考答案平均仅修改 <strong>4.7 个文件、114.1 行内容</strong>——其中相当一部分还是场景节点声明与序列化属性的增删，而非深层算法或架构逻辑。前沿探索系统如 AutoUE 虽然在 <strong>20 个游戏任务</strong>上展开了端到端原型生成的尝试，但这些原型玩具依然主动规避了商业化制作的核心约束。<sup id="gap-ref-3-1" role="doc-noteref"><a href="#gap-source-3" class="footnote" rel="footnote">6</a></sup> 一个能在人类搭建好的成熟项目里修补一条射线检测或微调一段着色器参数的 Agent，与能够从零独立合成完整游戏二进制的系统工程之间，仍隔着天壤之别。</p>
+
+        <details class="atlas-details"><summary>展开项目、资产与补丁明细 · 19 项指标</summary>
+        <figure class="production-figure atlas-figure" aria-labelledby="units-title-zh" aria-describedby="units-desc-zh">
+          <p class="production-kicker">工作规模统计</p><h4 id="units-title-zh">19 项项目、资产与补丁指标</h4>
+          <div class="atlas-scroll" tabindex="0" role="region" aria-label="项目统计，可横向滚动"><object data="assets/images/production-atlas/workload.zh.svg" type="image/svg+xml" width="740" height="752" aria-label="19 项 GameDevBench 项目与补丁指标的均值、中位数和最大值"><a href="assets/images/production-atlas/workload.zh.svg">打开完整图表</a></object></div>
+          <figcaption id="units-desc-zh">文件、脚本、场景序列化内容、节点、图像、音频与补丁改动分别保留自己的单位。统计对象是任务项目状态与参考补丁。来源：<a href="https://arxiv.org/html/2602.11103v2">GameDevBench 详细统计，表 3</a>。</figcaption>
+        </figure>
+        </details>
+
+<h3 id="gap-content">游戏研发的重头戏往往不在代码本身</h3>
+        <p>在传统软件工程中，源码既定义了逻辑规则，也构建了系统实体；但在 3D 游戏开发中，代码仅仅是漂浮在庞大、异构且互相关联的资产冰山之上的粘合剂。商业级大作首先是极度重度的内容密集型产品：Rockstar 披露《荒野大镖客：救赎 2》包含约 <strong>30 万个独立动画、50 万行对白文本，并由 1,200 名动作捕捉演员</strong>协同参演；Larian Studios 为《博德之门 3》手工打造了超过 <strong>174 小时的过场动画</strong>与 <strong>600 余种法术与动作机制</strong>。<sup id="gap-ref-4-1" role="doc-noteref"><a href="#gap-source-4" class="footnote" rel="footnote">7</a></sup> <sup id="gap-ref-5-1" role="doc-noteref"><a href="#gap-source-5" class="footnote" rel="footnote">8</a></sup></p>
+        <p>更关键的是，游戏工程的核心在于跨资产拓扑的严密一致性。代码绝无法脱离资产契约独立运行：它与骨骼层级、表情融合形变（Blend Shapes）、动画状态机过渡条件、空间音频遮挡母线以及相机视锥严密绑定；关卡设计更是将视觉艺术构件与看不见的功能实体强行咬合——物理碰撞网格、AI 寻路网格（Navmesh）、掩体边界以及场景流式加载触发体。任何看似微小的脚本调整（如修改角色移动加速度或模型缩放），都会沿着整条依赖 DAG 发生剧烈震荡，导致根骨骼位移失真、镜头遮挡穿模或音频关键帧通知丢失。这种跨越美术、设计与程序鸿沟的连续集成挑战，是纯代码层面的 Agent 根本无法感知的。</p>
+
+        <h3 id="gap-integration">单模块正确，不等于复杂系统能协同运转</h3>
+        <p>当多个子系统集成进同一个实时运行主循环时，工程难度呈指数级跃升。一旦基准测试从人工剥离的代码切片切入多系统集成，Agent 的通过率便会出现断崖式下跌。GameEngineBench 基于 9 个真实 Unreal Engine 原生 C++ 项目设计了 110 项严苛的系统开发任务；在所评测的 12 种前沿模型配置中，最高配置的通过率仅停留在 <strong>55.5% pass@1</strong>，更有多达 <strong>31 项任务</strong>在所有模型配置下全部折戟沉沙。<sup id="gap-ref-6-1" role="doc-noteref"><a href="#gap-source-6" class="footnote" rel="footnote">9</a></sup> 论文记录的失败原因大多具有强烈的底层架构特征：Actor 销毁时的生命周期悬挂指针、多引擎 Tick 组之间的初始化时序竞争、网络同步中的 Client-Server 权限错位，以及跨子系统的隐蔽状态污染。</p>
+        <p>在单点测试中表现完美的子系统，一旦放在连续运行的玩家交互中往往会迅速崩塌。背包、任务叙事、战斗状态机与持久化存档系统，必须在连续数百万帧的模拟中承受玩家随意且异步的操作序列。更进一步，游戏软件的功能正确仅仅是底线及格标准：游戏的核心契约是<strong>感知与时序的一致性</strong>。一段武器开火脚本即便语法完备、无运行时异常抛出，但如果受击硬直顿帧、镜头后坐力脉冲衰减、空间音效衰减以及受击受挫蒙太奇动画之间存在 3 帧以上的时序脱节，整项玩法机制在体验上就彻底宣告失败。面向静态单元测试优化的代码模型，天然缺乏对这种毫秒级动态“游玩手感”的时间推理能力。</p>
+
+        <details class="atlas-details"><summary>展开 Unreal 原始成绩 · 13 个配置</summary>
+        <figure class="production-figure atlas-figure" aria-labelledby="cliff-title-zh" aria-describedby="cliff-desc-zh">
+          <p class="production-kicker">Unreal 原生集成</p><h4 id="cliff-title-zh">完整展开原始结果图中的每个配置</h4>
+          <div class="atlas-scroll" tabindex="0" role="region" aria-label="Unreal 配置成绩，可横向滚动"><object data="assets/images/production-atlas/engine.zh.svg" type="image/svg+xml" width="740" height="462" aria-label="GameEngineBench 原图的 13 个配置与审计后 pass@1"><a href="assets/images/production-atlas/engine.zh.svg">打开完整图表</a></object></div>
+          <figcaption id="cliff-desc-zh">110 项任务的结果保留模型及推理强度设置，也展示远低于榜首的配置。来源：<a href="https://arxiv.org/html/2607.03525v2#S6.F4">GameEngineBench，图 4</a>。</figcaption>
+        </figure>
+        </details>
+
+<h3 id="gap-delivery">硬性帧率开销与严苛的平台合规门槛</h3>
+        <p>与能够平滑吸收延迟抖动、依赖异步重试的 Web 后端服务不同，实时游戏引擎时刻处于极其残酷的硬件时间硬顶之下。在 60 FPS 刷新率标准下，留给单帧完成渲染批次提交、物理空间碰撞分解、骨骼动画姿态解算、AI 寻路查询、动态音频混合及后台流式加载的总时间预算仅有严苛的 <strong>16.7 毫秒</strong>（30 FPS 为 33.3 毫秒）。大模型生成的脚本代码往往缺乏内存池与零分配意识，在每帧调用的热点循环（如 Godot 的 <code>_process</code> 或 Unreal 的 <code>Tick</code>）中频繁申请堆内存、滥用无缓存的实例化与销毁，这往往会在 5 秒的简易断言中蒙混过关，却在长时间压测中引发灾难性的 GC 顿卡、VRAM 碎片化甚至内存泄露。</p>
+        <p>除却运行时性能预算，真正的商业交付还必须跨越平台工程合规的重重天堑。在 Steam 平台上，《赛博朋克 2077》支持 <strong>19 种语言</strong>，UI 容器必须能在字体回退缓存、双向文本排版以及随语种剧烈波动的对话音频长度之间保持动态自适应。<sup id="gap-ref-7-1" role="doc-noteref"><a href="#gap-source-7" class="footnote" rel="footnote">10</a></sup> 在主机认证侧，微软 Xbox 技术规范（XR）与索尼 TRC 更是用近乎苛刻的对抗性边界拷问交付物：战斗中手柄突然断电热拔插、用户账号快速注销切换、内存挂起（Suspend-to-RAM）与唤醒状态校验，以及跨游戏大版本的旧存档向下兼容迁移。<sup id="gap-ref-8-1" role="doc-noteref"><a href="#gap-source-8" class="footnote" rel="footnote">11</a></sup> 如果代码在玩家手柄断联的瞬间就会引发引擎崩溃，它便绝不能被称为具备了交付游戏的工程能力。</p>
+
+        <h3 id="gap-economics">模型推理开销与实际研发预算的错位</h3>
+        <p>在前沿 AI 传播中，一个常见的修辞是将模型的 Token 推理账单与商业游戏的研发总预算直接挂钩。索尼法庭材料揭开的商业内幕显示，《地平线：西之绝境》耗资约 <strong>2.12 亿美元</strong>、研发周期长达 5 年，全职团队峰值超 300 人；《最后生还者 Part II》耗时 6 年，开发支出达 <strong>2.2 亿美元</strong>。<sup id="gap-ref-9-1" role="doc-noteref"><a href="#gap-source-9" class="footnote" rel="footnote">12</a></sup> 相比之下，GameDevBench 记录下 GPT-5.4 在视觉反馈辅助下单任务调用的中位数费用仅需 <strong>0.522 美元</strong>。<sup id="gap-ref-2-2" role="doc-noteref"><a href="#gap-source-2" class="footnote" rel="footnote">5</a></sup> 许多粗浅的论调据此武断宣称：AI 已经能将 3A 游戏的开发成本打下万倍。</p>
+        <p>这种对比混淆了局部微观修复与宏观系统工程之间的交付本质。那 50 美分所购买的，仅仅是在一套已经由资深人类架构师完成场景搭建、管线疏通和机制封装的项目上，对局部数百行代码的补丁推演。几亿美元的商业大作预算，真正沉淀在长期的玩法探索、架构迭代、跨学科管线磨合、全平台兼容适配以及海量资产的精雕细琢上。将单点 Issue 的推理开销线性外推至整作研发，在方法论上是严重的逻辑错位。</p>
+        <details class="atlas-details"><summary>展开预算、人员与内容明细 · 13 个案例</summary>
+        <figure class="production-figure atlas-figure" aria-labelledby="cost-title-zh" aria-describedby="cost-desc-zh">
+          <p class="production-kicker">制作投入</p><h4 id="cost-title-zh">13 个案例：预算、工期、人员与内容规模</h4>
+          <div class="atlas-scroll" tabindex="0" role="region" aria-label="制作投入统计，可横向滚动"><object data="assets/images/production-atlas/production.zh.svg" type="image/svg+xml" width="740" height="1135" aria-label="制作预算、开发时间、人员口径、对白、动画与录制规模"><a href="assets/images/production-atlas/production.zh.svg">打开完整图表</a></object></div>
+          <figcaption id="cost-desc-zh">各项数值注明币种、预算范围与人员口径。Control 保留 2,000–3,000 万欧元的范围；Hellblade 使用平均团队人数。来源：索尼法庭材料报道、CD PROJEKT 公司披露、<a href="https://www.pcgamesinsider.biz/news/69553/devcom-2019-budget-for-remedys-control-between-20m-and-30m/">Remedy 的 Devcom 发言</a>、<a href="https://www.unrealengine.com/developer-interviews/exploring-the-mindset-behind-hellblade-senuas-sacrifice">Ninja Theory 访谈</a>、<a href="https://bethesda.net/en-US/news/bringing-voice-to-fallout-4">Bethesda 录音制作介绍</a>。完整数据保留逐项来源。</figcaption>
+        </figure>
+        </details>
+
+<p>产业一线的大规模调研印证了这一现实。2026 年 GDC 产业现状报告（调研覆盖 2,300 余名游戏从业者）显示，尽管已有 36% 的从业者在流程中引入生成式 AI，但技术落地几乎完全收拢在 Copilot 式的辅助支架中：<strong>47% 用于代码补全与辅助建议，35% 用于快速概念原型推导，19% 用于初稿资产生成</strong>。<sup id="gap-ref-10-1" role="doc-noteref"><a href="#gap-source-10" class="footnote" rel="footnote">13</a></sup> 全自动的端到端游戏研发在现实工业管线中尚未发生。</p>
+        <p>因此，真正具有测量价值的前沿基准命题，不再是 Agent 能否在一个既有的现成工程中修好几行 Bug，而是：Agent 能否在给定完整玩法契约、严格资产闭包与初始骨架脚手架的前提下，独立完成整款 3D 游戏的端到端架构合成与行为实现？这正是 GameIndex 与 Task Factory 投入工业级造题管线研发的根本立足点。</p>
+
+        <h3 id="gap-delivery-atlas">更大的商业样本：73 个已发行 3D 游戏版本</h3>
+        <p>为了客观标定真实 3D 游戏的工业交付基线，我们的实证抽样横跨了 <strong>73 个已发行的 Steam 3D 游戏版本</strong>。在这一样本集内，有 <strong>27 个</strong>版本要求至少 100 GB 的存储空间，<strong>21 个</strong>要求最低 16 GB 运行内存，<strong>15 个</strong>支持 20 种以上的语言/区域本地化，且有 <strong>11 个</strong>版本仅对单一主语言提供完整音频配音。精确存储容量的<strong>中位数为 75 GB，四分位区间分布在 55–125 GB</strong>。这些硬性门槛刻画了真实商业市场对发布交付物的严格基准。<sup id="atlas-ref-steam-2" role="doc-noteref"><a href="#atlas-source-steam" class="footnote" rel="footnote">14</a></sup></p>
+        <figure class="production-figure atlas-figure" aria-labelledby="atlas-distribution-title-zh">
+          <p class="production-kicker">样本分布</p><h4 id="atlas-distribution-title-zh">空间、内存与本地化：完整样本的分布</h4>
+          <div class="atlas-scroll" tabindex="0" role="region" aria-label="发行要求分布，可横向滚动"><object data="assets/images/production-atlas/distribution.zh.svg" type="image/svg+xml" width="740" height="446" aria-label="四项发行指标的样本数、四分位数、中位数与范围"><a href="assets/images/production-atlas/distribution.zh.svg">打开完整图表</a></object></div>
+          <figcaption>红点表示样本版本，蓝色区间表示四分位范围，竖线表示中位数。四分位数采用包含端点的线性插值。空间分布使用 69 项精确值；下方完整清单另保留一项 46+ GB 和三项未列空间值的记录。来源：发行商维护的 Steam 商店信息，2026 年 11 月 5 日。</figcaption>
+        </figure>
+        <details class="atlas-details"><summary>展开逐游戏明细 · 73 个版本 × 四项指标</summary>
+        <figure class="production-figure atlas-figure" aria-labelledby="atlas-delivery-title-zh">
+          <p class="production-kicker">全部样本版本</p><h4 id="atlas-delivery-title-zh">73 个版本 × 四项交付指标</h4>
+          <div class="atlas-scroll" tabindex="0" role="region" aria-label="全部发行版本要求，可横向滚动"><object data="assets/images/production-atlas/delivery.zh.svg" type="image/svg+xml" width="740" height="2111" aria-label="每个样本版本的空间、最低内存、支持语言/区域及全音频语言/区域数"><a href="assets/images/production-atlas/delivery.zh.svg">打开完整图表</a></object></div>
+          <figcaption>每行对应一个 Steam 游戏版本，按列出的空间要求排序。各列独立使用 200 GB、16 GB、30 种语言/区域和 20 种全音频语言/区域的刻度。语言/区域支持与全音频支持分开计数。下载数据保留 App ID、完整标题、原始要求与逐项来源。</figcaption>
+        </figure>
+        </details>
+
+        <h3 id="gap-agent-atlas">展开完整结果，而不只摘取榜首配置</h3>
+        <p>仅仅依靠排行榜首位的极值分数来评估 Coding Agent，容易在行业内制造出脱离实际的“能力假象”。为了真实还原当前大模型在复杂引擎任务中的综合工程表现，下方的实证图谱将六套主流基准完整展开为 <strong>116 个“基准 × 模型/配置”的评测全集</strong>。这组样本覆盖了 32 个 Unity 原生配置、28 组 Godot 任务变体、20 组玩法逻辑验证、12 组项目级工程压力测试以及 Unreal 原生系统集成，完整记录了从顶级模型到次优配置、从高分里程碑到严重崩溃的全部分布。</p>
+
+        <h4>宏观评测表现与实时模拟的硬顶</h4>
+        <p>纵观全部 116 个评测条目，数据呈现出一条极为清晰的鸿沟：<strong>局部里程碑推进度与严格实时模拟通过率之间存在剧烈断层</strong>。在包含多阶段小分考核的 UnityBench 编码任务中，模型的中位数里程碑得分为 <strong>62.39%</strong>（榜首配置达 72.49%）。但一旦评测切入要求严格通过全部运行时断言的整项任务，成绩便遭遇断崖式下跌：GameDevBench Full 集的中位数通过率降至 <strong>35.85%</strong>；在引入 Tick 级玩法状态校验的 GameLogicBench 上，严格全任务通过率中位数进一步下挫至 <strong>30.56%</strong>；而在原生 Unreal Engine C++ 任务中，整组配置的通过率中位数仅为 <strong>21.82% pass@1</strong>，更有 31 项任务被全员零封。<sup id="design-ref-unitybench-4" role="doc-noteref"><a href="#design-source-unitybench" class="footnote" rel="footnote">15</a></sup></p>
+        <p>更值得注意的是交互接口带来的显著性能惩罚。在 UnityBench 中，依赖纯视觉截屏与鼠标键盘操作的电脑操作 Agent（Computer-Use），其里程碑得分中位数骤降至 <strong>15.47%</strong>，落后专用代码接口的编码 Agent 近 47 个百分点，充分说明无结构化遥测的“看图盲点”在引擎研发中寸步难行。在针对整款独立游戏生成的 GameCraft-Bench 中，主观 Rubric 总分中位数仅有 <strong>24.10 / 100</strong>，反映出生成的游戏大多属于徒有空壳、缺乏可玩深度的半成品。最严峻的警讯来自真实代码仓库规模测试（JamBench）：在大型项目上，生成的代码在无输入条件下的连续运行稳定性中位数暴跌至 <strong>5.00%</strong>，意味着面对多文件大型工程时，95% 的模型生成结果会在 30 秒内迅速崩溃或死锁。<sup id="design-ref-unitybench-5" role="doc-noteref"><a href="#design-source-unitybench" class="footnote" rel="footnote">15</a></sup><sup id="production-ref-gamecraft-2" role="doc-noteref"><a href="#production-source-gamecraft" class="footnote" rel="footnote">16</a></sup></p>
+
+        <details class="atlas-details"><summary>展开结果分布 · 七组评测队列</summary>
+        <figure class="production-figure atlas-figure" aria-labelledby="atlas-performance-summary-zh">
+          <p class="production-kicker">结果分布</p><h4 id="atlas-performance-summary-zh">各配置队列的中位数、四分位与范围</h4>
+          <div class="atlas-scroll" tabindex="0" role="region" aria-label="结果分布汇总"><object data="assets/images/production-atlas/performance.zh.svg" type="image/svg+xml" width="740" height="495" aria-label="七组配置队列的结果分布"><a href="assets/images/production-atlas/performance.zh.svg">打开完整图表</a></object></div>
+          <figcaption>须线表示最小至最大值，蓝色区间表示 Q1–Q3，红线表示中位数。各队列保留自己的任务、里程碑、rubric 或运行稳定性评分口径。</figcaption>
+        </figure>
+        </details>
+
+        <h4>技能严重偏科、陡峭难度悬崖与项目规模衰减</h4>
+        <p>将 23 项细分指标展开后，模型面临的深层架构瓶颈清晰可见。首当其冲的是异常陡峭的<strong>难度悬崖</strong>：在 UnityBench 中，编码配置在简单任务（Easy）上的里程碑得分中位数高达 <strong>84.85%</strong>，但在中等任务（Medium）上下滑至 <strong>59.93%</strong>，在困难任务（Hard）上则直接崩塌至 <strong>37.85%</strong>（最低配置甚至跌至 3.90%）。这表明 Agent 胜任的主要是逻辑孤立、预期明确的简单功能，一旦涉及深层跨系统联动便迅速失去驾驭能力。<sup id="design-ref-unitybench-6" role="doc-noteref"><a href="#design-source-unitybench" class="footnote" rel="footnote">15</a></sup></p>
+        <p>这一瓶颈直接投射在<strong>引擎专业技能的偏科</strong>上。在 Unity 开发技能树中，模型在语法规律强、依赖上下文局部化的任务上得分最高：编辑器工具开发中位数为 <strong>75.80%</strong>，粒子与着色器（VFX）为 <strong>76.79%</strong>；而在涉及多组件时空组装的任务中表现逊色：UI 排版中位数降至 <strong>58.75%</strong>，动画状态机为 <strong>62.70%</strong>；表现最差的则是<strong>场景层级与节点树装配（Scene Hierarchy，中位数仅 48.67%）</strong>。建立正确的节点父子变换、预制体（Prefab）依赖与 Inspector 属性引用，构成了当前 Agent 空间与结构推理的最大盲区。<sup id="design-ref-unitybench-7" role="doc-noteref"><a href="#design-source-unitybench" class="footnote" rel="footnote">15</a></sup></p>
+        <p>此外，JamBench 的消融实验严谨证明了<strong>项目规模造成的确定性衰减</strong>：在小型项目上，补全缺失函数的运行稳定性中位数达 <strong>80.4%</strong>；但扩展至中型项目时跌至 <strong>38.9%</strong>；而在大型项目上，函数补全稳定性暴跌至 <strong>5.0%</strong>（整脚本重建更低至 1.8%）。在生成质量主观评审（GameCraft）中，Agent 虽能在核心机制上取得 32.33/100 分，但在<strong>内容深度上仅有 22.59/100</strong>，在<strong>艺术表现上更低至 18.73/100</strong>。当面对真正具有商业体量的完整软件拓扑时，当前 Agent 的架构组织力会迅速瓦解。<sup id="gap-ref-12-2" role="doc-noteref"><a href="#gap-source-12" class="footnote" rel="footnote">17</a></sup><sup id="production-ref-gamecraft-3" role="doc-noteref"><a href="#production-source-gamecraft" class="footnote" rel="footnote">16</a></sup></p>
+
+        <details class="atlas-details"><summary>展开技能、难度与规模分布 · 23 项细分指标</summary>
+        <figure class="production-figure atlas-figure" aria-labelledby="atlas-dimension-summary-zh">
+          <p class="production-kicker">23 项指标分布</p><h4 id="atlas-dimension-summary-zh">难度、开发技能、内容质量与项目规模</h4>
+          <div class="atlas-scroll" tabindex="0" role="region" aria-label="技能与难度分布汇总"><object data="assets/images/production-atlas/dimensions.zh.svg" type="image/svg+xml" width="740" height="899" aria-label="难度、Unity 技能、rubric 类别和项目补全范围对应的 23 组分布"><a href="assets/images/production-atlas/dimensions.zh.svg">打开完整图表</a></object></div>
+          <figcaption>Unity 使用 32 个编码配置；GameCraft 使用七个 rubric 配置；JamBench 使用九个直接生成配置，含一个 SFT 模型。JamBench 的 2D 运行稳定性检查为无输入连续运行 30 秒。各评分刻度均为 0–100。</figcaption>
+        </figure>
+        </details>
+
+        <h4>运行资源开销：长程多轮交互与高昂的上下文吞吐</h4>
+        <p>针对 12 项资源与运行指标的统计，彻底打破了“AI 能够瞬时秒出完整游戏”的浪漫臆想。在真实的引擎开发环境中，Agent 必须通过漫长的假设推演、工具探查和编译反馈进行排错调试：在 GameLogicBench 的长程任务中，单任务平均耗费 <strong>37.2 个对话轮次与 38.1 次工具调用</strong>（最复杂的配置单任务调用高达 57.8 轮和 56.9 次工具操作）。<sup id="gap-ref-13-2" role="doc-noteref"><a href="#gap-source-13" class="footnote" rel="footnote">18</a></sup></p>
+        <p>这种多轮交互伴随着沉重的上下文流量与时间成本。在 GameLogicBench 中，单任务平均消耗 <strong>18.4 万新输入 Token、3.59 万输出 Token，以及高达 162.8 万的缓存读取 Token</strong>（峰值突破 512 万 Token）。在需要真实启动 Unity 引擎、编译 C# 代码并收集报错的 UnityBench 中，单任务运行耗时中位数为 <strong>37.2 分钟</strong>（许多复杂配置需耗费 1 小时以上），导致单任务平均模型调用费中位数达 <strong>17.43 美元</strong>（最高达 62.77 美元）。自主游戏开发绝不是零样本的瞬间代码生成，而是一场伴随巨大算力消耗、步步为营的高开销工程长跑。<sup id="gap-ref-13-3" role="doc-noteref"><a href="#gap-source-13" class="footnote" rel="footnote">18</a></sup><sup id="design-ref-unitybench-8" role="doc-noteref"><a href="#design-source-unitybench" class="footnote" rel="footnote">15</a></sup></p>
+
+        <details class="atlas-details"><summary>展开资源开销分布 · 12 项资源指标</summary>
+        <figure class="production-figure atlas-figure" aria-labelledby="atlas-resource-summary-zh">
+          <p class="production-kicker">12 项资源分布</p><h4 id="atlas-resource-summary-zh">调用费、实际耗时、工具调用与上下文流量</h4>
+          <div class="atlas-scroll" tabindex="0" role="region" aria-label="资源分布汇总"><object data="assets/images/production-atlas/resource_summary.zh.svg" type="image/svg+xml" width="740" height="567" aria-label="12 项资源指标的配置数及分布"><a href="assets/images/production-atlas/resource_summary.zh.svg">打开完整图表</a></object></div>
+          <figcaption>各行使用自己的零至最大值刻度。单位区分单任务均值、单任务中位数，以及 GameLogicBench 的 72 项任务总计。未报告价格的配置不计入该行样本数。原始观测与来源保留在可展开明细和 JSON 中。</figcaption>
+        </figure>
+        </details>
+        <details class="atlas-details"><summary>展开全部模型/配置明细、费用与工具操作统计</summary>
+        <figure class="production-figure atlas-figure" aria-labelledby="atlas-unity-title-zh">
+          <p class="production-kicker">Unity · 原生 3D</p><h4 id="atlas-unity-title-zh">36 个配置 × 11 项评分</h4>
+          <div class="atlas-scroll" tabindex="0" role="region" aria-label="Unity 完整结果，可横向滚动"><object data="assets/images/production-atlas/unity.zh.svg" type="image/svg+xml" width="740" height="1539" aria-label="全部 UnityBench 编码及电脑操作配置、难度分组与七类开发技能成绩"><a href="assets/images/production-atlas/unity.zh.svg">打开完整图表</a></object></div>
+          <figcaption>32 个编码配置与四个电脑操作配置，评测 77 项任务。评分是先在任务内计算、再跨任务平均的里程碑完成百分比。技能列覆盖界面、动画、编辑器、场景、粒子/着色器、物理及其他流程。来源：<a href="https://arxiv.org/html/2610.35980v1#S4.T3">UnityBench-Mini3D，表 3</a>。</figcaption>
+        </figure>
+        <figure class="production-figure atlas-figure" aria-labelledby="atlas-logic-title-zh">
+          <p class="production-kicker">运行时玩法机制</p><h4 id="atlas-logic-title-zh">20 个配置：单点、组合、项目、轮数与费用</h4>
+          <div class="atlas-scroll" tabindex="0" role="region" aria-label="玩法逻辑完整结果，可横向滚动"><object data="assets/images/production-atlas/logic.zh.svg" type="image/svg+xml" width="740" height="779" aria-label="GameLogicBench 全部配置的四项成功率、平均轮数和总评测费用"><a href="assets/images/production-atlas/logic.zh.svg">打开完整图表</a></object></div>
+          <figcaption>Atom、Combo、Repo 分别包含 21、28、23 项任务。轮数为单任务均值；美元列是全部 72 项任务的调用费总计。来源：<a href="https://arxiv.org/html/2609.21562v2#S4.T3">GameLogicBench，表 3</a>。</figcaption>
+        </figure>
+        <figure class="production-figure atlas-figure" aria-labelledby="atlas-completion-title-zh">
+          <p class="production-kicker">质量评分</p><h4 id="atlas-completion-title-zh">七个引擎整作配置 × 五个 rubric 维度</h4>
+          <div class="atlas-scroll" tabindex="0" role="region" aria-label="完整验收与质量的全部结果，可横向滚动"><object data="assets/images/production-atlas/completion.zh.svg" type="image/svg+xml" width="740" height="362" aria-label="140 项 Godot 任务的 GameCraft 各 rubric 维度得分"><a href="assets/images/production-atlas/completion.zh.svg">打开完整图表</a></object></div>
+          <figcaption>140 项 Godot 任务的总分、机制、深度、功能视觉与艺术 rubric 得分，满分 100。这些是评分均值，不是严格整项成功率。来源：<a href="https://arxiv.org/html/2606.17861v1">GameCraft-Bench，表 4</a>。</figcaption>
+        </figure>
+        <figure class="production-figure atlas-figure" aria-labelledby="atlas-jamer-title-zh">
+          <p class="production-kicker">项目规模与补全范围</p><h4 id="atlas-jamer-title-zh">12 个配置 × 三档项目 × 三种缺失范围</h4>
+          <div class="atlas-scroll" tabindex="0" role="region" aria-label="项目规模完整结果，可横向滚动"><object data="assets/images/production-atlas/jamer.zh.svg" type="image/svg+xml" width="740" height="503" aria-label="JamBench 的模型、代码 agent、项目大小及补全范围对应的运行稳定性"><a href="assets/images/production-atlas/jamer.zh.svg">打开完整图表</a></object></div>
+          <figcaption>八个基础模型、一个 SFT 模型及三个 Claude Code 配置。函数、脚本、全脚本对应被移除代码的范围。L3a 统计无输入时连续运行 30 秒的稳定性；样本为 Godot 2D 项目。来源：<a href="https://arxiv.org/html/2606.19830v2#A2.T6">JAMER，附录 B，表 6</a>。</figcaption>
+        </figure>
+        <figure class="production-figure atlas-figure" aria-labelledby="atlas-gamedev-title-zh">
+          <p class="production-kicker">观察方式与推理</p><h4 id="atlas-gamedev-title-zh">论文中的全部 28 个配置，包含视觉消融</h4>
+          <div class="atlas-scroll" tabindex="0" role="region" aria-label="GameDevBench 完整结果，可横向滚动"><object data="assets/images/production-atlas/gamedev.zh.svg" type="image/svg+xml" width="740" height="1010" aria-label="GameDevBench 全部论文配置的核心集/完整集成绩、token 与费用中位数"><a href="assets/images/production-atlas/gamedev.zh.svg">打开完整图表</a></object></div>
+          <figcaption>S 表示截图工具，V 表示视频操作指令。Core 是原始任务集合，Full 加入由其衍生的变体，两者是不同任务总体。token 和美元列为单任务中位数。来源：<a href="https://arxiv.org/html/2602.11103v2#A8.T4">GameDevBench，附录 H.1，表 4</a>。</figcaption>
+        </figure>
+        <figure class="production-figure atlas-figure" aria-labelledby="atlas-resources-title-zh">
+          <p class="production-kicker">资源开销</p><h4 id="atlas-resources-title-zh">36 个配置的单任务费用与耗时</h4>
+          <div class="atlas-scroll" tabindex="0" role="region" aria-label="资源开销完整结果，可横向滚动"><object data="assets/images/production-atlas/resources.zh.svg" type="image/svg+xml" width="740" height="1544" aria-label="Unity 各配置的单任务模型调用费与实际耗时"><a href="assets/images/production-atlas/resources.zh.svg">打开完整图表</a></object></div>
+          <figcaption>Unity 各配置的单任务 API 费用与实际耗时均值。各列独立缩放。来源：<a href="https://arxiv.org/html/2610.35980v1#S4.T3">UnityBench，表 3</a>。</figcaption>
+        </figure>
+        <figure class="production-figure atlas-figure" aria-labelledby="atlas-inference-title-zh">
+          <p class="production-kicker">Harness 行为</p><h4 id="atlas-inference-title-zh">20 组工具操作分布与上下文流量</h4>
+          <div class="atlas-scroll" tabindex="0" role="region" aria-label="工具与 token 统计，可横向滚动"><object data="assets/images/production-atlas/inference.zh.svg" type="image/svg+xml" width="740" height="740" aria-label="检查、修改、执行和其他工具操作比例、调用次数与 token 流量"><a href="assets/images/production-atlas/inference.zh.svg">打开完整图表</a></object></div>
+          <figcaption>堆叠颜色从左到右依次表示检查、修改、执行、其他。调用为每次会话的平均工具调用次数；新输入、缓存读取、输出为每项任务的平均千 token。来源：<a href="https://arxiv.org/html/2609.21562v2">GameLogicBench，表 8 与表 11</a>。</figcaption>
+        </figure>
+        </details>
+
+        <h3 id="gap-data">数据与统计口径</h3>
+        <details class="factory-details production-source-table">
+          <summary>展开详细数字、任务范围与评分口径</summary>
+        <div class="table-wrap">
+          <table class="article-table" id="production-gap-data">
+            <caption>公开 agent 评测与制作案例。实时榜单记录截至 2026 年 11 月 4 日，论文结果保留各自评测时间。</caption>
+            <thead><tr><th scope="col">维度</th><th scope="col">公开数字</th><th scope="col">统计口径</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Godot 任务表现</th><td>333 项任务，当前榜单最高 70.6%。</td><td>任务级 pass@1，不是整款游戏完成率。<sup id="gap-ref-1-2" role="doc-noteref"><a href="#gap-source-1" class="footnote" rel="footnote">1</a></sup></td></tr>
+              <tr><th scope="row">任务规模</th><td>参考解平均修改 4.7 个文件、114.1 行内容。</td><td>包含脚本和场景文件，不全是程序代码。<sup id="gap-ref-2-3" role="doc-noteref"><a href="#gap-source-2" class="footnote" rel="footnote">5</a></sup></td></tr>
+              <tr><th scope="row">视觉相关开发</th><td>玩法逻辑 51.4%；3D 图形 38.4%；2D 图形与动画 33.0%；UI 32.0%。</td><td>6 月论文中 8 个 agent 使用视觉反馈的分项平均值，不是当前榜首的分项成绩。<sup id="gap-ref-2-4" role="doc-noteref"><a href="#gap-source-2" class="footnote" rel="footnote">5</a></sup></td></tr>
+              <tr><th scope="row">UE 系统集成</th><td>9 个项目、110 项任务；最高 55.5%；31 项所有配置均未解决。</td><td>7 月论文所测的 12 种配置。<sup id="gap-ref-6-2" role="doc-noteref"><a href="#gap-source-6" class="footnote" rel="footnote">9</a></sup></td></tr>
+              <tr><th scope="row">端到端生成</th><td>AutoUE 在 20 个游戏生成任务上评估。</td><td>覆盖场景、交互与代码生成，主要采用模型评审。<sup id="gap-ref-3-2" role="doc-noteref"><a href="#gap-source-3" class="footnote" rel="footnote">6</a></sup></td></tr>
+              <tr><th scope="row">单任务模型费用</th><td>GPT-5.4＋视觉反馈，中位数 0.522 美元；通过率 52.0%。</td><td>6 月论文中的特定配置，不是完整游戏总成本。<sup id="gap-ref-2-5" role="doc-noteref"><a href="#gap-source-2" class="footnote" rel="footnote">5</a></sup></td></tr>
+              <tr><th scope="row">3A 预算与人员</th><td>《西之绝境》2.12 亿美元／5 年／峰值 300+ 人；《最后生还者 II》2.2 亿美元／约 6 年／峰值约 200 人。</td><td>开发费不含营销；人数为专职员工峰值，不是所有参与者累计总数。<sup id="gap-ref-9-2" role="doc-noteref"><a href="#gap-source-9" class="footnote" rel="footnote">12</a></sup></td></tr>
+              <tr><th scope="row">动画与对白</th><td>《荒野大镖客 2》约 30 万动画、50 万行对白、1,200 名演员。</td><td>2018 年制作方访谈披露。<sup id="gap-ref-4-2" role="doc-noteref"><a href="#gap-source-4" class="footnote" rel="footnote">7</a></sup></td></tr>
+              <tr><th scope="row">叙事与交互</th><td>《博德之门 3》174+ 小时过场、600+ 种法术与动作。</td><td>过场为内容总量，不是单次通关时长。<sup id="gap-ref-5-2" role="doc-noteref"><a href="#gap-source-5" class="footnote" rel="footnote">8</a></sup></td></tr>
+              <tr><th scope="row">本地化</th><td>《赛博朋克 2077》Steam 版支持 19 种语言。</td><td>不表示 19 种语言都有完整配音。<sup id="gap-ref-7-2" role="doc-noteref"><a href="#gap-source-7" class="footnote" rel="footnote">10</a></sup></td></tr>
+              <tr><th scope="row">行业采用</th><td>2,300+ 名受访者，36% 使用生成式 AI；使用者中，代码辅助 47%、原型 35%、资产生成 19%。</td><td>自报使用情况；应用类别可多选。<sup id="gap-ref-10-2" role="doc-noteref"><a href="#gap-source-10" class="footnote" rel="footnote">13</a></sup></td></tr>
+                          <tr><th scope="row">任务粒度（对照）</th><td>SWE-bench Verified：500 个实例，平均改动 1.25 个文件、14.3 行。</td><td>由公开实例统计得出，不是模型成绩。<sup id="gap-ref-11-1" role="doc-noteref"><a href="#gap-source-11" class="footnote" rel="footnote">19</a></sup></td></tr>
+              <tr><th scope="row">整作重建</th><td>JamBench：300 个经人工核验的 Godot 项目；九个模型的运行时通过率在小项目上为 80.4%，大项目上为 5.7%。</td><td>编译与行为的确定性评分；大小项目划分沿用论文 Task2a。<sup id="gap-ref-12-1" role="doc-noteref"><a href="#gap-source-12" class="footnote" rel="footnote">17</a></sup></td></tr>
+              <tr><th scope="row">玩法规则</th><td>GameLogicBench：72 项任务、403 个场景、1,451 个测试用例；最高 52.8%。</td><td>每个模拟步都检查规则；场景由评测方选定。<sup id="gap-ref-13-1" role="doc-noteref"><a href="#gap-source-13" class="footnote" rel="footnote">18</a></sup></td></tr>
+              <tr><th scope="row">多轮生命周期</th><td>GameXpert-Bench：97 项生成、100 项修复、17 条六轮优化链；最佳修复 Strict 为 39.0/100。</td><td>Strict 汇总三次运行中接近完整修复的表现，不是简单的 bug 修复百分比。<sup id="gap-ref-15-1" role="doc-noteref"><a href="#gap-source-15" class="footnote" rel="footnote">20</a></sup></td></tr>
+</tbody>
+          </table>
+        </div>
+        </details>
+        <div class="factory-note atlas-methods"><p><strong>抽样与来源差异。</strong>Steam 样本为定向选取，包含不同发行版本，不是 73 个独立开发项目；硬件要求来自发行商声明，不是实测安装量或性能。GameEngineBench 正文写十二种配置，图 4 实际绘出十三项，本图谱逐项保留原图。GameDevBench 概览与详细表的编辑节点统计不同，本图采用详细表 3。缺失值不补零；预算范围、币种和人员总体分别保留。</p></div>
+        <div class="factory-note">
+          <p><strong>如何理解这组对照。</strong>pass@1 统计每项任务一次完整 agent 尝试的通过率，尝试内部可以包含多轮修改和工具调用。任务成绩、内容总量、调查回答和历史预算衡量的是不同对象；3A 案例也不是行业平均值。这些数据不足以给出同等成品下的降本比例，或距离自主交付 3A 还差多少年。</p>
+        </div>
+      </section>
+
+      <section aria-labelledby="game-agent-design">
+        <h2 id="game-agent-design">3D 游戏 Agent：训练、推理与 Harness 和 SWE 有何不同？</h2>
+        <p class="article-meta">调研截至 <time datetime="2026-11-05">2026 年 11 月 5 日</time>。下文明确区分已有文献的实证结论与我们据此提出的架构推论。</p>
+        <div class="factory-principle"><p><strong>适配 3D 游戏开发不需要抛弃软件工程的代码与终端工具，而是必须补齐引擎原生的遥测接口：可查询的场景层级、步进可控的仿真循环以及无歧义的运行时执行证据。单纯输入更多截图无法替代结构化的引擎状态。</strong></p></div>
+
+        <h3 id="design-state">核心转变：深入引擎内部状态，而非“代码与图像”的二元对立</h3>
+        <p>研发 Agent 与玩法 Agent 存在本质区别：玩法策略模型的目标是在运行时选择动作以探索或通关关卡；研发 Agent 的职责则是修改源码、场景结构和资产依赖，以满足给定的系统规格。开发者可以调用自动化试玩机器人收集诊断遥测，但通关并不等同于关卡逻辑被正确实现。在软件工程领域，以 SWE-agent 为代表的仓库修复框架早已确立了专用工具接口的核心地位；带视觉反馈的项目也并非游戏独有，SWE-bench Multimodal 已经覆盖了依赖视觉证据的前端 JavaScript 应用。<sup id="design-ref-aci-1" role="doc-noteref"><a href="#design-source-aci" class="footnote" rel="footnote">21</a></sup> <sup id="design-ref-multimodal-1" role="doc-noteref"><a href="#design-source-multimodal" class="footnote" rel="footnote">22</a></sup></p>
+        <p>3D 游戏开发真正引入的是一组高度耦合的异构运行时状态：源码、资产元数据、导入缓存、场景图谱、局部与世界坐标、物理碰撞层、动画状态机，以及强依赖视锥相机的画面呈现。很多配置在磁盘上被序列化为文本，但一段语法合规的文本修改，绝不保证引擎能在运行时正确反序列化并符合预期地推进物理模拟。UnityBench-Mini3D 在 <strong>77 个工程任务、1,178 个留存里程碑测试</strong>中分别检验了场景结构、组件字段和运行时逻辑：常规断言依然有效，前提是它们能够直接探查引擎内部的物理与逻辑状态。<sup id="design-ref-unitybench-1" role="doc-noteref"><a href="#design-source-unitybench" class="footnote" rel="footnote">15</a></sup></p>
+
+        <h3 id="design-training">训练与评测单元：可执行项目 Episode，而非静态代码库</h3>
+        <p>软件工程的仓库级评测通过结合可执行环境与客观测试判据来构造合成任务，如 SWE-smith 在 <strong>128 个代码仓库上生成的 5 万个任务</strong>与 DeepSWE 基于测试反馈的强化学习。<sup id="design-ref-swesmith-1" role="doc-noteref"><a href="#design-source-swesmith" class="footnote" rel="footnote">23</a></sup> <sup id="design-ref-deepswe-1" role="doc-noteref"><a href="#design-source-deepswe" class="footnote" rel="footnote">24</a></sup> 在 3D 游戏引擎中，静态代码补丁无法反映真实状态：学习与评测的基本原子单元必须是一个<strong>可执行项目 Episode</strong>，涵盖形式化玩法规格、初始场景与资产包、引擎内部探查接口以及可验证的交互追踪记录。OpenGame 虽然验证了 2D 网页游戏单文件模块的组件级 RL，但多系统交织的 3D 原生引擎更需要检验多脚本协同与场景图状态迁移。<sup id="design-ref-opengame-1" role="doc-noteref"><a href="#design-source-opengame" class="footnote" rel="footnote">25</a></sup></p>
+        <p>有效的合成任务必须能在能够编译的工程中精准隔离行为缺陷（例如断开的动画过渡条件、颠倒的碰撞层掩码或失效的 GUID 依赖）。标准参考实现必须展现出正确的动态行为，而合成缺陷必须能被特定断言稳定捕获。在基准评测判定上必须严格守住功能底线：精致的视觉呈现绝不能用来补偿底层机制的缺失。</p>
+
+        <h3 id="design-inference">推理策略：基于假设的主动实验，而非盲目编辑</h3>
+        <p>尽管视觉遥测能为排错提供直观线索（在 GameDevBench 上使 GPT-5.4 的 pass@1 从 <strong>41.1% 提升至 52.0%</strong>），但每一步都向上下文中灌入完整编辑器截图，计算成本高昂且往往事倍功半。<sup id="design-ref-gamedevbench-1" role="doc-noteref"><a href="#gap-source-2" class="footnote" rel="footnote">5</a></sup> UnityBench-Mini3D 的消融实验显示，移除视觉输入后，Kimi K3 的通过率反而提高了 <strong>1.89（Codely）和 1.46（OpenCode）个百分点</strong>；但剥离引擎专用检测工具则直接导致 GLM 5.2 暴跌 <strong>7.44 个百分点</strong>。这些数据证实：结构化的引擎底层状态是 Agent 胜任开发任务的基石；视觉帧的价值，主要体现在呈现空间遮挡、材质异常等状态查询难以直接表达的感知信息。<sup id="design-ref-unitybench-2" role="doc-noteref"><a href="#design-source-unitybench" class="footnote" rel="footnote">15</a></sup></p>
+        <p>以常见的跳跃缺陷为例：角色跳跃落地后无法再次起跳。单凭一张静态截图，无法确认是碰撞体未能检测到底面、状态机未切回 Grounded，还是跳跃计数器未能重置。高效的诊断应是一次步长可控的主动实验：在受控的跳跃轨迹中记录竖直速度、地表法线接触与状态标志位，继而检查物理层掩码。截图或视频则承担互补的职责：检查镜头视角是否被遮挡、起跳缓冲动作是否自然、以及材质光照是否异常。Agent 应当针对当前的诊断假设，按需索取相匹配的模态证据。</p>
+
+        <h3 id="design-verification">验收架构：功能机制与感知表现双轨解耦</h3>
+        <p>评测游戏实现必须采用双轨解耦的评估流水线。SWE-Game 的实证数据提供了清晰的对照：在 <strong>100 款生成游戏的 1,200 条人工标注断言</strong>中，基于代码与状态的可执行断言达到了 <strong>92.59% 的平衡准确率</strong>，而基于视频的 VLM 裁判准确率仅为 <strong>78.41%</strong>；反之，在评价画面表现质量时，基于评分细则（Rubric）的视觉裁判与 200 段实机录像的人类专家评分相关性高达 <strong>Spearman ρ = 0.829</strong>。这一结论明确支持双轨分离：由确定性的物理与状态探针判定玩法机制的正确性，由多模态视觉模型评估美学呈现与信息传达。<sup id="design-ref-swegame-1" role="doc-noteref"><a href="#design-source-swegame" class="footnote" rel="footnote">26</a></sup></p>
+        <p>在跳跃场景中，测试套件必须在受控物理步长下严格验证起跳、受阻、着地与二次输入响应，而不是仅仅检测工程中是否存在跳跃动画资产。基线对照测试则确认角色在无输入时不发生自主漂移或弹跳。此外，如果自动化试玩机器人未能通过障碍关卡，不能草率认定是游戏逻辑错误：寻路逻辑或输入延迟同样可能导致失败。将 Agent 的代码改动、玩家的输入轨迹与验收套件的遥测数据清晰切分，才能实现精准的故障归因。主观感知评分则专注于视听表现，且绝不允许主观表现分稀释功能逻辑的回归缺陷。</p>
+
+        <h3 id="design-harness">Harness 设计：双循环编排与真实图形后端</h3>
+        <p>工业级 3D 测试 Harness 必须向 Agent 暴露两套相互解耦但状态同步的执行循环：<em>研发编辑循环</em>（负责文件检索、脚本或场景资产编辑、持久化保存，并等待引擎重导入与编译）与<em>交互仿真循环</em>（负责场景状态重置、按指定物理步数注入定时输入序列，并输出结构化遥测数据与渲染帧）。所有工具调用结果必须携带明确的项目 Commit、场景标识与仿真物理 Tick。持久化落盘至关重要：UnityBench-Mini3D 在评测时会清除临时的 Library 缓存，触发干净的资源重导入，并运行 EditMode 与 PlayMode 完整测试套件。编辑器视图中暂存的内存状态并非可交付物，干净构建的项目才是唯一有效的产物。<sup id="design-ref-unitybench-3" role="doc-noteref"><a href="#design-source-unitybench" class="footnote" rel="footnote">15</a></sup></p>
+        <p>自动化执行与无图形渲染是两码事。Unity 官方文档中，<code>-batchmode</code> 用于无人值守的命令行执行，而 <code>-nographics</code> 会彻底跳过图形设备的初始化。在后者下通过编译和物理测试，完全无法保证着色器、全局光照与材质是否正确渲染。视觉评测必须依托真实的虚拟显示环境（如 Xvfb 配合 Vulkan 软件光栅化后端）。<sup id="design-ref-unity-cli-1" role="doc-noteref"><a href="#design-source-unity-cli" class="footnote" rel="footnote">27</a></sup></p>
+        <p>资源开销核算也远不止统计 Token 数量。Harness 必须同步记录资产导入与编译延迟、物理模拟步进耗时、帧缓冲截取开销、显存与内存占用，以及场景重置延迟。在触发长时试玩之前优先运行轻量级的静态检查与局部交互，并把模型推理与引擎执行解耦调度，是保障集群吞吐的关键工程原则。</p>
+
+        <h3 id="design-comparison">哪些复用，哪些需要补上</h3>
+        <div class="table-wrap">
+          <table class="article-table" id="game-agent-design-data">
+            <caption>相对于仓库修复 agent 的设计推论。这些是建议，不是一次新训练实验的结果。</caption>
+            <thead><tr><th scope="col">维度</th><th scope="col">从 SWE 复用</th><th scope="col">3D 游戏开发需要补上</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">训练样本</th><td>可执行环境、经过验证的故障与成功修复轨迹。</td><td>在补丁之外保留素材、场景配置、导入状态和交互证据。</td></tr>
+              <tr><th scope="row">观测</th><td>代码检索、差异、日志与测试诊断。</td><td>场景与组件查询、时空状态，以及针对性截图或短视频。</td></tr>
+              <tr><th scope="row">动作</th><td>文件编辑、终端执行与明确的工具 schema。</td><td>可持久化的引擎操作、场景重置、定时输入与有界仿真。</td></tr>
+              <tr><th scope="row">奖励与评测</th><td>修复检查、回归检查与隐藏评测。</td><td>机制、流程检查加独立视觉 rubric；不让表现分补偿缺失要求。</td></tr>
+              <tr><th scope="row">推理预算</th><td>围绕假设调试，以及测试时的候选选择。</td><td>依据未决问题，在状态查询、短干预和完整试玩之间选择。</td></tr>
+              <tr><th scope="row">运行资源</th><td>固定依赖、隔离、时间限制与失败归因。</td><td>引擎与导入版本、渲染后端、图形资源和仿真重置开销。</td></tr>
+              <tr><th scope="row">泛化</th><td>按项目分离训练与评测。</td><td>明确测试新机制组合、新布局与素材家族，而不只测试熟悉游戏里的新故障。</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3 id="design-priority">战略优先级：优先攻克运行环境与验收探针</h3>
+        <p>在 GameIndex 的架构演化中，首要投入是沿用成熟 SWE Agent 的文件与终端基建，并增补可持久化落盘的引擎状态接口、步进可控的短交互仿真，以及严格对齐规格的自动化验收探针。唯有在积累了充分调用这些底层接口的高质量排错轨迹之后，针对性的模型后训练与强化学习才具备可行性。只有当开发失败真正源于模型的推理能力边界、而非感知匮乏或评测 Harness 自身不可靠时，更大规模的领域预训练与端到端 RL 才成为具备坚实工程依据的下一步。</p>
+        <div class="factory-note"><p><strong>证据边界。</strong>上述研究使用不同任务范围与评分方法，百分比不能横向拼成同一榜单。OpenGame 的训练证据来自 2D 网页游戏；UnityBench-Mini3D 与 SWE-Game 主要评估 agent 和验收方法。这里提出的原生 3D 训练课程与 harness 是设计判断，不是已复现的实验，也不是已经证实的自主 3A 制作方案。</p></div>
+      </section>
+
+      <section aria-labelledby="contract">
+        <h2 id="contract">架构核心：每道基准题都必须自证有效</h2>
+        <p>如果评测机制本身靠不住，测试得出的成绩就没有任何意义。一道可靠的基准题，必须保证三个核心要素完全对齐：</p>
+        <ol style="margin: 14px 0 18px 24px; line-height: 1.7;">
+          <li><strong>公开规格（Specification）</strong>：明确告诉 Agent 需要实现哪些功能与表现；</li>
+          <li><strong>参考实现（Reference）</strong>：原作代码或标准解在实际运行中的具体动态行为；</li>
+          <li><strong>验收器（Verifier）</strong>：测试套件实际采样的物理状态与判定标准。</li>
+        </ol>
+        <p>在复杂的 3D 游戏面前，单纯看代码能否编译成功，或者看控制台有没有报错，是远远不够的。编译器通过不代表玩法逻辑跑通，没有运行时报错也不代表验收器没有被投机取巧绕过去。</p>
+        <p>因此，GameIndex 没有采用单一粗暴的布尔值标记，而是在每个关键交付节点都建立严格的证据链：初筛验证开源项目是否具备真实的 3D 渲染与可玩的逻辑；沙箱复现确认固定版本的原作能在隔离环境跑通确定性路线；任务打包实现公开题面与私有评测套件的物理隔离；验收器自检用标准解、空白骨架和故意注入的缺陷代码反向测试评测套件；最后的校准阶段则在合格任务上客观测量模型表现。</p>
+        <div class="factory-principle"><p><strong>流水线的每个阶段都交付一份内容寻址、版本固化的产物，并附带可复查的运行证据，杜绝下游执行的模糊空间。</strong></p></div>
+
+        <figure class="diagram pipeline-overview" aria-labelledby="pipeline-caption">
+          <svg class="pipeline-map" viewBox="0 0 720 566" role="img" aria-labelledby="pipeline-title pipeline-desc">
+            <title id="pipeline-title">从固定游戏来源到冻结基准发布版</title>
+            <desc id="pipeline-desc">七个连续阶段：发现并固定版本、复现、规格、物化、任务资格、校准修订、审阅发布。实心节点代表已有来源工作流或草稿产物，红色空心节点代表规划中的任务级门槛。</desc>
+            <defs>
+              <marker id="pipeline-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--figure-ink)"/></marker>
+              <marker id="pipeline-arrow-planned" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--figure-accent)"/></marker>
+            </defs>
+            <g font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, Lato, sans-serif" fill="var(--figure-ink)">
+              <g fill="none" stroke="var(--figure-line)" marker-end="url(#pipeline-arrow)">
+                <path d="M20 50V110"/><path d="M20 124V184"/><path d="M20 198V258"/>
+                <path d="M346 44H432"/><path d="M346 118H432"/><path d="M346 192H432"/><path d="M346 266H432"/>
+              </g>
+              <g fill="none" stroke="var(--figure-accent)" stroke-dasharray="4 4" marker-end="url(#pipeline-arrow-planned)">
+                <path d="M20 272V332"/><path d="M20 346V406"/><path d="M20 420V480"/>
+                <path d="M346 340H432"/><path d="M346 414H432"/><path d="M346 488H432"/>
+              </g>
+              <g fill="var(--figure-ink)"><circle cx="20" cy="44" r="4"/><circle cx="20" cy="118" r="4"/><circle cx="20" cy="192" r="4"/><circle cx="20" cy="266" r="4"/></g>
+              <g fill="none" stroke="var(--figure-accent)" stroke-width="1.5"><circle cx="20" cy="340" r="4"/><circle cx="20" cy="414" r="4"/><circle cx="20" cy="488" r="4"/></g>
+              <g font-size="13" font-weight="700">
+                <a href="#discover"><text x="40" y="48">检索与初筛 <tspan font-size="10.5" font-weight="400" fill="var(--figure-muted)">· 已实现</tspan></text></a>
+                <a href="#reproduce"><text x="40" y="122">沙箱复现 <tspan font-size="10.5" font-weight="400" fill="var(--figure-muted)">· 来源工作流已实现</tspan></text></a>
+                <a href="#specify"><text x="40" y="196">规格制定 <tspan font-size="10.5" font-weight="400" fill="var(--figure-muted)">· 草稿流水线已实现</tspan></text></a>
+                <a href="#package"><text x="40" y="270">任务打包隔离 <tspan font-size="10.5" font-weight="400" fill="var(--figure-muted)">· 目前仅导出草稿</tspan></text></a>
+                <a href="#qualify"><text x="40" y="344">验收器自检 <tspan font-size="10.5" font-weight="400" fill="var(--figure-accent)">· 规划中</tspan></text></a>
+                <a href="#revise"><text x="40" y="418">难度校准与诊断 <tspan font-size="10.5" font-weight="400" fill="var(--figure-accent)">· 规划中</tspan></text></a>
+                <a href="#implementation"><text x="40" y="492">审阅与发布 <tspan font-size="10.5" font-weight="400" fill="var(--figure-accent)">· 规划中</tspan></text></a>
+              </g>
+              <g font-size="11.5" fill="var(--figure-muted)">
+                <text x="40" y="68">候选身份 · commit · 清单 · 来源判定</text>
+                <text x="40" y="142">源码快照 · 运行配方 · 玩家路线</text>
+                <text x="40" y="216">功能 · 案例 · 证据 · starter 契约</text>
+                <text x="40" y="290">公开输入 · 私有验收器 · 作者参考</text>
+                <text x="40" y="364">参考 · 空起点 · 定向故障 · 重复对照</text>
+                <text x="40" y="438">固定条件试跑 · 归因 · 子版本</text>
+                <text x="40" y="512">人工批准一个具体的冻结任务版本</text>
+              </g>
+              <g fill="none" stroke="var(--figure-line)"><rect x="440" y="29" width="264" height="30" rx="3"/><rect x="440" y="103" width="264" height="30" rx="3"/><rect x="440" y="177" width="264" height="30" rx="3"/><rect x="440" y="251" width="264" height="30" rx="3"/></g>
+              <g fill="none" stroke="var(--figure-accent)" stroke-dasharray="4 3"><rect x="440" y="325" width="264" height="30" rx="3"/><rect x="440" y="399" width="264" height="30" rx="3"/><rect x="440" y="473" width="264" height="30" rx="3"/></g>
+              <g font-size="11.5">
+                <text x="452" y="48">固定来源 + 筛选回执</text>
+                <text x="452" y="122">源码快照 + 运行证据</text>
+                <text x="452" y="196">冻结计划 + 规格文档</text>
+                <text x="452" y="270">草稿包（blocked/78）</text>
+                <text x="452" y="344">任务资格证据</text>
+                <text x="452" y="418">试跑记录 + 修订提案</text>
+                <text x="452" y="492">获批的不可变发布版</text>
+              </g>
+              <text x="20" y="550" font-size="10.5" fill="var(--figure-muted)">实心节点：已有工作流或草稿产物。红色空心节点：规划中的任务级门槛。</text>
+            </g>
+          </svg>
+          <figcaption id="pipeline-caption">GameIndex 造题流水线的生产路径。各阶段体现严密的逻辑依赖关系：规格草稿可以先期编写，但验收器的合格性验证必须依赖沙箱中真实可跑通的标准解；发现问题时，修订流程精准回退到受影响的环节。</figcaption>
+        </figure>
+        <p>每道题目的完整玩法范围在选题时确立。澄清需求模糊点、补齐运行环境配置属于正常的基准修复；但如果仅仅因为受测 Agent 表现不佳，就随意删减战斗系统、削减关卡或删除存档机制，实质上改变的是测试题目本身，违背了基准评测的初衷。</p>
+      </section>
+
+      <section aria-labelledby="discover">
+        <h2 id="discover">1. 规模化检索与基于源码证据的初筛</h2>
+        <p>构建高质量的游戏基准题库，首先需要在大规模开源生态中挖掘可用项目。我们的检索机制结合了 GitHub 关键词搜索与精选游戏目录爬取，根据仓库唯一标识去重，并完整记录来源线索。筛选策略并没有简单按 Star 数量、Fork 数或是否归档进行一刀切——很多出色的 Game Jam 作品或玩法独特的独立原型往往 Star 不多，但非常适合用作评测任务。</p>
+        <p>在读取源码前，流水线会首先锁定仓库的具体 Commit Hash 与目录树状态，确保所有分析都基于不可变的确定版本。随后，初筛模块按预算抓取关键文件：引擎工程配置、场景层级文件、输入映射表以及玩法入口代码。为保证成本可控，单次初筛设有严格的资源上限：最多采样 10 个文件、48 次局部读取、单切片 16 KiB、上下文总量不超过 96 KiB、下载包不超过 8 MiB。</p>
+        <p>初筛模型必须针对三个核心问题作出判断，并给出原始代码切片中的精准行号引用：</p>
+        <ol style="margin: 14px 0 18px 24px; line-height: 1.7;">
+          <li><strong>是否是一款独立可玩的真实游戏？</strong>（排除引擎插件、UI 组件库或教学示例）；</li>
+          <li><strong>是否属于真实的 3D 渲染世界？</strong>（区分纯 3D 空间与伪 3D / 2.5D 贴图游戏）；</li>
+          <li><strong>是否存在实质性的玩法逻辑？</strong>（包含玩家控制、状态流转、交互机制或胜负判定）。</li>
+        </ol>
+        <p>只有当三项指标均获得明确的代码与场景文件引用佐证时，候选项目才会被接纳入库。在调用大模型前，流水线会优先执行零成本的前置规则检查：排除纯文档或工具类仓库、拦截已知不合规结构，并复用相同 Commit 的历史判断。对于超出读取预算或信息暂时不充分的项目，系统会标记为延后审查（deferred），避免静默丢弃。</p>
+        <details class="factory-details">
+          <summary>一个初筛批次实测：1,088 个候选分配，996 次模型调用</summary>
+          <div class="table-wrap">
+            <table class="article-table">
+              <caption>2026 年 11 月 2 日批次统计。表中计数对应初筛候选分配。</caption>
+              <thead><tr><th scope="col">初筛判定</th><th scope="col">数量</th><th scope="col">后续流转</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">接纳入库（Accepted）</th><td>67</td><td>进入沙箱运行环境准备阶段。</td></tr>
+                <tr><th scope="row">拒绝（Rejected）</th><td>765</td><td>在注册表中固化记录判定及其代码引用证据。</td></tr>
+                <tr><th scope="row">待审（Uncertain）</th><td>167</td><td>列入针对性证据补采队列。</td></tr>
+                <tr><th scope="row">延后（Deferred）</th><td>85</td><td>分配额外上下文预算后进行人工复核。</td></tr>
+                <tr><th scope="row">结果异常未知</th><td>1</td><td>对账原始 API 调用回执后再行处理。</td></tr>
+                <tr><th scope="row">源仓库失效（404）</th><td>3</td><td>标记源项目已删除或转为私有。</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>合格入选率为候选分配的 6.2%（占调用量的 6.7%）。这 67 个项目代表合格的来源候选项目，尚未进入最终的基准题目就绪状态。</p>
+        </details>
+        <p><strong>阶段交付产物：</strong>已确认的仓库唯一身份、固化的 Commit 版本号、带精准引用的初筛判定回执，以及结构化的入库档案。开源协议与依赖授权另行登记，供后续合法分发审阅。</p>
+      </section>
+
+      <section aria-labelledby="reproduce">
+        <h2 id="reproduce">2. 沙箱复现：验证原作的可运行性</h2>
+        <p>一个通过初筛的开源仓库，只有在受控环境下能够真正完成构建、启动并跑通玩法路线，才有资格作为评测的参考依据。此阶段的目标，就是把静态代码转化为可执行、可观测的动态基准参考。</p>
+        <p>源码准备阶段会自动拉取固定 Commit 的完整代码包，并严密核对文件完整性：未解析的 Git LFS 大文件指针、缺失的 Git Submodule 或损坏的资产，都会被直接拦截为阻塞项。随后，系统为该项目分配标准化的运行配置清单（Runtime Profile），严格固定引擎版本（如 Godot 4.3、Unreal 5.4）、无头显示环境（Xvfb / 软件光栅化驱动）、计算资源上限与超时阈值。</p>
+        <figure class="diagram runtime-flow" aria-labelledby="runtime-caption">
+          <svg viewBox="0 0 720 292" role="img" aria-labelledby="runtime-title runtime-desc">
+            <title id="runtime-title">来源资格化的四阶段运行与证据要求</title>
+            <desc id="runtime-desc">构建、启动、驱动和观察都必须零退出。报告还需源码快照、阶段日志、符合预期的观察、至少两帧、清理完成且没有错误。来源资格化保留评测未就绪与权利待审状态。</desc>
+            <defs><marker id="runtime-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--figure-ink)"/></marker></defs>
+            <g font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, Lato, sans-serif" fill="var(--figure-ink)">
+              <g fill="none" stroke="var(--figure-line)"><rect x="16" y="38" width="140" height="52" rx="3"/><rect x="188" y="38" width="140" height="52" rx="3"/><rect x="360" y="38" width="140" height="52" rx="3"/><rect x="532" y="38" width="140" height="52" rx="3"/></g>
+              <g font-size="12.5" font-weight="700"><text x="30" y="60">构建</text><text x="202" y="60">启动</text><text x="374" y="60">驱动</text><text x="546" y="60">观察</text></g>
+              <g font-size="10.5" fill="var(--figure-muted)"><text x="30" y="79">exit 0</text><text x="202" y="79">exit 0</text><text x="374" y="79">exit 0</text><text x="546" y="79">exit 0</text></g>
+              <g stroke="var(--figure-ink)" fill="none" marker-end="url(#runtime-arrow)"><path d="M156 64H184"/><path d="M328 64H356"/><path d="M500 64H528"/><path d="M602 90V112"/></g>
+              <rect x="16" y="116" width="656" height="96" rx="3" fill="none" stroke="var(--figure-line)"/>
+              <text x="30" y="138" font-size="10.5" fill="var(--figure-muted)">合格的沙箱复现报告还必须携带</text>
+              <g fill="none" stroke="var(--figure-line)"><rect x="30" y="152" width="118" height="26" rx="3"/><rect x="158" y="152" width="104" height="26" rx="3"/><rect x="272" y="152" width="112" height="26" rx="3"/><rect x="394" y="152" width="96" height="26" rx="3"/><rect x="500" y="152" width="90" height="26" rx="3"/><rect x="600" y="152" width="58" height="26" rx="3"/></g>
+              <g font-size="10.5"><text x="42" y="169">源码快照</text><text x="170" y="169">阶段日志</text><text x="284" y="169">前后观察</text><text x="406" y="169">至少两帧</text><text x="512" y="169">清理完成</text><text x="607" y="169">零错误</text></g>
+              <text x="30" y="199" font-size="10.5" fill="var(--figure-muted)">引擎、版本和路线一致；实际状态必须满足冻结的检查条件。</text>
+              <g fill="none" stroke="var(--figure-accent)"><rect x="16" y="238" width="272" height="30" rx="3"/><rect x="300" y="238" width="272" height="30" rx="3"/></g>
+              <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="var(--figure-accent)"><text x="28" y="257">ready_for_evaluation = false</text><text x="312" y="257">rights_status = pending_review</text></g>
+              <text x="590" y="257" font-size="10.5" fill="var(--figure-muted)">仅来源路线</text>
+            </g>
+          </svg>
+          <figcaption id="runtime-caption">沙箱复现证明的是原作在特定容器配置下能够稳定跑通预设路线。这为出题提供了确定性的基线，而不是证明验收套件已经写完。</figcaption>
+        </figure>
+        <p>整个运行过程在完全断网的 Docker 容器中隔离执行，分为标准化的四个运行阶段：</p>
+        <ol style="margin: 14px 0 18px 24px; line-height: 1.7;">
+          <li><strong>构建（Build）</strong>：编译游戏代码、导入资产并生成引擎缓存，必须返回 Exit Code 0；</li>
+          <li><strong>启动（Launch）</strong>：在虚拟显示环境中唤起游戏主进程，监听初始化就绪信号；</li>
+          <li><strong>驱动（Drive）</strong>：通过虚拟输入接口向游戏注入预定义的玩家操作序列（如键盘位移、交互按键、视角转动）；</li>
+          <li><strong>观察（Observe）</strong>：采样游戏内部状态，抓取至少两个不同时间步的高清画面帧，校验关键状态迁移（例如角色位移到达目标区域、得分增加或关卡加载完毕）。</li>
+        </ol>
+        <p>只有当四个阶段全部以零错误退出、状态观测完全契合预期，并生成了完整的运行日志与截图证据时，该项目才算通过沙箱复现。这确保了后续编写的一切任务要求，都建立在真实可跑通的原作行为之上，杜绝题目本身无法实现的先天缺陷。</p>
+        <p><strong>阶段交付产物：</strong>源码快照与资产清单、运行环境配置 ID、各阶段控制台日志、前后观测数据、画面截图证据及容器清理回执。</p>
+      </section>
+
+      <section aria-labelledby="specify">
+        <h2 id="specify">3. 任务规格制定：固化清晰的研发契约</h2>
+        <p>一个公正的基准测试，衡量的是 Agent 根据需求实现游戏功能的能力，而不是考验它能否猜出原作作者起过什么私有变量名或类名。因此，任务规格必须聚焦于外部可观测的玩法行为、玩家交互与数据接口，而非拘泥于内部代码结构。</p>
+        <p>每道题目的任务规格都采用严格结构化的契约体系：</p>
+        <ul style="margin: 14px 0 18px 24px; line-height: 1.7;">
+          <li><strong>功能定义（<code>Fxx</code>）</strong>：明确列出各项核心玩法功能（例如 <code>F01: 角色三维移动与跳跃</code>、<code>F02: 钥匙收集与大门状态联动</code>），每项功能均映射到原作的真实行为；</li>
+          <li><strong>验收准则（<code>ACxx</code>）</strong>：公开的黑盒验收标准，明确告知 Agent 什么样的结果才算合格；</li>
+          <li><strong>测试用例（Test Cases）</strong>：具体描述前置状态、注入动作、预期世界状态变化，以及评测器采样的观测指标。</li>
+        </ul>
+        <p>所有面向玩家的文本内容（如菜单按钮、HUD 提示、按键引导、剧情对话）均统一定为英文标准。如果原作使用了其他语言，流水线会在忠实还原其玩法机制的前提下完成规范化转译，同时完整保留原始版权署名与授权信息。</p>
+        <p>为了防止大模型在造题过程中产生幻觉或前后矛盾，我们的出题流水线采用两阶段解耦设计，中间通过一份固化计划（Frozen Plan）进行严格约束：</p>
+        <figure class="diagram author-flow" aria-labelledby="author-caption">
+          <svg viewBox="0 0 720 286" role="img" aria-labelledby="author-title author-desc">
+            <title id="author-title">两次作者调用通过一份冻结计划交接</title>
+            <desc id="author-desc">规格调用写五份规格文档和结构化计划。验证阶段冻结功能、案例、证据和 starter 映射并渲染公开验收。交付调用只能写自己的文档和获准 starter 路径。</desc>
+            <defs>
+              <marker id="author-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--figure-ink)"/></marker>
+              <marker id="author-arrow-frozen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--figure-accent)"/></marker>
+            </defs>
+            <g font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, Lato, sans-serif" fill="var(--figure-ink)">
+              <g fill="none" stroke="var(--figure-line)"><rect x="16" y="38" width="200" height="166" rx="3"/><rect x="504" y="38" width="200" height="166" rx="3"/></g>
+              <rect x="260" y="38" width="200" height="166" rx="3" fill="none" stroke="var(--figure-accent)" stroke-dasharray="5 3"/>
+              <g font-size="12.5" font-weight="700"><text x="28" y="64">调用 1 · 规格</text><text x="272" y="64" fill="var(--figure-accent)">冻结计划</text><text x="516" y="64">调用 2 · 交付</text></g>
+              <g font-size="11" fill="var(--figure-muted)">
+                <text x="28" y="94">五份规格文档</text><text x="28" y="115">功能 · 案例 · 证据</text><text x="28" y="136">阻塞项 · starter 路径</text><text x="28" y="170">不写 starter 文件</text>
+                <text x="272" y="94">功能 ↔ 案例 ↔ 证据</text><text x="272" y="115">starter 契约固定</text><text x="272" y="136">验收文本 = render(cases)</text><text x="272" y="170">验证通过后才进入交付</text>
+                <text x="516" y="94">交付文档</text><text x="516" y="115">仅获准的 starter 路径</text><text x="516" y="136">不改写冻结计划</text><text x="516" y="170">额外文件直接不通过</text>
+              </g>
+              <path d="M216 121H256" fill="none" stroke="var(--figure-ink)" marker-end="url(#author-arrow)"/>
+              <path d="M460 121H500" fill="none" stroke="var(--figure-accent)" marker-end="url(#author-arrow-frozen)"/>
+              <rect x="16" y="234" width="688" height="36" rx="3" fill="none" stroke="var(--figure-line)"/>
+              <text x="28" y="257" font-size="11">文件归属严格相等 · 2 MiB 文本上限 · 默认每阶段一次修订</text>
+            </g>
+          </svg>
+          <figcaption id="author-caption">两阶段出题流程：阶段一拟定任务规格并永久固化计划；阶段二仅产出获准的初始代码骨架与评测桩。任何违背计划的多余文件修改都将被静态校验直接拦截。</figcaption>
+        </figure>
+        <aside class="factory-note" aria-label="任务契约示例">
+          <p><strong>契约示例：3D 钥匙开门解谜。</strong>某项玩法功能规定：玩家必须收集钥匙才能打开出口大门。一个公开测试用例在没有钥匙时尝试推门，预期大门保持关闭；另一个用例先拾取钥匙再推门，预期大门成功开启。私有验收器仅断言大门的物理与逻辑状态，Agent 拥有充分的实现自由度，可以自选背包结构与碰撞体方案。</p>
+        </aside>
+        <p>Starter 契约明确界定了提供给 Agent 的最小脚手架代码，严禁变相泄漏任何参考答案。Unreal 二进制模型或音频包会在前置阶段由离线管线完成校验与烘焙。每个出题阶段均设有严格的修复重试配额（默认 1 次），保证出题过程确定性收敛。</p>
+        <p><strong>阶段交付产物：</strong>已校验的结构化规格包、功能到测试用例的映射表、私有证据对应关系，以及声明清晰的初始脚手架工程。</p>
+      </section>
+
+      <section aria-labelledby="package">
+        <h2 id="package">4. 任务打包：三层交付界面的物理隔离</h2>
+        <p>基准评测的核心底线是严防答案泄漏，同时确保任务包在完全离线的沙箱中具备确定性的可复现构建能力。任务工厂在文件系统层面对受测输入、验证套件和参考实现进行了严格的物理解耦，并施加不同的挂载策略：</p>
+        <dl class="package-surfaces">
+          <div><dt>公开任务（<code>environment/</code>）</dt><dd>以只读模式（<code>ro</code>）挂载进 Agent 工作区。包含任务说明提示词、玩法规格文档、获准使用的多媒体素材、初始工程代码骨架与容器运行时配置。</dd></div>
+          <div><dt>私有验收器（<code>tests/</code>）</dt><dd>在 Agent 解题阶段对工作区完全不可见。仅在随后的评测阶段挂载至临时的网络隔离容器中，负责执行自动化输入驱动器与状态探针。</dd></div>
+          <div><dt>作者参考（<code>solution/</code> 与 <code>authoring/</code>）</dt><dd>由评测系统私有保留在主机端，绝不进入候选容器。存放经过验证的标准参考工程、溯源 Commit 凭证、难度校准日志与验收资质证明。</dd></div>
+        </dl>
+        <pre aria-label="任务包目录"><code>task/
+├── instruction.md        # 公开任务提示词与验收概览
+├── task.toml             # 不可变任务元数据、引擎版本标签与资源配额
+├── environment/          # 候选可见输入（只读挂载）
+│   ├── game/             # 最小初始代码骨架（Starter）
+│   ├── assets/           # 获准的静态资产（纹理、音频、3D 模型）
+│   └── specs/            # 形式化玩法规格（Fxx / ACxx）
+├── tests/                # 私有验收套件（仅评测阶段挂载）
+│   ├── drivers/          # 虚拟玩家输入注入器与巡检路线驱动
+│   ├── probes/           # 引擎内部状态内省与遥测挂钩
+│   └── scoring.py        # 程序化断言门禁与奖励计算逻辑
+├── solution/             # 标准参考实现入口（仅作者端保留）
+└── authoring/            # 源码提交凭证、变异测试配置与自检证据</code></pre>
+        <p><strong>源码脱敏与防泄漏审查：</strong>打包导出器会对所有公开文件执行自动化脱敏。系统通过 AST 解析器和正则表达式扫描，彻底剥离 Git 元数据目录（<code>.git/</code>）、远程仓库 URL、提交 Hash 散列、原作者 Handle 以及 Issue 追踪记录，阻断 Agent 通过模型预训练记忆或公网索引作弊的可能性。纹理、三维网格模型和音频文件均被抹除 EXIF 及 DCC 制作工具元数据，并统一以 SHA-256 密码学散列建立内容寻址索引。</p>
+        <p><strong>封闭式离线依赖闭包：</strong>为消除网络抖动引发的评测不稳定性，并保证评测集在未来数年内的长期可运行性，每个任务包均在物理层面完全封装依赖。引擎二进制运行库、容器底层镜像、语言包本地缓存（NuGet、pip、npm、Godot 插件）以及虚拟显示驱动均完整落盘。评测容器在运行时默认禁用宿主机网络（<code>--net=none</code>），确保候选构建的成功或失败完全取决于代码本身的正确性，而非外部网络的可访问性。</p>
+        <p><strong>阶段交付产物：</strong>包含已封签公开脚手架、隔离私有验收器以及作者标准解的不可变内容寻址压缩包，准备进入验收器自检环节。</p>
+      </section>
+
+      <section aria-labelledby="qualify">
+        <h2 id="qualify">5. 验收器自检：评测模型前先验证评测套件</h2>
+        <p>基准测试的信度完全取决于度量它的验收套件本身。如果评测套件在遇到意外代码组织时直接崩溃、给空代码骨架误发满分，或者对关键玩法的缺失毫无感知，那么排行榜上的胜率便毫无现实意义。因此，在将任务投放给大模型之前，每一个候选任务包都必须先通过一套严密的自动化资质认证考核。</p>
+        <div class="table-wrap">
+          <table class="article-table">
+            <caption>任务验收器自检对照矩阵与失败处理机制。</caption>
+            <thead><tr><th scope="col">自检项目</th><th scope="col">必须满足的判定证据</th><th scope="col">未通过时的处理措施</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">离线纯净构建</th><td>初始代码骨架与预置资产在无网络沙箱中一次性编译启动成功。</td><td>修复容器环境或素材路径；阻断进入模型评测。</td></tr>
+              <tr><th scope="row">标准参考解对照</th><td>标准解在验收套件中必须获得满分（Reward = 1.0）。</td><td>排查并修复玩法规格、参考代码或验收脚本缺陷。</td></tr>
+              <tr><th scope="row">空白骨架对照（Nop）</th><td>未作任何改动的初始骨架送测必须判定为 0 分（Reward = 0.0）。</td><td>排查题解泄漏，重构失效或过于宽松的断言逻辑。</td></tr>
+              <tr><th scope="row">定向变异故障注入</th><td>故意注入典型玩法 Bug 的变异实现必须被全部精准拦截（Kill Rate = 100%）。</td><td>补全遗漏的状态断言或校准观测探针。</td></tr>
+              <tr><th scope="row">确定性与稳定性重测</th><td>相同条件下多次独立复测，每次得分与结论完全一致（Variance = 0.0）。</td><td>排查物理帧率抖动、输入时序竞争或沙箱环境波动。</td></tr>
+              <tr><th scope="row">独立规格审阅</th><td>公开需求与测试脚本完全一致，不绑定私有实现细节。</td><td>解耦私有代码依赖，修正测试契约。</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><strong>合成变异测试靶场：</strong>传统的代码覆盖率仅衡量被执行的代码行数，无法证明断言本身的有效性。为了检验测试探针是否真能区分合规实现与作弊/残缺代码，自检框架会对标准参考解注入系统性的合成变异：</p>
+        <ul style="margin: 14px 0 18px 24px; line-height: 1.7;">
+          <li><em>逻辑变异（Logic mutations）：</em>反转前置条件校验（如跳过钥匙持有检查、将碰撞伤害清零、忽略跳跃重置状态）。</li>
+          <li><em>场景树变异（Scene graph mutations）：</em>切断节点信号连接绑定、修改碰撞层位掩码（Collision Layer Bitmask），或错配摄像机视口。</li>
+          <li><em>状态变异（State mutations）：</em>使玩家背包数据标志不同步、破坏存档数据结构，或停用物理法线检测。</li>
+        </ul>
+        <p>只有当<strong>注入变异被 100% 击杀</strong>（即所有变异版本的得分均严格低于 1.0）时，该任务的验收器才被批准签发资质。如果一个破坏了核心玩法的变异版本仍然顺利通过了评测——例如钥匙开门任务中无钥匙直接开门——验收套件便会因断言深度不足被一票否决，直接打回规格重写。</p>
+        <p><strong>稳定性与物理确定性约束：</strong>三维游戏引擎极易受物理帧率抖动和非确定性时序影响。为杜绝评测结果的偶然漂移，自检执行器会在固定物理步长（<code>fixed_fps = 60</code>，<code>delta = 0.016667s</code>）与无头虚拟显示同步下，对标准参考解发起多次独立重复测试（默认 3 轮）。任何产生非零方差的试跑都会触发针对沙箱时序的自动化审计。</p>
+        <p><strong>阶段交付产物：</strong>绑定任务规格、验收套件、容器配置与变异测试证据等密码学哈希的自检资质证书。后续若对验收脚本进行任何改动，均会导致凭证失效，必须全量重测。</p>
+      </section>
+
+      <section aria-labelledby="revise">
+        <h2 id="revise">6. 难度校准与根因诊断：绝不向模型妥协测试难度</h2>
+        <p>任务通过自检后进入难度校准环节。校准的目的绝不是迁就模型的缺陷而把题目改简单，而是为评测集建立可靠的基线性能曲线，并确认模型的失败确实源自其代码推理与系统整合能力的边界，而非来自环境缺陷或歧义描述。</p>
+        <p><strong>基准校准矩阵：</strong>每个合规任务都会在标准基准面板上进行试跑，横跨不同推理梯度的前沿 Coding Agent（低、中、高推理配置），并固定 Token 预算与明确的工具定义。所有试跑均从纯净的容器快照中冷启动。系统会采集细粒度的全流程遥测数据：编译成功率、工具调用分布、错误恢复轮次以及 pass@1 分布曲线。</p>
+        <div class="table-wrap">
+          <table class="article-table">
+            <caption>根因分类与修订分流策略。</caption>
+            <thead><tr><th scope="col">根因类别</th><th scope="col">诊断依据</th><th scope="col">纠正处置措施</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">环境或素材缺陷</th><td>由于缺少 SDK 头文件、资产路径错位或容器权限配置错误导致的编译失败。</td><td>修复容器环境或素材路径；重新验证纯净构建与标准解游玩表现。</td></tr>
+              <tr><th scope="row">需求描述歧义</th><td>多个模型在未明确说明的隐藏假定上集体遭遇失败（如道具使用后是否销毁）。</td><td>依据冻结的标准参考解行为澄清描述，严禁缩减核心玩法难度；重跑受影响用例。</td></tr>
+              <tr><th scope="row">验收器逻辑缺陷</th><td>测试套件在标准解上偶发失败，或者断言直接绑定了私有内部类名而非公开行为。</td><td>依照公开契约重构测试逻辑；全量重跑阶段 5 的变异自检套件。</td></tr>
+              <tr><th scope="row">模型自身能力局限</th><td>模型生成的代码语法有效，但在复合逻辑状态机转移或跨子系统协作上出现错误。</td><td>如实记录失败数据并更新校准统计；严禁为了好看的通过率而降低及格线。</td></tr>
+              <tr><th scope="row">版权或算力瓶颈</th><td>涉及未决的第三方资产授权，或依赖不可重新分发的私有 SDK 功能。</td><td>隔离该任务分支并挂起，交由人工管理流程进行版权与合规审查。</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><strong>严守及格线治理准则：</strong>任务修订的绝对底线是基准难度必须对解题者的能力保持不变量。若 Agent 在背包系统、寻路网格巡逻或碰撞过滤逻辑上遭遇阻碍，流水线绝不允许为了提升排行榜分数而直接删减这些玩法要求。修订的权限被严格限定在消除环境缺陷、对照冻结参考解消除提示词歧义，以及修正过度拘泥于实现细节的验收器。</p>
+        <p>所有校准试跑数据与公开排行榜严格物理隔离，杜绝针对测试集的提示词污染。只有最终通过校准审计的冻结任务包，才能获批发布至正式生产基准库中。</p>
+        <p><strong>阶段交付产物：</strong>实测难度评级、Agent 典型交互轨迹、经过验证的提示词勘误，以及正式发布准入签发。</p>
+      </section>
+
+      <section aria-labelledby="control-plane">
+        <h2 id="control-plane">工程底座：高可靠编排与严格的资源防护</h2>
+        <p>游戏引擎编译、三维资产烘焙以及高推理大模型的长链调用，都是耗时数分钟甚至数小时的高开销操作，任何一次网络抖动、容器宕机或进程崩溃都不应导致任务全盘重来。GameIndex 在底层工程架构上将三类职责彻底解耦：</p>
+        <div class="table-wrap">
+          <table class="article-table">
+            <caption>三层存储架构与系统工程职责划分。</caption>
+            <thead><tr><th scope="col">技术组件</th><th scope="col">系统核心职责</th><th scope="col">故障恢复与对账机制</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">PostgreSQL</th><td>管理不可变任务注册表、版本沿革拓扑、配额预算与审计回执。</td><td>复用已有记录唯一标识；相同标识若出现 payload 冲突直接报错拦截。</td></tr>
+              <tr><th scope="row">对象存储（S3 / MinIO）</th><td>持久化存储源码快照、容器构建层、模型生成全文、截屏画面及导出任务包。</td><td>基于精确版本号的只读寻址；put-once 幂等重试强校验内容散列值。</td></tr>
+              <tr><th scope="row">Temporal</th><td>编排分布式流水线进度、等待条件、Activity 异步调度与优雅取消。</td><td>基于事件历史平滑恢复工作流；自动对账已有产物，杜绝重复调用。</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>工作流 Payload 仅传递全局 ID、环境配置与产物 URI，绝不跨网络传递几十兆的源码包或大段模型调用日志。API、CLI 和内部管理控制台均操作同一套底层注册表与回执。当计算节点故障重启后，Worker 会优先检索已提交的工作回执，绝不盲目重复发起高昂的生成或编译任务。</p>
+
+        <h3>每一笔计费调用都具备独立追踪凭证</h3>
+        <p>在任何大模型初筛或出题请求发出之前，底层事务会先锁定所属运行批次与活动，核对可用调用配额，并预分配全局唯一的 <code>call_id</code>。如果遇到上游网络断连或超时等未知状态，预留配额将被妥善保持，系统绝不会无脑重试，而是立即冻结相关工作池等待人工对账，彻底杜绝因盲目重试而刷爆账单的事故。</p>
+        <figure class="diagram">
+          <svg viewBox="0 0 720 236" role="img" aria-labelledby="call-title call-desc">
+            <title id="call-title">作者调用的执行归属与未知结果恢复</title>
+            <desc id="call-desc">作者调用从预留进入启动授权、运行和 provider 终态。运行中的调用若结果未知，会停止作者池；人工对账后，才能明确批准一个新的尝试。</desc>
+            <defs>
+              <marker id="call-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="var(--figure-ink)"/></marker>
+              <marker id="call-arrow-critical" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="var(--figure-accent)"/></marker>
+            </defs>
+            <g font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, Lato, sans-serif" font-size="12" fill="var(--figure-ink)">
+              <g fill="none" stroke="var(--figure-line)"><rect x="12" y="24" width="112" height="42" rx="3"/><rect x="156" y="24" width="164" height="42" rx="3"/><rect x="352" y="24" width="112" height="42" rx="3"/><rect x="496" y="24" width="210" height="42" rx="3"/></g>
+              <text x="27" y="50">reserved</text><text x="171" y="50">launch_authorized</text><text x="367" y="50">running</text><text x="511" y="50">provider_terminal</text>
+              <g stroke="var(--figure-ink)" fill="none" marker-end="url(#call-arrow)"><path d="M124 45H152"/><path d="M320 45H348"/><path d="M464 45H492"/></g>
+              <path d="M408 66V105" stroke="var(--figure-accent)" fill="none" marker-end="url(#call-arrow-critical)"/>
+              <rect x="352" y="110" width="354" height="42" rx="3" fill="none" stroke="var(--figure-accent)"/>
+              <text x="367" y="136" fill="var(--figure-accent)">unknown → 停止作者池</text>
+              <g fill="var(--figure-muted)"><text x="12" y="113">worker 重启不意味着</text><text x="12" y="133">可以再次发起原调用。</text></g>
+              <rect x="12" y="181" width="694" height="38" rx="3" fill="none" stroke="var(--figure-line)"/>
+              <path d="M529 152V177" stroke="var(--figure-accent)" fill="none" marker-end="url(#call-arrow-critical)"/>
+              <text x="27" y="205">对账原调用 → 明确批准新的 attempt 记录</text>
+            </g>
+          </svg>
+          <figcaption>模型调用执行生命周期：调用授权与 Worker 节点重启严格解耦。已有完成回执直接复用，遇到未决调用必须等待对账，严禁自动盲目重试。</figcaption>
+        </figure>
+        <p>模型出题执行器独立于工作流线程持有子进程，并在流式响应期间向数据库持续发送心跳。一旦心跳异常中断，出题池会立即挂起后续派发，直到运维人员接入排查。恢复批次运行只会递增尝试次数，绝不清空既有的累计额度消耗。</p>
+
+        <h3>分级队列隔离重负载任务</h3>
+        <p>系统将轻量元数据检索、代码切片提取、LLM 流式交互与沉重的引擎沙箱构建分配在完全隔离的调度队列中，杜绝恶邻效应。引擎编译与无头图形渲染被锚定在专用的 GPU/CPU 计算节点上，防止耗时过长的 C++ 编译占满 API 请求槽位或导致模型调度超时。</p>
+        <p>初筛限流器按 Provider、模型规格和思考档位细粒度动态调控。一次不健康的响应会让该通道并发配额减半，并触发 15 秒冷却回退；连续四次健康调用方可恢复一个并发槽位。限流上限、连续成功次数与冷却时间戳在数据库全局持久化，Worker 节点替换后依然生效。</p>
+        <p>这些机制在数据库层锁死预算风险，在队列层保护系统高吞吐响应，并为每一道生成的基准题沉淀出不可篡改的执行审计回执。</p>
+      </section>
+
+      <section aria-labelledby="implementation">
+        <h2 id="implementation">当前落地进展与技术局限</h2>
+        <p>截至 2026 年 11 月，GameIndex 的造题流水线已完成了模块化落地，各阶段的工作流均可独立受控运行。从候选仓库初筛、双阶段计划制定，到基于 Docker 的引擎沙箱动态验证均已跑通，目前正在推进端到端全自动晋级的工程闭环。</p>
+        <div class="table-wrap">
+          <table class="article-table">
+            <caption>流水线各层级的落地进展与工程边界。</caption>
+            <thead><tr><th scope="col">系统环节</th><th scope="col">已实现的工程能力</th><th scope="col">当前工程边界</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">检索与初筛</th><td>持久化爬虫、带代码引用的 3D/玩法逻辑初筛、固定 Commit 与资产清单。</td><td>完成来源候选挖掘，尚未确认最终评测就绪。</td></tr>
+              <tr><th scope="row">规格与脚手架出题</th><td>双阶段固化计划协议、静态文件归属校验与确定性任务包导出。</td><td>导出的验收器与参考解入口暂设为阻断状态（退出码 78）。</td></tr>
+              <tr><th scope="row">沙箱复现与运行</th><td>CLI/API 统一控制、Temporal 流程编排、Docker 隔离 Worker 与版本化运行证据链。</td><td>针对受支持的 Linux 容器生成特定路线的复现报告。</td></tr>
+              <tr><th scope="row">验收器自检与校准</th><td>系统架构契约、缺陷注入（Mutation）设计与审计规范。</td><td>自动化缺陷对照靶场与闭环难度修订正在活跃开发中。</td></tr>
+              <tr><th scope="row">发布流转</th><td>规范化的人工终审确认与合规审查清单。</td><td>严禁未受人工审查的自动化发布或状态晋级。</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>当前题库中已登记了 <strong>80 款游戏任务、共计 989 个测试场景</strong>。我们始终坚持宁缺毋滥、证据完备的原则，不为了追求庞大的任务数字而牺牲测试的严谨性。自动化测试套件涵盖了持久化阶段契约校验、节点宕机恢复测试，以及一个通过真实 Chromium、WebGL 渲染和状态断言运行的端到端浏览器沙箱测试。</p>
+        <ul style="margin: 14px 0 18px 24px; line-height: 1.7;">
+          <li><strong>引擎生态适配：</strong>四类引擎标签共享通用的契约规范。Godot 4 以及基于 WebGL / Chromium 的项目已实现较成熟的无头容器化自动化验证；原生 Unreal Engine 和 Unity 项目仍需专门的 GPU 容器镜像与特定图形驱动支持。</li>
+          <li><strong>资产闭包与版权确权：</strong>外部引用的 Git LFS 巨型素材与第三方 Submodule 仍需前置镜像化校验；在公开发布任务前，必须严格完成开源协议的分发合规审查。</li>
+          <li><strong>集群级并发调度：</strong>大模型限流保护与沙箱并发当前在工作节点本地维护，跨集群的全局 GPU 调度与商用许可证租赁将在后续版本演进。</li>
+          <li><strong>采样视窗的局限：</strong>初筛阶段受限于有限的 Token 与读取上限，极少数目录结构特殊或采用自定义脚本系统的项目可能存在遗漏。</li>
+        </ul>
+                <p class="article-ending">一个基准测试的核心价值，不在于宣称包含了多少道题目，而在于它给出的每一个分数是否具备清晰的解释力与坚实的公信力。通过将寻找参考、定义需求、自检验收套件、校准模型能力这四个环节在物理与逻辑层面彻底拆解，GameIndex 为衡量 Coding Agent 迈向全自动 3D 游戏研发的真实能力，提供了一套扎实可靠的测量支架。</p>
+      </section>
+
+      <aside class="production-evidence-note" aria-labelledby="production-evidence-title">
+        <h3 id="production-evidence-title">数据覆盖</h3>
+        <p>资料集覆盖 <strong>11 套游戏开发基准、1 套 SWE 对照与 13 个商业制作案例</strong>，并保留 GameCraft-Bench 的整作 rubric 结果、CD PROJEKT 的公司披露，以及单独标明范围的《使命召唤》生命周期投入。<sup id="production-ref-gamecraft-1" role="doc-noteref"><a href="#production-source-gamecraft" class="footnote" rel="footnote">16</a></sup> <sup id="production-ref-witcher-1" role="doc-noteref"><a href="#production-source-witcher" class="footnote" rel="footnote">28</a></sup> <sup id="production-ref-cyberpunk-1" role="doc-noteref"><a href="#production-source-cyberpunk" class="footnote" rel="footnote">29</a></sup> <sup id="production-ref-phantom-1" role="doc-noteref"><a href="#production-source-phantom" class="footnote" rel="footnote">30</a></sup> <sup id="production-ref-lifecycle-1" role="doc-noteref"><a href="#production-source-lifecycle" class="footnote" rel="footnote">31</a></sup></p>
+        <p>图谱及可展开的完整明细覆盖 73 个 Steam 游戏版本、116 个“基准 × 模型/配置”条目，共展示 1,394 项有来源的不同数值。商店数据、Control、Hellblade 及 Fallout 录音制作的来源见文末。<sup id="atlas-ref-steam-1" role="doc-noteref"><a href="#atlas-source-steam" class="footnote" rel="footnote">14</a></sup> <sup id="atlas-ref-control-1" role="doc-noteref"><a href="#atlas-source-control" class="footnote" rel="footnote">32</a></sup> <sup id="atlas-ref-hellblade-1" role="doc-noteref"><a href="#atlas-source-hellblade" class="footnote" rel="footnote">33</a></sup> <sup id="atlas-ref-fallout-1" role="doc-noteref"><a href="#atlas-source-fallout" class="footnote" rel="footnote">34</a></sup></p>
+        <p><a href="assets/data/game-production-statistics.json" download>下载完整统计与来源（JSON）</a>：保留数值、单位、统计对象、论文版本与原文位置。</p>
+      </aside>
+
+      <section aria-labelledby="gap-sources">
+        <h2 id="gap-sources">参考文献</h2>
+        <div class="footnotes" role="doc-endnotes">
+          <ol>
+<li id="gap-source-1" role="doc-endnote"><p>Chi et al., “<a href="https://waynechi.com/gamedevbench/">GameDevBench</a>”, 官方榜单，2026。访问于 2026 年 11 月 4 日。<a href="#gap-ref-1-1" class="reversefootnote" role="doc-backlink" aria-label="返回第 1 条文献的第 1 处引用">↩</a> <a href="#gap-ref-1-2" class="reversefootnote" role="doc-backlink" aria-label="返回第 1 条文献的第 2 处引用">↩2</a> <a href="#gap-ref-1-3" class="reversefootnote" role="doc-backlink" aria-label="返回参考文献 1，第 3 处">↩3</a></p></li>
+<li id="gap-source-opus" role="doc-endnote"><p>Anthropic，<a href="https://www.anthropic.com/claude-opus-5-5">Introducing Claude Opus 5.5</a>，2026 年 9 月 22 日。模型发布公告与上线时间。<a href="#gap-ref-opus-1" class="reversefootnote" role="doc-backlink" aria-label="返回参考文献 2">↩</a></p></li>
+<li id="gap-source-astra" role="doc-endnote"><p>OpenAI，<a href="https://openai.com/index/gpt-6-astra/">GPT-6 Astra: A new generation of intelligence</a>，2026 年 9 月 3 日。模型发布公告与推送范围。<a href="#gap-ref-astra-1" class="reversefootnote" role="doc-backlink" aria-label="返回参考文献 3">↩</a></p></li>
+<li id="gap-source-astra-3d" role="doc-endnote"><p>OpenAI Developers，<a href="https://developers.openai.com/blog/architectural-visualization-with-astra">Architectural visualization with Astra</a>，2026。官方示例：用 Astra 生成可编辑的 3D 场景。<a href="#gap-ref-astra-3d-1" class="reversefootnote" role="doc-backlink" aria-label="返回参考文献 4">↩</a></p></li>
+<li id="gap-source-2" role="doc-endnote"><p>Chi, Fang, Yayavaram, Yayavaram, Karten, Wei, Chen, Wang, Chen, Talwalkar and Donahue, “<a href="https://arxiv.org/html/2602.11103v2">GameDevBench: Evaluating Agentic Capabilities Through Game Development</a>”, arXiv:2602.11103v2, 2026。任务规模、分项成绩与附录 H 费用表。<a href="#gap-ref-2-1" class="reversefootnote" role="doc-backlink" aria-label="返回第 2 条文献的第 1 处引用">↩</a> <a href="#gap-ref-2-2" class="reversefootnote" role="doc-backlink" aria-label="返回第 2 条文献的第 2 处引用">↩2</a> <a href="#gap-ref-2-3" class="reversefootnote" role="doc-backlink" aria-label="返回第 2 条文献的第 3 处引用">↩3</a> <a href="#gap-ref-2-4" class="reversefootnote" role="doc-backlink" aria-label="返回第 2 条文献的第 4 处引用">↩4</a> <a href="#gap-ref-2-5" class="reversefootnote" role="doc-backlink" aria-label="返回第 2 条文献的第 5 处引用">↩5</a> <a href="#design-ref-gamedevbench-1" class="reversefootnote" role="doc-backlink" aria-label="返回第 2 条文献的第 6 处引用">↩6</a></p></li>
+<li id="gap-source-3" role="doc-endnote"><p>Yin, Cheng, Qin, Huang, Li and Ding, “<a href="https://arxiv.org/html/2603.07106v2">AutoUE: Automated Generation of 3D Games in Unreal Engine via Multi-Agent Systems</a>”, arXiv:2603.07106v2, 2026。第 4.1–4.2 节。<a href="#gap-ref-3-1" class="reversefootnote" role="doc-backlink" aria-label="返回第 3 条文献的第 1 处引用">↩</a> <a href="#gap-ref-3-2" class="reversefootnote" role="doc-backlink" aria-label="返回第 3 条文献的第 2 处引用">↩2</a></p></li>
+<li id="gap-source-4" role="doc-endnote"><p>Goldberg, “<a href="https://www.vulture.com/2018/10/the-making-of-rockstar-games-red-dead-redemption-2.html">The Making of Rockstar Games’ Red Dead Redemption 2</a>”, Vulture, 2018。<a href="#gap-ref-4-1" class="reversefootnote" role="doc-backlink" aria-label="返回第 4 条文献的第 1 处引用">↩</a> <a href="#gap-ref-4-2" class="reversefootnote" role="doc-backlink" aria-label="返回第 4 条文献的第 2 处引用">↩2</a></p></li>
+<li id="gap-source-5" role="doc-endnote"><p>Larian Studios, “<a href="https://baldursgate3.game/about">Baldur's Gate 3</a>”, 官方游戏介绍。访问于 2026 年 11 月 4 日。<a href="#gap-ref-5-1" class="reversefootnote" role="doc-backlink" aria-label="返回第 5 条文献的第 1 处引用">↩</a> <a href="#gap-ref-5-2" class="reversefootnote" role="doc-backlink" aria-label="返回第 5 条文献的第 2 处引用">↩2</a></p></li>
+<li id="gap-source-6" role="doc-endnote"><p>La, Chang, Kim, Bae, Beg, Chang, Gonzalez-Pumariega and Goyal, “<a href="https://arxiv.org/html/2607.03525v2">GameEngineBench: Evaluating Coding Agents on Real C++ Runtime Environments</a>”, arXiv:2607.03525v2, 2026。<a href="#gap-ref-6-1" class="reversefootnote" role="doc-backlink" aria-label="返回第 6 条文献的第 1 处引用">↩</a> <a href="#gap-ref-6-2" class="reversefootnote" role="doc-backlink" aria-label="返回第 6 条文献的第 2 处引用">↩2</a></p></li>
+<li id="gap-source-7" role="doc-endnote"><p>CD PROJEKT RED, “<a href="https://store.steampowered.com/app/1091500/Cyberpunk_2077/?l=english">Cyberpunk 2077</a>”, Steam 商店页面。语言支持情况访问于 2026 年 11 月 4 日。<a href="#gap-ref-7-1" class="reversefootnote" role="doc-backlink" aria-label="返回第 7 条文献的第 1 处引用">↩</a> <a href="#gap-ref-7-2" class="reversefootnote" role="doc-backlink" aria-label="返回第 7 条文献的第 2 处引用">↩2</a></p></li>
+<li id="gap-source-8" role="doc-endnote"><p>Microsoft, “<a href="https://learn.microsoft.com/en-us/gaming/gdk/docs/store/policies/xr/xr123?view=gdk-2510">Certification Tested Xbox Requirements for Xbox Games</a>”, Microsoft Game Development Kit。访问于 2026 年 11 月 4 日。<a href="#gap-ref-8-1" class="reversefootnote" role="doc-backlink" aria-label="返回第 8 条文献的第 1 处引用">↩</a></p></li>
+<li id="gap-source-9" role="doc-endnote"><p>Sony Interactive Entertainment, <a href="https://www.thewrap.com/wp-content/uploads/2023/06/Sony-redactions.jpg">法庭文件第 21 段</a>，2023。另见 <a href="https://www.thewrap.com/sony-redactions-reveal-playstation-game-budgets/">TheWrap 报道</a>。<a href="#gap-ref-9-1" class="reversefootnote" role="doc-backlink" aria-label="返回第 9 条文献的第 1 处引用">↩</a> <a href="#gap-ref-9-2" class="reversefootnote" role="doc-backlink" aria-label="返回第 9 条文献的第 2 处引用">↩2</a></p></li>
+<li id="gap-source-10" role="doc-endnote"><p>GDC, “<a href="https://investgame.net/wp-content/uploads/2026/01/2026-01-29-dec052f4_d88e_48ce_9f83_a18ce2f2a6e5_541400_GDC26_PDF_SOTI_Report.pdf">2026 State of the Game Industry</a>”, 2026，第 19–20 页。另见<a href="https://gdconf.com/article/gdc-2026-state-of-the-game-industry-reveals-impact-of-layoffs-generative-ai-and-more/">官方摘要</a>。<a href="#gap-ref-10-1" class="reversefootnote" role="doc-backlink" aria-label="返回第 10 条文献的第 1 处引用">↩</a> <a href="#gap-ref-10-2" class="reversefootnote" role="doc-backlink" aria-label="返回第 10 条文献的第 2 处引用">↩2</a></p></li>
+<li id="atlas-source-steam" role="doc-endnote"><p>Valve 与参与发行商，“<a href="https://store.steampowered.com/api/appdetails?appids=1091500&amp;l=english&amp;cc=us">Steam store application details</a>”，73 个发行版本记录，访问于 2026 年 11 月 5 日。数据保留 App ID、逐项网址、语言声明与原始最低要求。<a href="#atlas-ref-steam-1" class="reversefootnote" role="doc-backlink" aria-label="返回参考文献 14">↩</a> <a href="#atlas-ref-steam-2" class="reversefootnote" role="doc-backlink" aria-label="返回参考文献 14，第 2 处">↩2</a></p></li>
+<li id="design-source-unitybench" role="doc-endnote"><p>Zhou et al., “<a href="https://arxiv.org/html/2610.35980v1">UnityBench-Mini3D: Evaluating LLM Agents for 3D Game Development in Unity</a>”, arXiv:2610.35980v1, 2026。第 3.3 与 4.4 节。<a href="#design-ref-unitybench-1" class="reversefootnote" role="doc-backlink" aria-label="返回第 18 条文献的第 1 处引用">↩</a> <a href="#design-ref-unitybench-2" class="reversefootnote" role="doc-backlink" aria-label="返回第 18 条文献的第 2 处引用">↩2</a> <a href="#design-ref-unitybench-3" class="reversefootnote" role="doc-backlink" aria-label="返回第 18 条文献的第 3 处引用">↩3</a> <a href="#design-ref-unitybench-4" class="reversefootnote" role="doc-backlink" aria-label="返回参考文献 15，第 4 处">↩4</a> <a href="#design-ref-unitybench-5" class="reversefootnote" role="doc-backlink" aria-label="返回参考文献 15，第 5 处">↩5</a> <a href="#design-ref-unitybench-6" class="reversefootnote" role="doc-backlink" aria-label="返回参考文献 15，第 6 处">↩6</a> <a href="#design-ref-unitybench-7" class="reversefootnote" role="doc-backlink" aria-label="返回参考文献 15，第 7 处">↩7</a> <a href="#design-ref-unitybench-8" class="reversefootnote" role="doc-backlink" aria-label="返回参考文献 15，第 8 处">↩8</a></p></li>
+<li id="production-source-gamecraft" role="doc-endnote"><p>Luo et al., “<a href="https://arxiv.org/html/2606.17861v1">GameCraft-Bench: Can Agents Build Playable Games End-to-End in a Real Game Engine?</a>”, arXiv:2606.17861v1, 2026。<a href="#production-ref-gamecraft-1" class="reversefootnote" role="doc-backlink" aria-label="返回参考文献 16">↩</a> <a href="#production-ref-gamecraft-2" class="reversefootnote" role="doc-backlink" aria-label="返回参考文献 16，第 2 处">↩2</a> <a href="#production-ref-gamecraft-3" class="reversefootnote" role="doc-backlink" aria-label="返回参考文献 16，第 3 处">↩3</a></p></li>
+<li id="gap-source-12" role="doc-endnote"><p><a href="https://arxiv.org/abs/2606.19830">JAMER: Project-Level Code Framework Dataset and Benchmark on Professional Game Engines</a>，arXiv:2606.19830，2026。JamBench 含 300 个经核验项目；80.4%/5.7% 的划分与九个模型的评测来自论文 Task2a。<a href="#gap-ref-12-1" class="reversefootnote" role="doc-backlink" aria-label="返回参考文献 17">↩</a> <a href="#gap-ref-12-2" class="reversefootnote" role="doc-backlink" aria-label="返回参考文献 17，第 2 处">↩2</a></p></li>
+<li id="gap-source-13" role="doc-endnote"><p>Che et al., “<a href="https://arxiv.org/html/2609.21562v2">GameLogicBench: Evaluating Coding Agents on Runtime Game Logic with Tick-Level State Assertions</a>”, arXiv:2609.21562v2, 2026。第 2.4、4.1、4.5 节。<a href="#gap-ref-13-1" class="reversefootnote" role="doc-backlink" aria-label="返回参考文献 18">↩</a> <a href="#gap-ref-13-2" class="reversefootnote" role="doc-backlink" aria-label="返回参考文献 18，第 2 处">↩2</a> <a href="#gap-ref-13-3" class="reversefootnote" role="doc-backlink" aria-label="返回参考文献 18，第 3 处">↩3</a></p></li>
+<li id="gap-source-11" role="doc-endnote"><p>Ganhotra，<a href="https://jatinganhotra.dev/blog/swe-agents/2025/04/15/swe-bench-verified-easy-medium-hard.html">Cracking the Code: How Difficult Are SWE-Bench-Verified Tasks Really?</a>，2025。文件与行数统计基于 500 个公开实例；数据集说明见 <a href="https://huggingface.co/datasets/SWE-bench/SWE-bench_Verified">SWE-bench Verified</a>。<a href="#gap-ref-11-1" class="reversefootnote" role="doc-backlink" aria-label="返回参考文献 19">↩</a></p></li>
+<li id="gap-source-15" role="doc-endnote"><p>Chen et al., “<a href="https://arxiv.org/html/2608.21833v1">GameXpert-Bench: How Far Are Coding Agents from Expert Game Development?</a>”, arXiv:2608.21833v1, 2026。第 5.3–5.4 节定义修复 Strict 指标。<a href="#gap-ref-15-1" class="reversefootnote" role="doc-backlink" aria-label="返回参考文献 20">↩</a></p></li>
+<li id="design-source-aci" role="doc-endnote"><p>Yang et al., “<a href="https://arxiv.org/html/2405.15793v3">SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering</a>”, arXiv:2405.15793v3, 2024。<a href="#design-ref-aci-1" class="reversefootnote" role="doc-backlink" aria-label="返回参考文献 21">↩</a></p></li>
+<li id="design-source-multimodal" role="doc-endnote"><p>Yang et al., “<a href="https://arxiv.org/html/2410.03859v1">SWE-bench Multimodal: Do AI Systems Generalize to Visual Software Domains?</a>”, arXiv:2410.03859v1, 2024。<a href="#design-ref-multimodal-1" class="reversefootnote" role="doc-backlink" aria-label="返回参考文献 22">↩</a></p></li>
+<li id="design-source-swesmith" role="doc-endnote"><p>Yang et al., “<a href="https://arxiv.org/html/2504.21798v2">SWE-smith: Scaling Data for Software Engineering Agents</a>”, arXiv:2504.21798v2, 2025。<a href="#design-ref-swesmith-1" class="reversefootnote" role="doc-backlink" aria-label="返回参考文献 23">↩</a></p></li>
+<li id="design-source-deepswe" role="doc-endnote"><p>Agentica, “<a href="https://huggingface.co/agentica-org/DeepSWE-Preview">DeepSWE-Preview</a>”, 模型卡、训练方法与环境说明。访问于 2026 年 11 月 5 日。<a href="#design-ref-deepswe-1" class="reversefootnote" role="doc-backlink" aria-label="返回参考文献 24">↩</a></p></li>
+<li id="design-source-opengame" role="doc-endnote"><p>Jiang et al., “<a href="https://arxiv.org/html/2604.18394v2">OpenGame: Open Agentic Coding for Games</a>”, arXiv:2604.18394v2, 2026。第 3.1–3.2 节。<a href="#design-ref-opengame-1" class="reversefootnote" role="doc-backlink" aria-label="返回参考文献 25">↩</a></p></li>
+<li id="design-source-swegame" role="doc-endnote"><p>Chen et al., “<a href="https://arxiv.org/html/2609.33678v3">SWE-Game: Can Coding Agents Build the Games We Want?</a>”, arXiv:2609.33678v3, 2026。第 3.3–3.4 与 4.5 节。<a href="#design-ref-swegame-1" class="reversefootnote" role="doc-backlink" aria-label="返回参考文献 26">↩</a></p></li>
+<li id="design-source-unity-cli" role="doc-endnote"><p>Unity Technologies, “<a href="https://docs.unity3d.com/cn/6000.0/Manual/EditorCommandLineArguments.html">Unity Editor 命令行参数</a>”, Unity 6.0 手册。访问于 2026 年 11 月 5 日。<a href="#design-ref-unity-cli-1" class="reversefootnote" role="doc-backlink" aria-label="返回参考文献 27">↩</a></p></li>
+<li id="production-source-witcher" role="doc-endnote"><p>CD PROJEKT, “<a href="https://www.cdprojekt.com/en/media/news/the-cd-projekt-group-summarizes-the-release-of-the-witcher-3/">The CD PROJEKT Group summarizes the release of The Witcher 3</a>”, 2015 年 8 月 26 日。<a href="#production-ref-witcher-1" class="reversefootnote" role="doc-backlink" aria-label="返回参考文献 28">↩</a></p></li>
+<li id="production-source-cyberpunk" role="doc-endnote"><p>CD PROJEKT, “<a href="https://www.cdprojekt.com/en/wp-content/uploads-en/2021/04/fy-2020-presentation-1.pdf">FY2020 earnings presentation</a>”, 2021 年 4 月 22 日，第 4、5、7、24 页。<a href="#production-ref-cyberpunk-1" class="reversefootnote" role="doc-backlink" aria-label="返回参考文献 29">↩</a></p></li>
+<li id="production-source-phantom" role="doc-endnote"><p>CD PROJEKT, “<a href="https://www.cdprojekt.com/en/investors/regulatory-announcements/current-report-no-38-2023/">Current report no. 38/2023</a>”, 2023 年 10 月 5 日。《往日之影》直接制作费与公司营销费的初步披露。<a href="#production-ref-phantom-1" class="reversefootnote" role="doc-backlink" aria-label="返回参考文献 30">↩</a></p></li>
+<li id="production-source-lifecycle" role="doc-endnote"><p>“<a href="https://gamelud.com/2025/01/07/call-of-duty-black-ops-cold-war-cost-700m-to-make/">Call of Duty: Black Ops Cold War cost $700M to make</a>”, Polygon 法庭文件报道的转载，2025 年 1 月 7 日。数字为生命周期开发投入，不是仅限首发的预算。<a href="#production-ref-lifecycle-1" class="reversefootnote" role="doc-backlink" aria-label="返回参考文献 31">↩</a></p></li>
+<li id="atlas-source-control" role="doc-endnote"><p>Forbes-Calvin, “<a href="https://www.pcgamesinsider.biz/news/69553/devcom-2019-budget-for-remedys-control-between-20m-and-30m/">Devcom 2019 — Budget for Remedy's Control between €20m and €30m</a>”, PC Games Insider, 2019 年 8 月 19 日。<a href="#atlas-ref-control-1" class="reversefootnote" role="doc-backlink" aria-label="返回参考文献 32">↩</a></p></li>
+<li id="atlas-source-hellblade" role="doc-endnote"><p>Ninja Theory, “<a href="https://www.unrealengine.com/developer-interviews/exploring-the-mindset-behind-hellblade-senuas-sacrifice">Exploring the Mindset Behind Hellblade: Senua’s Sacrifice</a>”, Unreal Engine 开发者访谈，2017。<a href="#atlas-ref-hellblade-1" class="reversefootnote" role="doc-backlink" aria-label="返回参考文献 33">↩</a></p></li>
+<li id="atlas-source-fallout" role="doc-endnote"><p>Bethesda Game Studios, “<a href="https://bethesda.net/en-US/news/bringing-voice-to-fallout-4">Bringing Voice to Fallout 4</a>”, Bethesda.net, 2015。<a href="#atlas-ref-fallout-1" class="reversefootnote" role="doc-backlink" aria-label="返回参考文献 34">↩</a></p></li>
+</ol>
+        </div>
+      </section>
+    </div>
+  </article>
+</div>
+<div class="footer-wrapper">
+  <footer role="contentinfo" class="entry-wrapper">
+    <span>&copy; 2026 Jiadong Hou. Powered by <a href="http://jekyllrb.com" rel="nofollow">Jekyll</a> using the <a href="https://mademistakes.com/work/hpstr-jekyll-theme/" rel="nofollow">HPSTR Theme</a>.</span>
+    <div class="social-icons">
+      <a href="https://github.com/iChubai" title="Jiadong Hou on Github" target="_blank"><i class="fa fa-github-square fa-2x"></i></a>
+      <a href="mailto:jiadonghou3@gmail.com" title="Email Jiadong Hou"><i class="fa fa-envelope-square fa-2x"></i></a>
+      <a href="https://www.zhihu.com/people/chu-bai-13-4" target="_blank" rel="noopener" title="Zhihu"><svg class="brand-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/img/brands.svg?v=2#zhihu" width="24" height="24"/></svg></a>
+      <a href="https://www.xiaohongshu.com/user/profile/64c21e1e00000000140387d3" target="_blank" rel="noopener" title="Xiaohongshu"><svg class="brand-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/img/brands.svg?v=2#xiaohongshu" width="24" height="24"/></svg></a>
+      <a href="https://x.com/home" target="_blank" rel="noopener" title="X"><svg class="brand-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/img/brands.svg?v=2#x" width="24" height="24"/></svg></a>
+      <a href="#wechat" data-copy="iChubai_qwq" title="WeChat: iChubai_qwq"><i class="fa fa-weixin fa-2x"></i></a>
+    </div>
+  </footer>
+</div>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js"></script>
+<script>window.jQuery || document.write('<script src="assets/js/vendor/jquery-1.9.1.min.js"><\/script>')</script>
+<script src="assets/js/scripts.min.js"></script>
+<script src="assets/js/contact.js?v=2"></script>
+</body>
+</html>

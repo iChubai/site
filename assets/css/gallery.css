@@ -1,4 +1,4 @@
-/* The original gallery fills the viewport; only the site menu is overlaid. */
+/* The original gallery fills the viewport beneath the site controls. */
 html,
 body.page-gallery {
     width: 100%;

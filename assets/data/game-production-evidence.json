@@ -1,0 +1,135 @@
+{
+  "as_of": "2026-11-05",
+  "scope": "Coding agents that create or modify games, with software-repair comparators and commercial production examples.",
+  "comparison_rules": [
+    "Task success, milestone/check pass rates, rubric scores and verifier accuracy are different metrics, not one leaderboard.",
+    "Paper results retain their reported models, harnesses and versions; the GameDevBench live result is a November 4, 2026 snapshot.",
+    "Training tasks and evaluation tasks are separate populations.",
+    "Development budgets, total budgets, expansion budgets and lifecycle development spending are separate scopes.",
+    "Currencies are retained without conversion. Peak or core employees, total contributors and actors are different, potentially overlapping populations.",
+    "Mixed 2D/3D results are not presented as 3D-only results."
+  ],
+  "benchmarks": [
+    {
+      "id": "gamedevbench", "name": "GameDevBench", "engine": "Godot", "task": "Localized project edits", "dimensions": "2D and 3D",
+      "tasks": 333, "mean_reference_files_changed": 4.7, "mean_reference_lines_changed": 114.1,
+      "metrics": {
+        "live_best_task_pass_at_1_percent": 70.6,
+        "live_configuration": "Claude Opus 5.5, Claude Code, xhigh",
+        "live_snapshot": "2026-11-04",
+        "gpt_5_4_no_visual_feedback_task_pass_percent": 41.1,
+        "gpt_5_4_visual_feedback_task_pass_percent": 52.0,
+        "gpt_5_4_visual_feedback_median_model_cost_usd": 0.522
+      },
+      "notes": "Changed lines include serialized scene content, not only program code. The GPT-5.4 ablation is from the June paper, not the live leader.",
+      "sources": ["https://arxiv.org/html/2602.11103v2", "https://waynechi.com/gamedevbench/"],
+      "locations": "Section 3.2; Section 4.2; Appendix H; live leaderboard"
+    },
+    {
+      "id": "gameenginebench", "name": "GameEngineBench", "engine": "Unreal Engine 5 / C++", "task": "Native C++ integration", "dimensions": "3D engine projects",
+      "tasks": 110, "source_projects": 9, "configurations": 12,
+      "metrics": {"best_task_pass_at_1_percent": 55.5, "solved_by_at_least_one_configuration": 79, "unsolved_by_every_configuration": 31},
+      "notes": "79 is the union of solved tasks across configurations, not the best single configuration's count.",
+      "sources": ["https://arxiv.org/html/2607.03525v2"], "locations": "Sections 4 and 6"
+    },
+    {
+      "id": "autoue", "name": "AutoUE / PlayGen-20", "engine": "Unreal Engine 5", "task": "End-to-end small-game generation", "dimensions": "3D",
+      "tasks": 20, "difficulty_counts": {"easy": 5, "medium": 7, "hard": 8},
+      "notes": "Evaluation uses LLM judgments over scene, gameplay and visual evidence; task count is not a strict commercial-delivery success rate.",
+      "sources": ["https://arxiv.org/html/2603.07106v2"], "locations": "Sections 4.1–4.2"
+    },
+    {
+      "id": "opengame", "name": "OpenGame", "engine": "Browser / Phaser 3", "task": "Complete web-game generation", "dimensions": "2D",
+      "tasks": 150, "game_genres": 5, "gamecoder_parameters_billions": 27,
+      "training": "Continual pre-training, SFT and component-level execution-grounded RL",
+      "notes": "The RL stage generates single-file gameplay modules checked by unit tests. It is not end-to-end RL over native 3D projects.",
+      "sources": ["https://arxiv.org/html/2604.18394v2"], "locations": "Sections 3.1 and 4.1"
+    },
+    {
+      "id": "jamer", "name": "JAMER / JamBench", "engine": "Godot", "task": "Project generation and multi-granularity completion", "dimensions": "Game-jam projects; no 3D-only claim",
+      "benchmark_projects": 300, "verified_dataset_projects": 8133, "training_projects": 7833, "candidate_repositories_more_than": 240000,
+      "frontier_models": 9, "code_agent_configurations": 5,
+      "project_tier_code_line_thresholds": [4000, 15000],
+      "median_project_code_lines": {"small": 2468, "medium": 5782, "large": 23180},
+      "metrics": {"task2a_small_mean_runtime_pass_percent": 80.4, "task2a_large_mean_runtime_pass_percent": 5.7},
+      "notes": "The 80.4/5.7 contrast is the nine-model function-completion track, not a whole-game generation success rate. The training and benchmark subsets are distinct.",
+      "sources": ["https://arxiv.org/html/2606.19830v2"], "locations": "Sections 3.4 and 5.2; Table 4; Appendix C"
+    },
+    {
+      "id": "gamecraft", "name": "GameCraft-Bench", "engine": "Godot", "task": "End-to-end complete-game generation", "dimensions": "2D benchmark environment",
+      "tasks": 140, "game_families": 15,
+      "metrics": {"configuration": "Claude Code / Opus-4.7 high", "overall_score_out_of_100": 41.46, "mechanics_score_out_of_100": 55.34, "content_depth_score_out_of_100": 39.48, "functional_visuals_score_out_of_100": 42.78, "art_presentation_score_out_of_100": 36.86},
+      "notes": "Build-gated, replay-grounded multimodal rubric scores, not percentages of fully completed games.",
+      "sources": ["https://arxiv.org/html/2606.17861v1"], "locations": "Sections 3.2–3.4; main results table"
+    },
+    {
+      "id": "swe_game", "name": "SWE-Game", "engine": "Godot; Unity porting", "task": "Construction, completion, repair and porting", "dimensions": "2D and 3D",
+      "tasks": 247, "reference_games": 41, "games_2d": 24, "games_3d": 17, "gameplay_categories": 13, "task_types": 5, "repair_cases": 83,
+      "metrics": {"best_brief_to_game_score_out_of_100": 50.38, "human_labeled_behavior_assertions": 1200, "generated_games_in_behavior_validation": 100, "executable_judge_balanced_accuracy_percent": 92.59, "video_vlm_judge_balanced_accuracy_percent": 78.41, "clips_in_visual_validation": 200, "visual_judge_human_spearman_rho": 0.829},
+      "notes": "Generation scores and evaluator validity are different measures. Verifier accuracy is not agent game-construction accuracy.",
+      "sources": ["https://arxiv.org/html/2609.33678v3"], "locations": "Sections 3.1–3.4 and 4.5"
+    },
+    {
+      "id": "unitybench", "name": "UnityBench-Mini3D", "engine": "Unity", "task": "Project-level 3D development", "dimensions": "3D",
+      "tasks": 77, "held_out_milestones": 1178, "development_skill_categories": 7, "models": 21, "coding_harnesses": 9,
+      "metrics": {"mean_easy_milestone_score_percent": 80.85, "mean_medium_milestone_score_percent": 55.56, "mean_hard_milestone_score_percent": 35.21, "kimi_k3_codely_no_multimodal_delta_percentage_points": 1.89, "kimi_k3_opencode_no_multimodal_delta_percentage_points": 1.46, "glm_5_2_remove_engine_tools_delta_percentage_points": -7.44},
+      "notes": "The score averages requirement-level milestone completion within tasks, then tasks. It is not strict whole-task success. The potentially confounded Codex no-multimodality ablation is not used.",
+      "sources": ["https://arxiv.org/html/2610.35980v1"], "locations": "Sections 3.3, 4.2 and 4.4"
+    },
+    {
+      "id": "gamelogic", "name": "GameLogicBench", "engine": "Godot", "task": "Runtime mechanics and integration", "dimensions": "Game logic; no 3D-only claim",
+      "tasks": 72, "scenarios": 403, "test_cases": 1451, "model_scaffold_configurations": 20,
+      "metrics": {"best_task_solve_percent": 52.78, "failed_scenarios_runnable_wrong_mechanism_percent": 74.3, "failed_scenarios_no_judgeable_solution_percent": 17.2, "failed_scenarios_nonviable_computation_percent": 8.5},
+      "notes": "Failure categories are percentages of failed scenarios across evaluated configurations, not percentages of all tasks.",
+      "sources": ["https://arxiv.org/html/2609.21562v2"], "locations": "Sections 2.4, 4.1 and 4.5"
+    },
+    {
+      "id": "gameasg", "name": "GameASG-Bench", "engine": "Browser / Canvas / Three.js", "task": "Requirement-to-complete-game generation", "dimensions": "2D and 3D",
+      "tasks": 47, "tasks_2d": 32, "tasks_3d": 15, "primary_genres": 12, "source_checks": 336, "runtime_checks": 885, "core_runtime_checks": 534, "agent_stacks": 9,
+      "metrics": {"configuration": "GPT-6-Astra / Codex CLI", "mean_source_check_pass_percent": 98.0, "mean_runtime_check_pass_percent": 93.2, "strict_tasks_succeeded": 26, "strict_task_success_percent": 55.3},
+      "notes": "These three rates belong to the same configuration over the same 47 tasks, one run per task. Strict success requires all L1 and applicable L2 P0/P1 checks; mean check rates measure partial completion.",
+      "sources": ["https://arxiv.org/html/2609.21293v1"], "locations": "Sections 3.4 and 4.1–4.2; Tables 2–3"
+    },
+    {
+      "id": "gamexpert", "name": "GameXpert-Bench", "engine": "Multiple game-generation stacks", "task": "Generation, multi-bug repair and multi-turn optimization", "dimensions": "2D and 3D",
+      "generation_tasks": 97, "generation_tasks_3d": 44, "generation_genres": 11, "repair_tasks": 100, "repair_levels": 50, "bugs_per_repair_level_range": [19, 27], "optimization_chains": 17, "turns_per_chain": 6, "optimization_requests": 102,
+      "metrics": {"best_repair_strict_score_out_of_100": 39.0},
+      "notes": "Strict is the mean height of the average@3 repair-survival curve over thresholds 90–100, not a simple percent of bugs repaired. Tasks and six-turn chains are different units; do not pool them as 214 interchangeable tasks.",
+      "sources": ["https://arxiv.org/html/2608.21833v1"], "locations": "Introduction; Sections 5.3–5.4; GameFix leaderboard"
+    }
+  ],
+  "software_comparator": {
+    "name": "SWE-bench Verified", "issues": 500, "mean_reference_files_changed": 1.25, "mean_reference_lines_changed": 14.33, "single_file_issues": 429, "multi_file_issues": 71,
+    "notes": "Patch statistics are an author's analysis of public instances, not a new measurement made for this article, and not a statement about all software engineering.",
+    "source": "https://jatinganhotra.dev/blog/swe-agents/2025/04/15/swe-bench-verified-easy-medium-hard.html",
+    "location": "Quantifying Difficulty: Beyond Time Estimates; Overall row"
+  },
+  "training_resources": [
+    {"name": "SWE-smith", "training_instances": 50000, "repositories": 128, "source": "https://arxiv.org/html/2504.21798v2", "location": "Abstract and Section 2"},
+    {"name": "DeepSWE-Preview", "training_problems": 4500, "training_test_timeout_minutes": 5, "official_evaluation_test_timeout_minutes": 30, "reward": "Sparse outcome reward on selected F2P/P2P tests", "source": "https://huggingface.co/agentica-org/DeepSWE-Preview", "location": "Training Recipe / Environment"}
+  ],
+  "commercial_cases": [
+    {"id": "horizon_forbidden_west", "name": "Horizon Forbidden West", "release_year": 2022, "development_budget_usd": 212000000, "development_years": 5, "peak_full_time_employees_more_than": 300, "budget_scope": "Development; marketing additional", "source_type": "Court filing image and contemporaneous reporting", "sources": ["https://www.thewrap.com/wp-content/uploads/2023/06/Sony-redactions.jpg", "https://www.thewrap.com/sony-redactions-reveal-playstation-game-budgets/"], "location": "Sony filing, paragraph 21"},
+    {"id": "the_last_of_us_part_ii", "name": "The Last of Us Part II", "release_year": 2020, "development_budget_usd_approx": 220000000, "development_years_approx": 6, "peak_full_time_employees_approx": 200, "budget_scope": "Development; marketing additional", "source_type": "Court filing image and contemporaneous reporting", "sources": ["https://www.thewrap.com/wp-content/uploads/2023/06/Sony-redactions.jpg", "https://www.thewrap.com/sony-redactions-reveal-playstation-game-budgets/"], "location": "Sony filing, paragraph 21"},
+    {"id": "witcher_3", "name": "The Witcher 3: Wild Hunt", "release_year": 2015, "reported_total_budget_pln": 306000000, "development_years": 3.5, "cdpr_employees": 240, "worldwide_collaborators_more_than": 1500, "distribution_partners": 38, "boxed_distribution_countries": 109, "budget_scope": "Company-reported total budget; not a development-only figure", "source_type": "Company financial-results release", "sources": ["https://www.cdprojekt.com/en/media/news/the-cd-projekt-group-summarizes-the-release-of-the-witcher-3/"], "location": "August 26, 2015 release summary"},
+    {"id": "cyberpunk_2077", "name": "Cyberpunk 2077", "release_year": 2020, "reported_total_budget_pln": 1200000000, "direct_development_expenditures_by_release_pln": 567000000, "cdpr_developers": 530, "total_people_more_than": 5200, "launch_languages": 18, "launch_voice_over_languages": 11, "voice_actors": 2000, "steam_languages_november_2026": 19, "budget_scope": "Reported total budget and direct development expenditures are separate quantities", "source_type": "Company investor presentation; current store listing", "sources": ["https://www.cdprojekt.com/en/wp-content/uploads-en/2021/04/fy-2020-presentation-1.pdf", "https://store.steampowered.com/app/1091500/Cyberpunk_2077/?l=english"], "location": "FY2020 presentation, slides 4, 5, 7 and 24; Steam language listing", "notes": "The 18-language launch snapshot and 19-language current store listing describe different dates. Core developers, total contributors and actors are not additive counts."},
+    {"id": "phantom_liberty", "name": "Cyberpunk 2077: Phantom Liberty", "release_year": 2023, "direct_production_expenses_pln_approx": 275000000, "company_global_marketing_expenses_pln_approx": 95000000, "budget_scope": "Expansion, not a standalone base game; preliminary direct expenditure figures", "source_type": "Company regulatory announcement", "sources": ["https://www.cdprojekt.com/en/investors/regulatory-announcements/current-report-no-38-2023/"], "location": "Current report 38/2023, October 5, 2023"},
+    {"id": "red_dead_redemption_2", "name": "Red Dead Redemption 2", "release_year": 2018, "reported_animations": 300000, "reported_dialogue_lines": 500000, "actors": 1200, "actors_with_dialogue": 700, "reported_motion_capture_days": 2200, "main_story_script_pages_approx": 2000, "source_type": "Original production interview", "sources": ["https://www.vulture.com/2018/10/the-making-of-rockstar-games-red-dead-redemption-2.html"], "location": "Dan Houser / production interview", "notes": "Motion-capture work days are not presented as consecutive calendar days. Actors are not a developer headcount."},
+    {"id": "baldurs_gate_3", "name": "Baldur's Gate 3", "release_year": 2023, "cinematic_content_hours_more_than": 174, "spells_and_actions_more_than": 600, "online_players_up_to": 4, "source_type": "Official game description", "sources": ["https://baldursgate3.game/about"], "location": "Unprecedented breadth & depth; online multiplayer", "notes": "Cinematic hours are total authored content, not the length of one playthrough."},
+    {"id": "black_ops_iii", "name": "Call of Duty: Black Ops III", "release_year": 2015, "reported_lifecycle_development_spending_usd": 450000000, "budget_scope": "Lifecycle development spending; marketing inclusion not specified in reporting", "source_type": "Reporting quoting the Patrick Kelly court declaration", "sources": ["https://gamelud.com/2025/01/07/call-of-duty-black-ops-cold-war-cost-700m-to-make/"], "location": "Reproduction of Polygon's January 2025 court-filing report", "notes": "A reported lifecycle figure, not an audited launch-only budget; not used in the launch-budget graphic."},
+    {"id": "modern_warfare_2019", "name": "Call of Duty: Modern Warfare (2019)", "release_year": 2019, "reported_lifecycle_development_spending_usd_more_than": 640000000, "budget_scope": "Lifecycle development spending; marketing inclusion not specified in reporting", "source_type": "Reporting quoting the Patrick Kelly court declaration", "sources": ["https://gamelud.com/2025/01/07/call-of-duty-black-ops-cold-war-cost-700m-to-make/"], "location": "Reproduction of Polygon's January 2025 court-filing report", "notes": "Not used in the launch-budget graphic."},
+    {"id": "black_ops_cold_war", "name": "Call of Duty: Black Ops Cold War", "release_year": 2020, "reported_lifecycle_development_spending_usd": 700000000, "budget_scope": "Lifecycle development spending; marketing inclusion not specified in reporting", "source_type": "Reporting quoting the Patrick Kelly court declaration", "sources": ["https://gamelud.com/2025/01/07/call-of-duty-black-ops-cold-war-cost-700m-to-make/"], "location": "Reproduction of Polygon's January 2025 court-filing report", "notes": "Not used in the launch-budget graphic."}
+  ],
+  "industry_survey": {
+    "name": "GDC 2026 State of the Game Industry", "respondents_more_than": 2300,
+    "all_respondents_using_generative_ai_percent": 36, "game_studio_respondents_using_ai_percent": 30,
+    "among_ai_users_percent": {"research_brainstorming": 81, "code_assistance": 47, "prototyping": 35, "asset_generation": 19, "player_facing_features": 5},
+    "notes": "Self-reported usage; multiple uses may be selected. Usage shares are not autonomous delivery success rates.",
+    "source": "https://gdconf.com/article/gdc-2026-state-of-the-game-industry-reveals-impact-of-layoffs-generative-ai-and-more/", "location": "Generative AI usage; full report pages 19–20"
+  },
+  "project_snapshot": {
+    "name": "GameIndex registered reference projects", "reported_tasks": 47, "median_reference_files": 171, "largest_reference_files": 967,
+    "source_type": "Author-supplied project snapshot already reported in this article", "source": "task-factory.html#production-gap",
+    "notes": "Repository file totals, not reference patch sizes. These are project snapshot figures, not AAA industry averages."
+  }
+}

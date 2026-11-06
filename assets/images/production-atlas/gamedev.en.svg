@@ -1,0 +1,466 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="1010" viewBox="0 0 740 1010" role="img" aria-labelledby="title description">
+<title id="title">GameDevBench configurations</title><desc id="description">All 28 paper configurations; media flags, full/core pass, median tokens and cost.</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<text x="313.25" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="middle">Core %</text>
+<text x="431.75" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="middle">Full %</text>
+<text x="550.25" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="middle">Tokens k</text>
+<text x="668.75" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="middle">USD</text>
+<text x="10.00" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">Model · observation</text>
+<path d="M0.00,30.00 L740.00,30.00" stroke="#d8d8d2" fill="none"/>
+<rect x="0.00" y="38.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="55.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">claude-code</text>
+<text x="10.00" y="86.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Haiku 4.5 (20251001)</text>
+<text x="238.00" y="86.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">—</text>
+<g data-field="series.gamedev.rows.0.metrics.core" data-value="20.8" data-max="100" data-span="110.5">
+<rect x="258.00" y="91.00" width="22.984" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="366.50" y="86.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">20.8</text>
+</g>
+<g data-field="series.gamedev.rows.0.metrics.full" data-value="13.8" data-max="100" data-span="110.5">
+<rect x="376.50" y="91.00" width="15.249" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="485.00" y="86.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">13.8</text>
+</g>
+<g data-field="series.gamedev.rows.0.metrics.median_tokens_k" data-value="10.5">
+<text x="603.50" y="86.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">10.5</text>
+</g>
+<g data-field="series.gamedev.rows.0.metrics.median_cost_usd" data-value="0.17">
+<text x="722.00" y="86.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.170</text>
+</g>
+<text x="10.00" y="116.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Haiku 4.5 (20251001)</text>
+<text x="238.00" y="116.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">S</text>
+<g data-field="series.gamedev.rows.1.metrics.core" data-value="21.4" data-max="100" data-span="110.5">
+<rect x="258.00" y="121.00" width="23.647" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="366.50" y="116.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">21.4</text>
+</g>
+<g data-field="series.gamedev.rows.1.metrics.full" data-value="15.6" data-max="100" data-span="110.5">
+<rect x="376.50" y="121.00" width="17.238" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="485.00" y="116.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">15.6</text>
+</g>
+<g data-field="series.gamedev.rows.1.metrics.median_tokens_k" data-value="5.7">
+<text x="603.50" y="116.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">5.7</text>
+</g>
+<g data-field="series.gamedev.rows.1.metrics.median_cost_usd" data-value="0.193">
+<text x="722.00" y="116.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.193</text>
+</g>
+<text x="10.00" y="146.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Haiku 4.5 (20251001)</text>
+<text x="238.00" y="146.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">V</text>
+<g data-field="series.gamedev.rows.2.metrics.core" data-value="25.3" data-max="100" data-span="110.5">
+<rect x="258.00" y="151.00" width="27.957" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="366.50" y="146.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">25.3</text>
+</g>
+<g data-field="series.gamedev.rows.2.metrics.full" data-value="18.6" data-max="100" data-span="110.5">
+<rect x="376.50" y="151.00" width="20.553" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="485.00" y="146.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">18.6</text>
+</g>
+<g data-field="series.gamedev.rows.2.metrics.median_tokens_k" data-value="11.6">
+<text x="603.50" y="146.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">11.6</text>
+</g>
+<g data-field="series.gamedev.rows.2.metrics.median_cost_usd" data-value="0.223">
+<text x="722.00" y="146.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.223</text>
+</g>
+<text x="10.00" y="176.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Haiku 4.5 (20251001)</text>
+<text x="238.00" y="176.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">SV</text>
+<g data-field="series.gamedev.rows.3.metrics.core" data-value="24.7" data-max="100" data-span="110.5">
+<rect x="258.00" y="181.00" width="27.293" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="366.50" y="176.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">24.7</text>
+</g>
+<g data-field="series.gamedev.rows.3.metrics.full" data-value="16.5" data-max="100" data-span="110.5">
+<rect x="376.50" y="181.00" width="18.233" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="485.00" y="176.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">16.5</text>
+</g>
+<g data-field="series.gamedev.rows.3.metrics.median_tokens_k" data-value="10.3">
+<text x="603.50" y="176.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">10.3</text>
+</g>
+<g data-field="series.gamedev.rows.3.metrics.median_cost_usd" data-value="0.188">
+<text x="722.00" y="176.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.188</text>
+</g>
+<text x="10.00" y="206.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Sonnet 4.5 (20250929)</text>
+<text x="238.00" y="206.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">—</text>
+<g data-field="series.gamedev.rows.4.metrics.core" data-value="31.2" data-max="100" data-span="110.5">
+<rect x="258.00" y="211.00" width="34.476" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="366.50" y="206.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">31.2</text>
+</g>
+<g data-field="series.gamedev.rows.4.metrics.full" data-value="28.8" data-max="100" data-span="110.5">
+<rect x="376.50" y="211.00" width="31.824" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="485.00" y="206.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">28.8</text>
+</g>
+<g data-field="series.gamedev.rows.4.metrics.median_tokens_k" data-value="6.6">
+<text x="603.50" y="206.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">6.6</text>
+</g>
+<g data-field="series.gamedev.rows.4.metrics.median_cost_usd" data-value="0.237">
+<text x="722.00" y="206.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.237</text>
+</g>
+<text x="10.00" y="236.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Sonnet 4.5 (20250929)</text>
+<text x="238.00" y="236.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">SV</text>
+<g data-field="series.gamedev.rows.5.metrics.core" data-value="41.6" data-max="100" data-span="110.5">
+<rect x="258.00" y="241.00" width="45.968" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="366.50" y="236.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">41.6</text>
+</g>
+<g data-field="series.gamedev.rows.5.metrics.full" data-value="34.8" data-max="100" data-span="110.5">
+<rect x="376.50" y="241.00" width="38.454" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="485.00" y="236.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">34.8</text>
+</g>
+<g data-field="series.gamedev.rows.5.metrics.median_tokens_k" data-value="8.2">
+<text x="603.50" y="236.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8.2</text>
+</g>
+<g data-field="series.gamedev.rows.5.metrics.median_cost_usd" data-value="0.395">
+<text x="722.00" y="236.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.395</text>
+</g>
+<rect x="0.00" y="249.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="266.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">codex</text>
+<text x="10.00" y="297.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">gpt-5.4-mini</text>
+<text x="238.00" y="297.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">—</text>
+<g data-field="series.gamedev.rows.6.metrics.core" data-value="48.1" data-max="100" data-span="110.5">
+<rect x="258.00" y="302.00" width="53.151" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="366.50" y="297.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">48.1</text>
+</g>
+<g data-field="series.gamedev.rows.6.metrics.full" data-value="36.9" data-max="100" data-span="110.5">
+<rect x="376.50" y="302.00" width="40.774" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="485.00" y="297.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">36.9</text>
+</g>
+<g data-field="series.gamedev.rows.6.metrics.median_tokens_k" data-value="329.0">
+<text x="603.50" y="297.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">329.0</text>
+</g>
+<g data-field="series.gamedev.rows.6.metrics.median_cost_usd" data-value="0.279">
+<text x="722.00" y="297.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.279</text>
+</g>
+<text x="10.00" y="327.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">gpt-5.4-mini</text>
+<text x="238.00" y="327.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">S</text>
+<g data-field="series.gamedev.rows.7.metrics.core" data-value="46.1" data-max="100" data-span="110.5">
+<rect x="258.00" y="332.00" width="50.941" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="366.50" y="327.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">46.1</text>
+</g>
+<g data-field="series.gamedev.rows.7.metrics.full" data-value="37.8" data-max="100" data-span="110.5">
+<rect x="376.50" y="332.00" width="41.769" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="485.00" y="327.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">37.8</text>
+</g>
+<g data-field="series.gamedev.rows.7.metrics.median_tokens_k" data-value="546.0">
+<text x="603.50" y="327.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">546.0</text>
+</g>
+<g data-field="series.gamedev.rows.7.metrics.median_cost_usd" data-value="0.418">
+<text x="722.00" y="327.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.418</text>
+</g>
+<text x="10.00" y="357.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">gpt-5.4-mini</text>
+<text x="238.00" y="357.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">V</text>
+<g data-field="series.gamedev.rows.8.metrics.core" data-value="52.6" data-max="100" data-span="110.5">
+<rect x="258.00" y="362.00" width="58.123" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="366.50" y="357.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">52.6</text>
+</g>
+<g data-field="series.gamedev.rows.8.metrics.full" data-value="43.2" data-max="100" data-span="110.5">
+<rect x="376.50" y="362.00" width="47.736" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="485.00" y="357.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">43.2</text>
+</g>
+<g data-field="series.gamedev.rows.8.metrics.median_tokens_k" data-value="848.0">
+<text x="603.50" y="357.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">848.0</text>
+</g>
+<g data-field="series.gamedev.rows.8.metrics.median_cost_usd" data-value="0.612">
+<text x="722.00" y="357.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.612</text>
+</g>
+<text x="10.00" y="387.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">gpt-5.4-mini</text>
+<text x="238.00" y="387.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">SV</text>
+<g data-field="series.gamedev.rows.9.metrics.core" data-value="48.7" data-max="100" data-span="110.5">
+<rect x="258.00" y="392.00" width="53.814" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="366.50" y="387.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">48.7</text>
+</g>
+<g data-field="series.gamedev.rows.9.metrics.full" data-value="39.0" data-max="100" data-span="110.5">
+<rect x="376.50" y="392.00" width="43.095" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="485.00" y="387.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">39.0</text>
+</g>
+<g data-field="series.gamedev.rows.9.metrics.median_tokens_k" data-value="786.0">
+<text x="603.50" y="387.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">786.0</text>
+</g>
+<g data-field="series.gamedev.rows.9.metrics.median_cost_usd" data-value="0.581">
+<text x="722.00" y="387.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.581</text>
+</g>
+<text x="10.00" y="417.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">gpt-5.4</text>
+<text x="238.00" y="417.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">—</text>
+<g data-field="series.gamedev.rows.10.metrics.core" data-value="49.4" data-max="100" data-span="110.5">
+<rect x="258.00" y="422.00" width="54.587" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="366.50" y="417.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">49.4</text>
+</g>
+<g data-field="series.gamedev.rows.10.metrics.full" data-value="41.1" data-max="100" data-span="110.5">
+<rect x="376.50" y="422.00" width="45.416" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="485.00" y="417.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">41.1</text>
+</g>
+<g data-field="series.gamedev.rows.10.metrics.median_tokens_k" data-value="188.0">
+<text x="603.50" y="417.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">188.0</text>
+</g>
+<g data-field="series.gamedev.rows.10.metrics.median_cost_usd" data-value="0.156">
+<text x="722.00" y="417.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.156</text>
+</g>
+<text x="10.00" y="447.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">gpt-5.4</text>
+<text x="238.00" y="447.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">SV</text>
+<g data-field="series.gamedev.rows.11.metrics.core" data-value="56.5" data-max="100" data-span="110.5">
+<rect x="258.00" y="452.00" width="62.432" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="366.50" y="447.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">56.5</text>
+</g>
+<g data-field="series.gamedev.rows.11.metrics.full" data-value="52.0" data-max="100" data-span="110.5">
+<rect x="376.50" y="452.00" width="57.460" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="485.00" y="447.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">52.0</text>
+</g>
+<g data-field="series.gamedev.rows.11.metrics.median_tokens_k" data-value="865.0">
+<text x="603.50" y="447.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">865.0</text>
+</g>
+<g data-field="series.gamedev.rows.11.metrics.median_cost_usd" data-value="0.522">
+<text x="722.00" y="447.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.522</text>
+</g>
+<rect x="0.00" y="460.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="477.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">gemini-cli</text>
+<text x="10.00" y="508.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">gemini-3-flash-preview</text>
+<text x="238.00" y="508.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">—</text>
+<g data-field="series.gamedev.rows.12.metrics.core" data-value="47.4" data-max="100" data-span="110.5">
+<rect x="258.00" y="513.00" width="52.377" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="366.50" y="508.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">47.4</text>
+</g>
+<g data-field="series.gamedev.rows.12.metrics.full" data-value="45.4" data-max="100" data-span="110.5">
+<rect x="376.50" y="513.00" width="50.167" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="485.00" y="508.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">45.4</text>
+</g>
+<g data-field="series.gamedev.rows.12.metrics.median_tokens_k" data-value="296.0">
+<text x="603.50" y="508.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">296.0</text>
+</g>
+<g data-field="series.gamedev.rows.12.metrics.median_cost_usd" data-value="0.056">
+<text x="722.00" y="508.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.056</text>
+</g>
+<text x="10.00" y="538.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">gemini-3-flash-preview</text>
+<text x="238.00" y="538.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">S</text>
+<g data-field="series.gamedev.rows.13.metrics.core" data-value="48.1" data-max="100" data-span="110.5">
+<rect x="258.00" y="543.00" width="53.151" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="366.50" y="538.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">48.1</text>
+</g>
+<g data-field="series.gamedev.rows.13.metrics.full" data-value="45.4" data-max="100" data-span="110.5">
+<rect x="376.50" y="543.00" width="50.167" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="485.00" y="538.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">45.4</text>
+</g>
+<g data-field="series.gamedev.rows.13.metrics.median_tokens_k" data-value="284.0">
+<text x="603.50" y="538.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">284.0</text>
+</g>
+<g data-field="series.gamedev.rows.13.metrics.median_cost_usd" data-value="0.058">
+<text x="722.00" y="538.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.058</text>
+</g>
+<text x="10.00" y="568.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">gemini-3-flash-preview</text>
+<text x="238.00" y="568.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">V</text>
+<g data-field="series.gamedev.rows.14.metrics.core" data-value="51.9" data-max="100" data-span="110.5">
+<rect x="258.00" y="573.00" width="57.349" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="366.50" y="568.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">51.9</text>
+</g>
+<g data-field="series.gamedev.rows.14.metrics.full" data-value="46.9" data-max="100" data-span="110.5">
+<rect x="376.50" y="573.00" width="51.825" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="485.00" y="568.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">46.9</text>
+</g>
+<g data-field="series.gamedev.rows.14.metrics.median_tokens_k" data-value="464.0">
+<text x="603.50" y="568.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">464.0</text>
+</g>
+<g data-field="series.gamedev.rows.14.metrics.median_cost_usd" data-value="0.082">
+<text x="722.00" y="568.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.082</text>
+</g>
+<text x="10.00" y="598.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">gemini-3-flash-preview</text>
+<text x="238.00" y="598.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">SV</text>
+<g data-field="series.gamedev.rows.15.metrics.core" data-value="50.0" data-max="100" data-span="110.5">
+<rect x="258.00" y="603.00" width="55.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="366.50" y="598.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">50.0</text>
+</g>
+<g data-field="series.gamedev.rows.15.metrics.full" data-value="44.1" data-max="100" data-span="110.5">
+<rect x="376.50" y="603.00" width="48.730" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="485.00" y="598.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">44.1</text>
+</g>
+<g data-field="series.gamedev.rows.15.metrics.median_tokens_k" data-value="582.0">
+<text x="603.50" y="598.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">582.0</text>
+</g>
+<g data-field="series.gamedev.rows.15.metrics.median_cost_usd" data-value="0.098">
+<text x="722.00" y="598.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.098</text>
+</g>
+<text x="10.00" y="628.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">gemini-3-pro-preview</text>
+<text x="238.00" y="628.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">—</text>
+<g data-field="series.gamedev.rows.16.metrics.core" data-value="48.7" data-max="100" data-span="110.5">
+<rect x="258.00" y="633.00" width="53.814" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="366.50" y="628.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">48.7</text>
+</g>
+<g data-field="series.gamedev.rows.16.metrics.full" data-value="50.1" data-max="100" data-span="110.5">
+<rect x="376.50" y="633.00" width="55.361" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="485.00" y="628.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">50.1</text>
+</g>
+<g data-field="series.gamedev.rows.16.metrics.median_tokens_k" data-value="329.0">
+<text x="603.50" y="628.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">329.0</text>
+</g>
+<g data-field="series.gamedev.rows.16.metrics.median_cost_usd" data-value="0.199">
+<text x="722.00" y="628.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.199</text>
+</g>
+<text x="10.00" y="658.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">gemini-3-pro-preview</text>
+<text x="238.00" y="658.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">SV</text>
+<g data-field="series.gamedev.rows.17.metrics.core" data-value="54.5" data-max="100" data-span="110.5">
+<rect x="258.00" y="663.00" width="60.222" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="366.50" y="658.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">54.5</text>
+</g>
+<g data-field="series.gamedev.rows.17.metrics.full" data-value="53.8" data-max="100" data-span="110.5">
+<rect x="376.50" y="663.00" width="59.449" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="485.00" y="658.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">53.8</text>
+</g>
+<g data-field="series.gamedev.rows.17.metrics.median_tokens_k" data-value="492.0">
+<text x="603.50" y="658.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">492.0</text>
+</g>
+<g data-field="series.gamedev.rows.17.metrics.median_cost_usd" data-value="0.265">
+<text x="722.00" y="658.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.265</text>
+</g>
+<rect x="0.00" y="671.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="688.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">openhands</text>
+<text x="10.00" y="719.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Haiku 4.5 (20251001)</text>
+<text x="238.00" y="719.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">—</text>
+<g data-field="series.gamedev.rows.18.metrics.core" data-value="22.7" data-max="100" data-span="110.5">
+<rect x="258.00" y="724.00" width="25.084" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="366.50" y="719.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">22.7</text>
+</g>
+<g data-field="series.gamedev.rows.18.metrics.full" data-value="15.6" data-max="100" data-span="110.5">
+<rect x="376.50" y="724.00" width="17.238" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="485.00" y="719.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">15.6</text>
+</g>
+<g data-field="series.gamedev.rows.18.metrics.median_tokens_k" data-value="1433.0">
+<text x="603.50" y="719.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1,433.0</text>
+</g>
+<g data-field="series.gamedev.rows.18.metrics.median_cost_usd" data-value="0.354">
+<text x="722.00" y="719.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.354</text>
+</g>
+<text x="10.00" y="749.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Haiku 4.5 (20251001)</text>
+<text x="238.00" y="749.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">SV</text>
+<g data-field="series.gamedev.rows.19.metrics.core" data-value="27.9" data-max="100" data-span="110.5">
+<rect x="258.00" y="754.00" width="30.829" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="366.50" y="749.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">27.9</text>
+</g>
+<g data-field="series.gamedev.rows.19.metrics.full" data-value="17.7" data-max="100" data-span="110.5">
+<rect x="376.50" y="754.00" width="19.558" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="485.00" y="749.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">17.7</text>
+</g>
+<g data-field="series.gamedev.rows.19.metrics.median_tokens_k" data-value="1853.0">
+<text x="603.50" y="749.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1,853.0</text>
+</g>
+<g data-field="series.gamedev.rows.19.metrics.median_cost_usd" data-value="0.459">
+<text x="722.00" y="749.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.459</text>
+</g>
+<text x="10.00" y="779.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">gemini-3-flash-preview</text>
+<text x="238.00" y="779.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">—</text>
+<g data-field="series.gamedev.rows.20.metrics.core" data-value="31.8" data-max="100" data-span="110.5">
+<rect x="258.00" y="784.00" width="35.139" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="366.50" y="779.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">31.8</text>
+</g>
+<g data-field="series.gamedev.rows.20.metrics.full" data-value="30.3" data-max="100" data-span="110.5">
+<rect x="376.50" y="784.00" width="33.482" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="485.00" y="779.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">30.3</text>
+</g>
+<g data-field="series.gamedev.rows.20.metrics.median_tokens_k" data-value="350.0">
+<text x="603.50" y="779.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">350.0</text>
+</g>
+<g data-field="series.gamedev.rows.20.metrics.median_cost_usd" data-value="0.119">
+<text x="722.00" y="779.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.119</text>
+</g>
+<text x="10.00" y="809.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">gemini-3-flash-preview</text>
+<text x="238.00" y="809.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">SV</text>
+<g data-field="series.gamedev.rows.21.metrics.core" data-value="36.4" data-max="100" data-span="110.5">
+<rect x="258.00" y="814.00" width="40.222" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="366.50" y="809.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">36.4</text>
+</g>
+<g data-field="series.gamedev.rows.21.metrics.full" data-value="31.8" data-max="100" data-span="110.5">
+<rect x="376.50" y="814.00" width="35.139" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="485.00" y="809.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">31.8</text>
+</g>
+<g data-field="series.gamedev.rows.21.metrics.median_tokens_k" data-value="583.0">
+<text x="603.50" y="809.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">583.0</text>
+</g>
+<g data-field="series.gamedev.rows.21.metrics.median_cost_usd" data-value="0.181">
+<text x="722.00" y="809.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.181</text>
+</g>
+<text x="10.00" y="839.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">gpt-5.4-mini</text>
+<text x="238.00" y="839.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">—</text>
+<g data-field="series.gamedev.rows.22.metrics.core" data-value="44.8" data-max="100" data-span="110.5">
+<rect x="258.00" y="844.00" width="49.504" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="366.50" y="839.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">44.8</text>
+</g>
+<g data-field="series.gamedev.rows.22.metrics.full" data-value="38.4" data-max="100" data-span="110.5">
+<rect x="376.50" y="844.00" width="42.432" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="485.00" y="839.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">38.4</text>
+</g>
+<g data-field="series.gamedev.rows.22.metrics.median_tokens_k" data-value="809.0">
+<text x="603.50" y="839.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">809.0</text>
+</g>
+<g data-field="series.gamedev.rows.22.metrics.median_cost_usd" data-value="0.243">
+<text x="722.00" y="839.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.243</text>
+</g>
+<text x="10.00" y="869.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">gpt-5.4-mini</text>
+<text x="238.00" y="869.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">SV</text>
+<g data-field="series.gamedev.rows.23.metrics.core" data-value="44.8" data-max="100" data-span="110.5">
+<rect x="258.00" y="874.00" width="49.504" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="366.50" y="869.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">44.8</text>
+</g>
+<g data-field="series.gamedev.rows.23.metrics.full" data-value="36.9" data-max="100" data-span="110.5">
+<rect x="376.50" y="874.00" width="40.774" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="485.00" y="869.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">36.9</text>
+</g>
+<g data-field="series.gamedev.rows.23.metrics.median_tokens_k" data-value="1182.0">
+<text x="603.50" y="869.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1,182.0</text>
+</g>
+<g data-field="series.gamedev.rows.23.metrics.median_cost_usd" data-value="0.299">
+<text x="722.00" y="869.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.299</text>
+</g>
+<text x="10.00" y="899.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">kimi-k2.5</text>
+<text x="238.00" y="899.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">—</text>
+<g data-field="series.gamedev.rows.24.metrics.core" data-value="31.2" data-max="100" data-span="110.5">
+<rect x="258.00" y="904.00" width="34.476" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="366.50" y="899.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">31.2</text>
+</g>
+<g data-field="series.gamedev.rows.24.metrics.full" data-value="18.9" data-max="100" data-span="110.5">
+<rect x="376.50" y="904.00" width="20.884" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="485.00" y="899.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">18.9</text>
+</g>
+<g data-field="series.gamedev.rows.24.metrics.median_tokens_k" data-value="245.0">
+<text x="603.50" y="899.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">245.0</text>
+</g>
+<g data-field="series.gamedev.rows.24.metrics.median_cost_usd" data-value="0.07">
+<text x="722.00" y="899.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.070</text>
+</g>
+<text x="10.00" y="929.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">kimi-k2.5</text>
+<text x="238.00" y="929.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">SV</text>
+<g data-field="series.gamedev.rows.25.metrics.core" data-value="31.2" data-max="100" data-span="110.5">
+<rect x="258.00" y="934.00" width="34.476" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="366.50" y="929.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">31.2</text>
+</g>
+<g data-field="series.gamedev.rows.25.metrics.full" data-value="20.7" data-max="100" data-span="110.5">
+<rect x="376.50" y="934.00" width="22.873" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="485.00" y="929.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">20.7</text>
+</g>
+<g data-field="series.gamedev.rows.25.metrics.median_tokens_k" data-value="487.0">
+<text x="603.50" y="929.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">487.0</text>
+</g>
+<g data-field="series.gamedev.rows.25.metrics.median_cost_usd" data-value="0.103">
+<text x="722.00" y="929.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.103</text>
+</g>
+<text x="10.00" y="959.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">qwen3.5-397b</text>
+<text x="238.00" y="959.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">—</text>
+<g data-field="series.gamedev.rows.26.metrics.core" data-value="9.7" data-max="100" data-span="110.5">
+<rect x="258.00" y="964.00" width="10.718" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="366.50" y="959.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">9.7</text>
+</g>
+<g data-field="series.gamedev.rows.26.metrics.full" data-value="5.4" data-max="100" data-span="110.5">
+<rect x="376.50" y="964.00" width="5.967" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="485.00" y="959.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">5.4</text>
+</g>
+<g data-field="series.gamedev.rows.26.metrics.median_tokens_k" data-value="145.0">
+<text x="603.50" y="959.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">145.0</text>
+</g>
+<g data-field="series.gamedev.rows.26.metrics.median_cost_usd" data-value="0.499">
+<text x="722.00" y="959.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.499</text>
+</g>
+<text x="10.00" y="989.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">qwen3.5-397b</text>
+<text x="238.00" y="989.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">SV</text>
+<g data-field="series.gamedev.rows.27.metrics.core" data-value="7.1" data-max="100" data-span="110.5">
+<rect x="258.00" y="994.00" width="7.845" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="366.50" y="989.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">7.1</text>
+</g>
+<g data-field="series.gamedev.rows.27.metrics.full" data-value="5.1" data-max="100" data-span="110.5">
+<rect x="376.50" y="994.00" width="5.635" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="485.00" y="989.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">5.1</text>
+</g>
+<g data-field="series.gamedev.rows.27.metrics.median_tokens_k" data-value="215.0">
+<text x="603.50" y="989.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">215.0</text>
+</g>
+<g data-field="series.gamedev.rows.27.metrics.median_cost_usd" data-value="0.716">
+<text x="722.00" y="989.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.716</text>
+</g>
+</g></svg>

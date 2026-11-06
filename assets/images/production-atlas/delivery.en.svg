@@ -1,0 +1,1261 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="2111" viewBox="0 0 740 2111" role="img" aria-labelledby="title description">
+<title id="title">Commercial 3D releases: four delivery dimensions</title><desc id="description">All 73 sampled Steam editions. Declared minimum storage and RAM in GB, supported language/locale count, and full-audio locale count.</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<text x="334.25" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="middle">Storage GB</text>
+<text x="334.25" y="39.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="middle">n=69 · med 75</text>
+<text x="446.75" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="middle">RAM GB</text>
+<text x="446.75" y="39.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="middle">n=73 · med 8</text>
+<text x="559.25" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="middle">Locales</text>
+<text x="559.25" y="39.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="middle">n=73 · med 14</text>
+<text x="671.75" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="middle">Full audio</text>
+<text x="671.75" y="39.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="middle">n=73 · med 7</text>
+<text x="10.00" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">Steam release / edition</text>
+<path d="M0.00,51.00 L740.00,51.00" stroke="#d8d8d2" fill="none"/>
+<rect x="0.00" y="57.00" width="740.000" height="27.00" fill="#f3f3ef" opacity="1.000"/>
+<text x="10.00" y="76.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">God of War Ragnarök</text>
+<g data-field="storefront.rows.9.minimum_storage_gb" data-value="190.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="81.00" width="99.275" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="76.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">190</text>
+</g>
+<g data-field="storefront.rows.9.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="81.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="76.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.9.locale_count" data-value="22" data-max="30" data-span="104.5">
+<rect x="507.00" y="81.00" width="76.633" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="76.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">22</text>
+</g>
+<g data-field="storefront.rows.9.audio_count" data-value="13" data-max="20" data-span="104.5">
+<rect x="619.50" y="81.00" width="67.925" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="76.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">13</text>
+</g>
+<text x="10.00" y="104.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Final Fantasy XVI</text>
+<g data-field="storefront.rows.18.minimum_storage_gb" data-value="170.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="109.00" width="88.825" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="104.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">170</text>
+</g>
+<g data-field="storefront.rows.18.minimum_ram_gb" data-value="16.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="109.00" width="104.500" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="104.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">16</text>
+</g>
+<g data-field="storefront.rows.18.locale_count" data-value="14" data-max="30" data-span="104.5">
+<rect x="507.00" y="109.00" width="48.767" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="104.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">14</text>
+</g>
+<g data-field="storefront.rows.18.audio_count" data-value="6" data-max="20" data-span="104.5">
+<rect x="619.50" y="109.00" width="31.350" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="104.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">6</text>
+</g>
+<text x="10.00" y="132.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Far Cry 6</text>
+<g data-field="storefront.rows.31.minimum_storage_gb" data-value="170.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="137.00" width="88.825" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="132.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">170</text>
+</g>
+<g data-field="storefront.rows.31.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="137.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="132.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.31.locale_count" data-value="14" data-max="30" data-span="104.5">
+<rect x="507.00" y="137.00" width="48.767" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="132.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">14</text>
+</g>
+<g data-field="storefront.rows.31.audio_count" data-value="7" data-max="20" data-span="104.5">
+<rect x="619.50" y="137.00" width="36.575" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="132.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">7</text>
+</g>
+<text x="10.00" y="160.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Assassin&#x27;s Creed Valhalla</text>
+<g data-field="storefront.rows.28.minimum_storage_gb" data-value="160.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="165.00" width="83.600" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="160.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">160</text>
+</g>
+<g data-field="storefront.rows.28.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="165.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="160.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.28.locale_count" data-value="14" data-max="30" data-span="104.5">
+<rect x="507.00" y="165.00" width="48.767" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="160.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">14</text>
+</g>
+<g data-field="storefront.rows.28.audio_count" data-value="8" data-max="20" data-span="104.5">
+<rect x="619.50" y="165.00" width="41.800" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="160.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<text x="10.00" y="188.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">S.T.A.L.K.E.R. 2</text>
+<g data-field="storefront.rows.57.minimum_storage_gb" data-value="160.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="193.00" width="83.600" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="188.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">160</text>
+</g>
+<g data-field="storefront.rows.57.minimum_ram_gb" data-value="16.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="193.00" width="104.500" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="188.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">16</text>
+</g>
+<g data-field="storefront.rows.57.locale_count" data-value="18" data-max="30" data-span="104.5">
+<rect x="507.00" y="193.00" width="62.700" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="188.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">18</text>
+</g>
+<g data-field="storefront.rows.57.audio_count" data-value="2" data-max="20" data-span="104.5">
+<rect x="619.50" y="193.00" width="10.450" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="188.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">2</text>
+</g>
+<rect x="0.00" y="197.00" width="740.000" height="27.00" fill="#f3f3ef" opacity="1.000"/>
+<text x="10.00" y="216.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">FF VII Rebirth</text>
+<g data-field="storefront.rows.17.minimum_storage_gb" data-value="155.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="221.00" width="80.987" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="216.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">155</text>
+</g>
+<g data-field="storefront.rows.17.minimum_ram_gb" data-value="16.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="221.00" width="104.500" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="216.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">16</text>
+</g>
+<g data-field="storefront.rows.17.locale_count" data-value="11" data-max="30" data-span="104.5">
+<rect x="507.00" y="221.00" width="38.317" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="216.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">11</text>
+</g>
+<g data-field="storefront.rows.17.audio_count" data-value="4" data-max="20" data-span="104.5">
+<rect x="619.50" y="221.00" width="20.900" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="216.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">4</text>
+</g>
+<text x="10.00" y="244.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Jedi: Survivor</text>
+<g data-field="storefront.rows.19.minimum_storage_gb" data-value="155.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="249.00" width="80.987" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="244.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">155</text>
+</g>
+<g data-field="storefront.rows.19.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="249.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="244.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.19.locale_count" data-value="12" data-max="30" data-span="104.5">
+<rect x="507.00" y="249.00" width="41.800" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="244.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">12</text>
+</g>
+<g data-field="storefront.rows.19.audio_count" data-value="9" data-max="20" data-span="104.5">
+<rect x="619.50" y="249.00" width="47.025" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="244.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">9</text>
+</g>
+<text x="10.00" y="272.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Baldur&#x27;s Gate 3</text>
+<g data-field="storefront.rows.2.minimum_storage_gb" data-value="150.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="277.00" width="78.375" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="272.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">150</text>
+</g>
+<g data-field="storefront.rows.2.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="277.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="272.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.2.locale_count" data-value="15" data-max="30" data-span="104.5">
+<rect x="507.00" y="277.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="272.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">15</text>
+</g>
+<g data-field="storefront.rows.2.audio_count" data-value="1" data-max="20" data-span="104.5">
+<rect x="619.50" y="277.00" width="5.225" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="272.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1</text>
+</g>
+<text x="10.00" y="300.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Horizon Forbidden West CE</text>
+<g data-field="storefront.rows.7.minimum_storage_gb" data-value="150.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="305.00" width="78.375" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="300.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">150</text>
+</g>
+<g data-field="storefront.rows.7.minimum_ram_gb" data-value="16.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="305.00" width="104.500" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="300.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">16</text>
+</g>
+<g data-field="storefront.rows.7.locale_count" data-value="25" data-max="30" data-span="104.5">
+<rect x="507.00" y="305.00" width="87.083" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="300.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">25</text>
+</g>
+<g data-field="storefront.rows.7.audio_count" data-value="12" data-max="20" data-span="104.5">
+<rect x="619.50" y="305.00" width="62.700" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="300.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">12</text>
+</g>
+<text x="10.00" y="328.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Flight Simulator 2020</text>
+<g data-field="storefront.rows.35.minimum_storage_gb" data-value="150.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="333.00" width="78.375" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="328.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">150</text>
+</g>
+<g data-field="storefront.rows.35.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="333.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="328.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.35.locale_count" data-value="13" data-max="30" data-span="104.5">
+<rect x="507.00" y="333.00" width="45.283" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="328.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">13</text>
+</g>
+<g data-field="storefront.rows.35.audio_count" data-value="4" data-max="20" data-span="104.5">
+<rect x="619.50" y="333.00" width="20.900" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="328.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">4</text>
+</g>
+<rect x="0.00" y="337.00" width="740.000" height="27.00" fill="#f3f3ef" opacity="1.000"/>
+<text x="10.00" y="356.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Red Dead Redemption 2</text>
+<g data-field="storefront.rows.1.minimum_storage_gb" data-value="150.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="361.00" width="78.375" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="356.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">150</text>
+</g>
+<g data-field="storefront.rows.1.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="361.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="356.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.1.locale_count" data-value="13" data-max="30" data-span="104.5">
+<rect x="507.00" y="361.00" width="45.283" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="356.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">13</text>
+</g>
+<g data-field="storefront.rows.1.audio_count" data-value="1" data-max="20" data-span="104.5">
+<rect x="619.50" y="361.00" width="5.225" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="356.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1</text>
+</g>
+<text x="10.00" y="384.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">The Last of Us II Remastered</text>
+<g data-field="storefront.rows.11.minimum_storage_gb" data-value="150.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="389.00" width="78.375" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="384.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">150</text>
+</g>
+<g data-field="storefront.rows.11.minimum_ram_gb" data-value="16.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="389.00" width="104.500" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="384.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">16</text>
+</g>
+<g data-field="storefront.rows.11.locale_count" data-value="25" data-max="30" data-span="104.5">
+<rect x="507.00" y="389.00" width="87.083" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="384.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">25</text>
+</g>
+<g data-field="storefront.rows.11.audio_count" data-value="13" data-max="20" data-span="104.5">
+<rect x="619.50" y="389.00" width="67.925" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="384.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">13</text>
+</g>
+<text x="10.00" y="412.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Mortal Kombat 1</text>
+<g data-field="storefront.rows.61.minimum_storage_gb" data-value="140.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="417.00" width="73.150" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="412.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">140</text>
+</g>
+<g data-field="storefront.rows.61.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="417.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="412.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.61.locale_count" data-value="13" data-max="30" data-span="104.5">
+<rect x="507.00" y="417.00" width="45.283" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="412.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">13</text>
+</g>
+<g data-field="storefront.rows.61.audio_count" data-value="7" data-max="20" data-span="104.5">
+<rect x="619.50" y="417.00" width="36.575" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="412.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">7</text>
+</g>
+<text x="10.00" y="440.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Horizon Zero Dawn Remastered</text>
+<g data-field="storefront.rows.65.minimum_storage_gb" data-value="135.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="445.00" width="70.537" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="440.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">135</text>
+</g>
+<g data-field="storefront.rows.65.minimum_ram_gb" data-value="16.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="445.00" width="104.500" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="440.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">16</text>
+</g>
+<g data-field="storefront.rows.65.locale_count" data-value="20" data-max="30" data-span="104.5">
+<rect x="507.00" y="445.00" width="69.667" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="440.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">20</text>
+</g>
+<g data-field="storefront.rows.65.audio_count" data-value="11" data-max="20" data-span="104.5">
+<rect x="619.50" y="445.00" width="57.475" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="440.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">11</text>
+</g>
+<text x="10.00" y="468.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Black Myth: Wukong</text>
+<g data-field="storefront.rows.49.minimum_storage_gb" data-value="130.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="473.00" width="67.925" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="468.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">130</text>
+</g>
+<g data-field="storefront.rows.49.minimum_ram_gb" data-value="16.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="473.00" width="104.500" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="468.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">16</text>
+</g>
+<g data-field="storefront.rows.49.locale_count" data-value="15" data-max="30" data-span="104.5">
+<rect x="507.00" y="473.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="468.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">15</text>
+</g>
+<g data-field="storefront.rows.49.audio_count" data-value="2" data-max="20" data-span="104.5">
+<rect x="619.50" y="473.00" width="10.450" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="468.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">2</text>
+</g>
+<rect x="0.00" y="477.00" width="740.000" height="27.00" fill="#f3f3ef" opacity="1.000"/>
+<text x="10.00" y="496.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Forza Motorsport</text>
+<g data-field="storefront.rows.34.minimum_storage_gb" data-value="130.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="501.00" width="67.925" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="496.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">130</text>
+</g>
+<g data-field="storefront.rows.34.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="501.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="496.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.34.locale_count" data-value="21" data-max="30" data-span="104.5">
+<rect x="507.00" y="501.00" width="73.150" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="496.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">21</text>
+</g>
+<g data-field="storefront.rows.34.audio_count" data-value="6" data-max="20" data-span="104.5">
+<rect x="619.50" y="501.00" width="31.350" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="496.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">6</text>
+</g>
+<text x="10.00" y="524.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Uncharted: Legacy of Thieves</text>
+<g data-field="storefront.rows.64.minimum_storage_gb" data-value="126.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="529.00" width="65.835" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="524.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">126</text>
+</g>
+<g data-field="storefront.rows.64.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="529.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="524.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.64.locale_count" data-value="22" data-max="30" data-span="104.5">
+<rect x="507.00" y="529.00" width="76.633" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="524.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">22</text>
+</g>
+<g data-field="storefront.rows.64.audio_count" data-value="13" data-max="20" data-span="104.5">
+<rect x="619.50" y="529.00" width="67.925" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="524.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">13</text>
+</g>
+<text x="10.00" y="552.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GTA V Legacy</text>
+<g data-field="storefront.rows.36.minimum_storage_gb" data-value="125.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="557.00" width="65.312" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="552.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">125</text>
+</g>
+<g data-field="storefront.rows.36.minimum_ram_gb" data-value="4.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="557.00" width="26.125" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="552.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">4</text>
+</g>
+<g data-field="storefront.rows.36.locale_count" data-value="13" data-max="30" data-span="104.5">
+<rect x="507.00" y="557.00" width="45.283" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="552.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">13</text>
+</g>
+<g data-field="storefront.rows.36.audio_count" data-value="1" data-max="20" data-span="104.5">
+<rect x="619.50" y="557.00" width="5.225" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="552.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1</text>
+</g>
+<text x="10.00" y="580.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Starfield</text>
+<g data-field="storefront.rows.3.minimum_storage_gb" data-value="125.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="585.00" width="65.312" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="580.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">125</text>
+</g>
+<g data-field="storefront.rows.3.minimum_ram_gb" data-value="16.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="585.00" width="104.500" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="580.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">16</text>
+</g>
+<g data-field="storefront.rows.3.locale_count" data-value="9" data-max="30" data-span="104.5">
+<rect x="507.00" y="585.00" width="31.350" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="580.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">9</text>
+</g>
+<g data-field="storefront.rows.3.audio_count" data-value="5" data-max="20" data-span="104.5">
+<rect x="619.50" y="585.00" width="26.125" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="580.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">5</text>
+</g>
+<text x="10.00" y="608.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Forza Horizon 5</text>
+<g data-field="storefront.rows.33.minimum_storage_gb" data-value="110.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="613.00" width="57.475" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="608.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">110</text>
+</g>
+<g data-field="storefront.rows.33.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="613.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="608.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.33.locale_count" data-value="16" data-max="30" data-span="104.5">
+<rect x="507.00" y="613.00" width="55.733" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="608.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">16</text>
+</g>
+<g data-field="storefront.rows.33.audio_count" data-value="11" data-max="20" data-span="104.5">
+<rect x="619.50" y="613.00" width="57.475" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="608.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">11</text>
+</g>
+<rect x="0.00" y="617.00" width="740.000" height="27.00" fill="#f3f3ef" opacity="1.000"/>
+<text x="10.00" y="636.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GTA V Enhanced</text>
+<g data-field="storefront.rows.37.minimum_storage_gb" data-value="105.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="641.00" width="54.862" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="636.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">105</text>
+</g>
+<g data-field="storefront.rows.37.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="641.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="636.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.37.locale_count" data-value="13" data-max="30" data-span="104.5">
+<rect x="507.00" y="641.00" width="45.283" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="636.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">13</text>
+</g>
+<g data-field="storefront.rows.37.audio_count" data-value="1" data-max="20" data-span="104.5">
+<rect x="619.50" y="641.00" width="5.225" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="636.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1</text>
+</g>
+<text x="10.00" y="664.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Battlefield 2042</text>
+<g data-field="storefront.rows.41.minimum_storage_gb" data-value="100.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="669.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="664.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">100</text>
+</g>
+<g data-field="storefront.rows.41.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="669.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="664.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.41.locale_count" data-value="14" data-max="30" data-span="104.5">
+<rect x="507.00" y="669.00" width="48.767" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="664.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">14</text>
+</g>
+<g data-field="storefront.rows.41.audio_count" data-value="12" data-max="20" data-span="104.5">
+<rect x="619.50" y="669.00" width="62.700" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="664.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">12</text>
+</g>
+<text x="10.00" y="692.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">DOOM: The Dark Ages</text>
+<g data-field="storefront.rows.39.minimum_storage_gb" data-value="100.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="697.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="692.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">100</text>
+</g>
+<g data-field="storefront.rows.39.minimum_ram_gb" data-value="16.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="697.00" width="104.500" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="692.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">16</text>
+</g>
+<g data-field="storefront.rows.39.locale_count" data-value="15" data-max="30" data-span="104.5">
+<rect x="507.00" y="697.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="692.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">15</text>
+</g>
+<g data-field="storefront.rows.39.audio_count" data-value="10" data-max="20" data-span="104.5">
+<rect x="619.50" y="697.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="692.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">10</text>
+</g>
+<text x="10.00" y="720.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">FF VII Remake Intergrade</text>
+<g data-field="storefront.rows.16.minimum_storage_gb" data-value="100.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="725.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="720.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">100</text>
+</g>
+<g data-field="storefront.rows.16.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="725.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="720.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.16.locale_count" data-value="11" data-max="30" data-span="104.5">
+<rect x="507.00" y="725.00" width="38.317" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="720.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">11</text>
+</g>
+<g data-field="storefront.rows.16.audio_count" data-value="4" data-max="20" data-span="104.5">
+<rect x="619.50" y="725.00" width="20.900" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="720.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">4</text>
+</g>
+<text x="10.00" y="748.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Kingdom Come: Deliverance II</text>
+<g data-field="storefront.rows.47.minimum_storage_gb" data-value="100.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="753.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="748.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">100</text>
+</g>
+<g data-field="storefront.rows.47.minimum_ram_gb" data-value="16.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="753.00" width="104.500" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="748.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">16</text>
+</g>
+<g data-field="storefront.rows.47.locale_count" data-value="15" data-max="30" data-span="104.5">
+<rect x="507.00" y="753.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="748.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">15</text>
+</g>
+<g data-field="storefront.rows.47.audio_count" data-value="6" data-max="20" data-span="104.5">
+<rect x="619.50" y="753.00" width="31.350" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="748.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">6</text>
+</g>
+<rect x="0.00" y="757.00" width="740.000" height="27.00" fill="#f3f3ef" opacity="1.000"/>
+<text x="10.00" y="776.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">TEKKEN 8</text>
+<g data-field="storefront.rows.59.minimum_storage_gb" data-value="100.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="781.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="776.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">100</text>
+</g>
+<g data-field="storefront.rows.59.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="781.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="776.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.59.locale_count" data-value="15" data-max="30" data-span="104.5">
+<rect x="507.00" y="781.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="776.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">15</text>
+</g>
+<g data-field="storefront.rows.59.audio_count" data-value="1" data-max="20" data-span="104.5">
+<rect x="619.50" y="781.00" width="5.225" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="776.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1</text>
+</g>
+<text x="10.00" y="804.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">The Last of Us I</text>
+<g data-field="storefront.rows.10.minimum_storage_gb" data-value="100.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="809.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="804.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">100</text>
+</g>
+<g data-field="storefront.rows.10.minimum_ram_gb" data-value="16.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="809.00" width="104.500" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="804.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">16</text>
+</g>
+<g data-field="storefront.rows.10.locale_count" data-value="25" data-max="30" data-span="104.5">
+<rect x="507.00" y="809.00" width="87.083" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="804.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">25</text>
+</g>
+<g data-field="storefront.rows.10.audio_count" data-value="13" data-max="20" data-span="104.5">
+<rect x="619.50" y="809.00" width="67.925" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="804.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">13</text>
+</g>
+<text x="10.00" y="832.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Avatar: Frontiers of Pandora</text>
+<g data-field="storefront.rows.27.minimum_storage_gb" data-value="90.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="837.00" width="47.025" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="832.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">90</text>
+</g>
+<g data-field="storefront.rows.27.minimum_ram_gb" data-value="16.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="837.00" width="104.500" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="832.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">16</text>
+</g>
+<g data-field="storefront.rows.27.locale_count" data-value="13" data-max="30" data-span="104.5">
+<rect x="507.00" y="837.00" width="45.283" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="832.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">13</text>
+</g>
+<g data-field="storefront.rows.27.audio_count" data-value="5" data-max="20" data-span="104.5">
+<rect x="619.50" y="837.00" width="26.125" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="832.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">5</text>
+</g>
+<text x="10.00" y="860.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Hogwarts Legacy</text>
+<g data-field="storefront.rows.4.minimum_storage_gb" data-value="85.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="865.00" width="44.413" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="860.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">85</text>
+</g>
+<g data-field="storefront.rows.4.minimum_ram_gb" data-value="16.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="865.00" width="104.500" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="860.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">16</text>
+</g>
+<g data-field="storefront.rows.4.locale_count" data-value="14" data-max="30" data-span="104.5">
+<rect x="507.00" y="865.00" width="48.767" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="860.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">14</text>
+</g>
+<g data-field="storefront.rows.4.audio_count" data-value="8" data-max="20" data-span="104.5">
+<rect x="619.50" y="865.00" width="41.800" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="860.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<text x="10.00" y="888.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Death Stranding · Director&#x27;s Cut</text>
+<g data-field="storefront.rows.12.minimum_storage_gb" data-value="80.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="893.00" width="41.800" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="888.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">80</text>
+</g>
+<g data-field="storefront.rows.12.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="893.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="888.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.12.locale_count" data-value="20" data-max="30" data-span="104.5">
+<rect x="507.00" y="893.00" width="69.667" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="888.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">20</text>
+</g>
+<g data-field="storefront.rows.12.audio_count" data-value="12" data-max="20" data-span="104.5">
+<rect x="619.50" y="893.00" width="62.700" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="888.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">12</text>
+</g>
+<rect x="0.00" y="897.00" width="740.000" height="27.00" fill="#f3f3ef" opacity="1.000"/>
+<text x="10.00" y="916.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">DOOM Eternal</text>
+<g data-field="storefront.rows.38.minimum_storage_gb" data-value="80.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="921.00" width="41.800" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="916.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">80</text>
+</g>
+<g data-field="storefront.rows.38.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="921.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="916.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.38.locale_count" data-value="13" data-max="30" data-span="104.5">
+<rect x="507.00" y="921.00" width="45.283" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="916.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">13</text>
+</g>
+<g data-field="storefront.rows.38.audio_count" data-value="10" data-max="20" data-span="104.5">
+<rect x="619.50" y="921.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="916.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">10</text>
+</g>
+<text x="10.00" y="944.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">REMNANT II</text>
+<g data-field="storefront.rows.55.minimum_storage_gb" data-value="80.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="949.00" width="41.800" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="944.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">80</text>
+</g>
+<g data-field="storefront.rows.55.minimum_ram_gb" data-value="16.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="949.00" width="104.500" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="944.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">16</text>
+</g>
+<g data-field="storefront.rows.55.locale_count" data-value="10" data-max="30" data-span="104.5">
+<rect x="507.00" y="949.00" width="34.833" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="944.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">10</text>
+</g>
+<g data-field="storefront.rows.55.audio_count" data-value="7" data-max="20" data-span="104.5">
+<rect x="619.50" y="949.00" width="36.575" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="944.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">7</text>
+</g>
+<text x="10.00" y="972.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Ghost of Tsushima DC</text>
+<g data-field="storefront.rows.15.minimum_storage_gb" data-value="75.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="977.00" width="39.188" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="972.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">75</text>
+</g>
+<g data-field="storefront.rows.15.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="977.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="972.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.15.locale_count" data-value="26" data-max="30" data-span="104.5">
+<rect x="507.00" y="977.00" width="90.567" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="972.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">26</text>
+</g>
+<g data-field="storefront.rows.15.audio_count" data-value="11" data-max="20" data-span="104.5">
+<rect x="619.50" y="977.00" width="57.475" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="972.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">11</text>
+</g>
+<text x="10.00" y="1000.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Ratchet &amp; Clank: Rift Apart</text>
+<g data-field="storefront.rows.67.minimum_storage_gb" data-value="75.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="1005.00" width="39.188" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="1000.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">75</text>
+</g>
+<g data-field="storefront.rows.67.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="1005.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="1000.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.67.locale_count" data-value="25" data-max="30" data-span="104.5">
+<rect x="507.00" y="1005.00" width="87.083" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="1000.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">25</text>
+</g>
+<g data-field="storefront.rows.67.audio_count" data-value="16" data-max="20" data-span="104.5">
+<rect x="619.50" y="1005.00" width="83.600" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1000.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">16</text>
+</g>
+<text x="10.00" y="1028.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Space Marine 2</text>
+<g data-field="storefront.rows.48.minimum_storage_gb" data-value="75.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="1033.00" width="39.188" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="1028.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">75</text>
+</g>
+<g data-field="storefront.rows.48.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="1033.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="1028.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.48.locale_count" data-value="17" data-max="30" data-span="104.5">
+<rect x="507.00" y="1033.00" width="59.217" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="1028.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">17</text>
+</g>
+<g data-field="storefront.rows.48.audio_count" data-value="7" data-max="20" data-span="104.5">
+<rect x="619.50" y="1033.00" width="36.575" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1028.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">7</text>
+</g>
+<rect x="0.00" y="1037.00" width="740.000" height="27.00" fill="#f3f3ef" opacity="1.000"/>
+<text x="10.00" y="1056.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Cyberpunk 2077</text>
+<g data-field="storefront.rows.0.minimum_storage_gb" data-value="70.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="1061.00" width="36.575" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="1056.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">70</text>
+</g>
+<g data-field="storefront.rows.0.minimum_ram_gb" data-value="12.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="1061.00" width="78.375" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="1056.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">12</text>
+</g>
+<g data-field="storefront.rows.0.locale_count" data-value="19" data-max="30" data-span="104.5">
+<rect x="507.00" y="1061.00" width="66.183" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="1056.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">19</text>
+</g>
+<g data-field="storefront.rows.0.audio_count" data-value="11" data-max="20" data-span="104.5">
+<rect x="619.50" y="1061.00" width="57.475" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1056.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">11</text>
+</g>
+<text x="10.00" y="1084.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Days Gone</text>
+<g data-field="storefront.rows.63.minimum_storage_gb" data-value="70.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="1089.00" width="36.575" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="1084.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">70</text>
+</g>
+<g data-field="storefront.rows.63.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="1089.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="1084.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.63.locale_count" data-value="22" data-max="30" data-span="104.5">
+<rect x="507.00" y="1089.00" width="76.633" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="1084.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">22</text>
+</g>
+<g data-field="storefront.rows.63.audio_count" data-value="11" data-max="20" data-span="104.5">
+<rect x="619.50" y="1089.00" width="57.475" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1084.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">11</text>
+</g>
+<text x="10.00" y="1112.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">God of War</text>
+<g data-field="storefront.rows.8.minimum_storage_gb" data-value="70.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="1117.00" width="36.575" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="1112.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">70</text>
+</g>
+<g data-field="storefront.rows.8.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="1117.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="1112.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.8.locale_count" data-value="18" data-max="30" data-span="104.5">
+<rect x="507.00" y="1117.00" width="62.700" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="1112.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">18</text>
+</g>
+<g data-field="storefront.rows.8.audio_count" data-value="11" data-max="20" data-span="104.5">
+<rect x="619.50" y="1117.00" width="57.475" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1112.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">11</text>
+</g>
+<text x="10.00" y="1140.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Hellblade II</text>
+<g data-field="storefront.rows.50.minimum_storage_gb" data-value="70.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="1145.00" width="36.575" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="1140.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">70</text>
+</g>
+<g data-field="storefront.rows.50.minimum_ram_gb" data-value="16.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="1145.00" width="104.500" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="1140.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">16</text>
+</g>
+<g data-field="storefront.rows.50.locale_count" data-value="27" data-max="30" data-span="104.5">
+<rect x="507.00" y="1145.00" width="94.050" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="1140.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">27</text>
+</g>
+<g data-field="storefront.rows.50.audio_count" data-value="1" data-max="20" data-span="104.5">
+<rect x="619.50" y="1145.00" width="5.225" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1140.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1</text>
+</g>
+<text x="10.00" y="1168.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Kingdom Come: Deliverance</text>
+<g data-field="storefront.rows.46.minimum_storage_gb" data-value="70.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="1173.00" width="36.575" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="1168.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">70</text>
+</g>
+<g data-field="storefront.rows.46.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="1173.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="1168.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.46.locale_count" data-value="14" data-max="30" data-span="104.5">
+<rect x="507.00" y="1173.00" width="48.767" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="1168.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">14</text>
+</g>
+<g data-field="storefront.rows.46.audio_count" data-value="5" data-max="20" data-span="104.5">
+<rect x="619.50" y="1173.00" width="26.125" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1168.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">5</text>
+</g>
+<rect x="0.00" y="1177.00" width="740.000" height="27.00" fill="#f3f3ef" opacity="1.000"/>
+<text x="10.00" y="1196.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Star Wars Outlaws</text>
+<g data-field="storefront.rows.66.minimum_storage_gb" data-value="65.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="1201.00" width="33.962" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="1196.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">65</text>
+</g>
+<g data-field="storefront.rows.66.minimum_ram_gb" data-value="16.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="1201.00" width="104.500" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="1196.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">16</text>
+</g>
+<g data-field="storefront.rows.66.locale_count" data-value="12" data-max="30" data-span="104.5">
+<rect x="507.00" y="1201.00" width="41.800" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="1196.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">12</text>
+</g>
+<g data-field="storefront.rows.66.audio_count" data-value="6" data-max="20" data-span="104.5">
+<rect x="619.50" y="1201.00" width="31.350" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1196.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">6</text>
+</g>
+<text x="10.00" y="1224.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Armored Core VI</text>
+<g data-field="storefront.rows.58.minimum_storage_gb" data-value="60.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="1229.00" width="31.350" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="1224.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">60</text>
+</g>
+<g data-field="storefront.rows.58.minimum_ram_gb" data-value="12.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="1229.00" width="78.375" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="1224.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">12</text>
+</g>
+<g data-field="storefront.rows.58.locale_count" data-value="13" data-max="30" data-span="104.5">
+<rect x="507.00" y="1229.00" width="45.283" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="1224.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">13</text>
+</g>
+<g data-field="storefront.rows.58.audio_count" data-value="2" data-max="20" data-span="104.5">
+<rect x="619.50" y="1229.00" width="10.450" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1224.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">2</text>
+</g>
+<text x="10.00" y="1252.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Dying Light 2</text>
+<g data-field="storefront.rows.45.minimum_storage_gb" data-value="60.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="1257.00" width="31.350" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="1252.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">60</text>
+</g>
+<g data-field="storefront.rows.45.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="1257.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="1252.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.45.locale_count" data-value="17" data-max="30" data-span="104.5">
+<rect x="507.00" y="1257.00" width="59.217" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="1252.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">17</text>
+</g>
+<g data-field="storefront.rows.45.audio_count" data-value="10" data-max="20" data-span="104.5">
+<rect x="619.50" y="1257.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1252.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">10</text>
+</g>
+<text x="10.00" y="1280.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">ELDEN RING</text>
+<g data-field="storefront.rows.5.minimum_storage_gb" data-value="60.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="1285.00" width="31.350" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="1280.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">60</text>
+</g>
+<g data-field="storefront.rows.5.minimum_ram_gb" data-value="12.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="1285.00" width="78.375" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="1280.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">12</text>
+</g>
+<g data-field="storefront.rows.5.locale_count" data-value="15" data-max="30" data-span="104.5">
+<rect x="507.00" y="1285.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="1280.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">15</text>
+</g>
+<g data-field="storefront.rows.5.audio_count" data-value="1" data-max="20" data-span="104.5">
+<rect x="619.50" y="1285.00" width="5.225" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1280.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1</text>
+</g>
+<text x="10.00" y="1308.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">HITMAN World of Assassination</text>
+<g data-field="storefront.rows.62.minimum_storage_gb" data-value="60.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="1313.00" width="31.350" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="1308.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">60</text>
+</g>
+<g data-field="storefront.rows.62.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="1313.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="1308.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.62.locale_count" data-value="9" data-max="30" data-span="104.5">
+<rect x="507.00" y="1313.00" width="31.350" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="1308.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">9</text>
+</g>
+<g data-field="storefront.rows.62.audio_count" data-value="1" data-max="20" data-span="104.5">
+<rect x="619.50" y="1313.00" width="5.225" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1308.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1</text>
+</g>
+<rect x="0.00" y="1317.00" width="740.000" height="27.00" fill="#f3f3ef" opacity="1.000"/>
+<text x="10.00" y="1336.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Returnal</text>
+<g data-field="storefront.rows.68.minimum_storage_gb" data-value="60.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="1341.00" width="31.350" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="1336.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">60</text>
+</g>
+<g data-field="storefront.rows.68.minimum_ram_gb" data-value="16.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="1341.00" width="104.500" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="1336.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">16</text>
+</g>
+<g data-field="storefront.rows.68.locale_count" data-value="23" data-max="30" data-span="104.5">
+<rect x="507.00" y="1341.00" width="80.117" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="1336.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">23</text>
+</g>
+<g data-field="storefront.rows.68.audio_count" data-value="13" data-max="20" data-span="104.5">
+<rect x="619.50" y="1341.00" width="67.925" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1336.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">13</text>
+</g>
+<text x="10.00" y="1364.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Street Fighter 6</text>
+<g data-field="storefront.rows.60.minimum_storage_gb" data-value="60.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="1369.00" width="31.350" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="1364.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">60</text>
+</g>
+<g data-field="storefront.rows.60.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="1369.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="1364.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.60.locale_count" data-value="14" data-max="30" data-span="104.5">
+<rect x="507.00" y="1369.00" width="48.767" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="1364.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">14</text>
+</g>
+<g data-field="storefront.rows.60.audio_count" data-value="2" data-max="20" data-span="104.5">
+<rect x="619.50" y="1369.00" width="10.450" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1364.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">2</text>
+</g>
+<text x="10.00" y="1392.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Witcher 3 · Remastered</text>
+<g data-field="storefront.rows.6.minimum_storage_gb" data-value="60.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="1397.00" width="31.350" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="1392.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">60</text>
+</g>
+<g data-field="storefront.rows.6.minimum_ram_gb" data-value="12.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="1397.00" width="78.375" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="1392.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">12</text>
+</g>
+<g data-field="storefront.rows.6.locale_count" data-value="18" data-max="30" data-span="104.5">
+<rect x="507.00" y="1397.00" width="62.700" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="1392.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">18</text>
+</g>
+<g data-field="storefront.rows.6.audio_count" data-value="9" data-max="20" data-span="104.5">
+<rect x="619.50" y="1397.00" width="47.025" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1392.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">9</text>
+</g>
+<text x="10.00" y="1420.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Metro Exodus</text>
+<g data-field="storefront.rows.40.minimum_storage_gb" data-value="59.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="1425.00" width="30.828" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="1420.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">59</text>
+</g>
+<g data-field="storefront.rows.40.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="1425.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="1420.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.40.locale_count" data-value="15" data-max="30" data-span="104.5">
+<rect x="507.00" y="1425.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="1420.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">15</text>
+</g>
+<g data-field="storefront.rows.40.audio_count" data-value="8" data-max="20" data-span="104.5">
+<rect x="619.50" y="1425.00" width="41.800" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1420.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<text x="10.00" y="1448.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">A Plague Tale: Requiem</text>
+<g data-field="storefront.rows.52.minimum_storage_gb" data-value="55.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="1453.00" width="28.738" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="1448.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">55</text>
+</g>
+<g data-field="storefront.rows.52.minimum_ram_gb" data-value="16.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="1453.00" width="104.500" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="1448.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">16</text>
+</g>
+<g data-field="storefront.rows.52.locale_count" data-value="16" data-max="30" data-span="104.5">
+<rect x="507.00" y="1453.00" width="55.733" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="1448.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">16</text>
+</g>
+<g data-field="storefront.rows.52.audio_count" data-value="5" data-max="20" data-span="104.5">
+<rect x="619.50" y="1453.00" width="26.125" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1448.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">5</text>
+</g>
+<rect x="0.00" y="1457.00" width="740.000" height="27.00" fill="#f3f3ef" opacity="1.000"/>
+<text x="10.00" y="1476.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Detroit: Become Human</text>
+<g data-field="storefront.rows.13.minimum_storage_gb" data-value="55.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="1481.00" width="28.738" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="1476.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">55</text>
+</g>
+<g data-field="storefront.rows.13.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="1481.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="1476.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.13.locale_count" data-value="24" data-max="30" data-span="104.5">
+<rect x="507.00" y="1481.00" width="83.600" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="1476.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">24</text>
+</g>
+<g data-field="storefront.rows.13.audio_count" data-value="12" data-max="20" data-span="104.5">
+<rect x="619.50" y="1481.00" width="62.700" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1476.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">12</text>
+</g>
+<text x="10.00" y="1504.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Jedi: Fallen Order</text>
+<g data-field="storefront.rows.20.minimum_storage_gb" data-value="55.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="1509.00" width="28.738" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="1504.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">55</text>
+</g>
+<g data-field="storefront.rows.20.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="1509.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="1504.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.20.locale_count" data-value="13" data-max="30" data-span="104.5">
+<rect x="507.00" y="1509.00" width="45.283" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="1504.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">13</text>
+</g>
+<g data-field="storefront.rows.20.audio_count" data-value="10" data-max="20" data-span="104.5">
+<rect x="619.50" y="1509.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1504.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">10</text>
+</g>
+<text x="10.00" y="1532.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Monster Hunter: World</text>
+<g data-field="storefront.rows.24.minimum_storage_gb" data-value="52.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="1537.00" width="27.170" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="1532.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">52</text>
+</g>
+<g data-field="storefront.rows.24.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="1537.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="1532.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.24.locale_count" data-value="14" data-max="30" data-span="104.5">
+<rect x="507.00" y="1537.00" width="48.767" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="1532.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">14</text>
+</g>
+<g data-field="storefront.rows.24.audio_count" data-value="6" data-max="20" data-span="104.5">
+<rect x="619.50" y="1537.00" width="31.350" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1532.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">6</text>
+</g>
+<text x="10.00" y="1560.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">A Plague Tale: Innocence</text>
+<g data-field="storefront.rows.53.minimum_storage_gb" data-value="50.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="1565.00" width="26.125" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="1560.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">50</text>
+</g>
+<g data-field="storefront.rows.53.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="1565.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="1560.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.53.locale_count" data-value="14" data-max="30" data-span="104.5">
+<rect x="507.00" y="1565.00" width="48.767" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="1560.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">14</text>
+</g>
+<g data-field="storefront.rows.53.audio_count" data-value="3" data-max="20" data-span="104.5">
+<rect x="619.50" y="1565.00" width="15.675" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1560.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">3</text>
+</g>
+<text x="10.00" y="1588.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Battlefield 1</text>
+<g data-field="storefront.rows.43.minimum_storage_gb" data-value="50.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="1593.00" width="26.125" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="1588.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">50</text>
+</g>
+<g data-field="storefront.rows.43.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="1593.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="1588.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.43.locale_count" data-value="13" data-max="30" data-span="104.5">
+<rect x="507.00" y="1593.00" width="45.283" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="1588.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">13</text>
+</g>
+<g data-field="storefront.rows.43.audio_count" data-value="9" data-max="20" data-span="104.5">
+<rect x="619.50" y="1593.00" width="47.025" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1588.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">9</text>
+</g>
+<rect x="0.00" y="1597.00" width="740.000" height="27.00" fill="#f3f3ef" opacity="1.000"/>
+<text x="10.00" y="1616.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Battlefield V</text>
+<g data-field="storefront.rows.42.minimum_storage_gb" data-value="50.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="1621.00" width="26.125" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="1616.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">50</text>
+</g>
+<g data-field="storefront.rows.42.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="1621.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="1616.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.42.locale_count" data-value="14" data-max="30" data-span="104.5">
+<rect x="507.00" y="1621.00" width="48.767" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="1616.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">14</text>
+</g>
+<g data-field="storefront.rows.42.audio_count" data-value="9" data-max="20" data-span="104.5">
+<rect x="619.50" y="1621.00" width="47.025" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1616.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">9</text>
+</g>
+<text x="10.00" y="1644.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Dead Space</text>
+<g data-field="storefront.rows.69.minimum_storage_gb" data-value="50.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="1649.00" width="26.125" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="1644.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">50</text>
+</g>
+<g data-field="storefront.rows.69.minimum_ram_gb" data-value="16.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="1649.00" width="104.500" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="1644.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">16</text>
+</g>
+<g data-field="storefront.rows.69.locale_count" data-value="12" data-max="30" data-span="104.5">
+<rect x="507.00" y="1649.00" width="41.800" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="1644.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">12</text>
+</g>
+<g data-field="storefront.rows.69.audio_count" data-value="7" data-max="20" data-span="104.5">
+<rect x="619.50" y="1649.00" width="36.575" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1644.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">7</text>
+</g>
+<text x="10.00" y="1672.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Lies of P</text>
+<g data-field="storefront.rows.56.minimum_storage_gb" data-value="50.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="1677.00" width="26.125" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="1672.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">50</text>
+</g>
+<g data-field="storefront.rows.56.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="1677.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="1672.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.56.locale_count" data-value="12" data-max="30" data-span="104.5">
+<rect x="507.00" y="1677.00" width="41.800" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="1672.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">12</text>
+</g>
+<g data-field="storefront.rows.56.audio_count" data-value="1" data-max="20" data-span="104.5">
+<rect x="619.50" y="1677.00" width="5.225" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1672.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1</text>
+</g>
+<text x="10.00" y="1700.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Flight Simulator 2024</text>
+<g data-field="storefront.rows.71.minimum_storage_gb" data-value="50.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="1705.00" width="26.125" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="1700.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">50</text>
+</g>
+<g data-field="storefront.rows.71.minimum_ram_gb" data-value="16.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="1705.00" width="104.500" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="1700.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">16</text>
+</g>
+<g data-field="storefront.rows.71.locale_count" data-value="18" data-max="30" data-span="104.5">
+<rect x="507.00" y="1705.00" width="62.700" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="1700.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">18</text>
+</g>
+<g data-field="storefront.rows.71.audio_count" data-value="18" data-max="20" data-span="104.5">
+<rect x="619.50" y="1705.00" width="94.050" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1700.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">18</text>
+</g>
+<text x="10.00" y="1728.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Assassin&#x27;s Creed Odyssey</text>
+<g data-field="storefront.rows.29.minimum_storage_gb" data-value="46.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="1733.00" width="24.035" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="1728.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">46+</text>
+</g>
+<g data-field="storefront.rows.29.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="1733.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="1728.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.29.locale_count" data-value="15" data-max="30" data-span="104.5">
+<rect x="507.00" y="1733.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="1728.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">15</text>
+</g>
+<g data-field="storefront.rows.29.audio_count" data-value="8" data-max="20" data-span="104.5">
+<rect x="619.50" y="1733.00" width="41.800" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1728.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<rect x="0.00" y="1737.00" width="740.000" height="27.00" fill="#f3f3ef" opacity="1.000"/>
+<text x="10.00" y="1756.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Lords of the Fallen</text>
+<g data-field="storefront.rows.54.minimum_storage_gb" data-value="45.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="1761.00" width="23.512" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="1756.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">45</text>
+</g>
+<g data-field="storefront.rows.54.minimum_ram_gb" data-value="12.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="1761.00" width="78.375" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="1756.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">12</text>
+</g>
+<g data-field="storefront.rows.54.locale_count" data-value="13" data-max="30" data-span="104.5">
+<rect x="507.00" y="1761.00" width="45.283" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="1756.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">13</text>
+</g>
+<g data-field="storefront.rows.54.audio_count" data-value="1" data-max="20" data-span="104.5">
+<rect x="619.50" y="1761.00" width="5.225" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1756.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1</text>
+</g>
+<text x="10.00" y="1784.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Titanfall 2</text>
+<g data-field="storefront.rows.44.minimum_storage_gb" data-value="45.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="1789.00" width="23.512" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="1784.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">45</text>
+</g>
+<g data-field="storefront.rows.44.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="1789.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="1784.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.44.locale_count" data-value="10" data-max="30" data-span="104.5">
+<rect x="507.00" y="1789.00" width="34.833" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="1784.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">10</text>
+</g>
+<g data-field="storefront.rows.44.audio_count" data-value="10" data-max="20" data-span="104.5">
+<rect x="619.50" y="1789.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1784.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">10</text>
+</g>
+<text x="10.00" y="1812.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Control Ultimate</text>
+<g data-field="storefront.rows.14.minimum_storage_gb" data-value="42.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="1817.00" width="21.945" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="1812.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">42</text>
+</g>
+<g data-field="storefront.rows.14.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="1817.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="1812.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.14.locale_count" data-value="13" data-max="30" data-span="104.5">
+<rect x="507.00" y="1817.00" width="45.283" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="1812.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">13</text>
+</g>
+<g data-field="storefront.rows.14.audio_count" data-value="4" data-max="20" data-span="104.5">
+<rect x="619.50" y="1817.00" width="20.900" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1812.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">4</text>
+</g>
+<text x="10.00" y="1840.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Assassin&#x27;s Creed Mirage</text>
+<g data-field="storefront.rows.30.minimum_storage_gb" data-value="40.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="1845.00" width="20.900" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="1840.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">40</text>
+</g>
+<g data-field="storefront.rows.30.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="1845.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="1840.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.30.locale_count" data-value="14" data-max="30" data-span="104.5">
+<rect x="507.00" y="1845.00" width="48.767" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="1840.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">14</text>
+</g>
+<g data-field="storefront.rows.30.audio_count" data-value="8" data-max="20" data-span="104.5">
+<rect x="619.50" y="1845.00" width="41.800" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1840.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<text x="10.00" y="1868.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Far Cry 5</text>
+<g data-field="storefront.rows.32.minimum_storage_gb" data-value="40.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="1873.00" width="20.900" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="1868.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">40</text>
+</g>
+<g data-field="storefront.rows.32.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="1873.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="1868.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.32.locale_count" data-value="15" data-max="30" data-span="104.5">
+<rect x="507.00" y="1873.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="1868.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">15</text>
+</g>
+<g data-field="storefront.rows.32.audio_count" data-value="8" data-max="20" data-span="104.5">
+<rect x="619.50" y="1873.00" width="41.800" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1868.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<rect x="0.00" y="1877.00" width="740.000" height="27.00" fill="#f3f3ef" opacity="1.000"/>
+<text x="10.00" y="1896.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">MONSTER HUNTER RISE</text>
+<g data-field="storefront.rows.25.minimum_storage_gb" data-value="36.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="1901.00" width="18.810" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="1896.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">36</text>
+</g>
+<g data-field="storefront.rows.25.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="1901.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="1896.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.25.locale_count" data-value="14" data-max="30" data-span="104.5">
+<rect x="507.00" y="1901.00" width="48.767" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="1896.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">14</text>
+</g>
+<g data-field="storefront.rows.25.audio_count" data-value="2" data-max="20" data-span="104.5">
+<rect x="619.50" y="1901.00" width="10.450" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1896.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">2</text>
+</g>
+<text x="10.00" y="1924.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Hellblade: Senua’s Sacrifice</text>
+<g data-field="storefront.rows.51.minimum_storage_gb" data-value="30.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="1929.00" width="15.675" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="1924.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">30</text>
+</g>
+<g data-field="storefront.rows.51.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="1929.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="1924.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.51.locale_count" data-value="20" data-max="30" data-span="104.5">
+<rect x="507.00" y="1929.00" width="69.667" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="1924.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">20</text>
+</g>
+<g data-field="storefront.rows.51.audio_count" data-value="1" data-max="20" data-span="104.5">
+<rect x="619.50" y="1929.00" width="5.225" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1924.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1</text>
+</g>
+<text x="10.00" y="1952.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Metal Gear Solid V</text>
+<g data-field="storefront.rows.72.minimum_storage_gb" data-value="28.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="1957.00" width="14.630" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="1952.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">28</text>
+</g>
+<g data-field="storefront.rows.72.minimum_ram_gb" data-value="4.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="1957.00" width="26.125" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="1952.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">4</text>
+</g>
+<g data-field="storefront.rows.72.locale_count" data-value="8" data-max="30" data-span="104.5">
+<rect x="507.00" y="1957.00" width="27.867" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="1952.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.72.audio_count" data-value="2" data-max="20" data-span="104.5">
+<rect x="619.50" y="1957.00" width="10.450" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1952.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">2</text>
+</g>
+<text x="10.00" y="1980.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Resident Evil 2</text>
+<g data-field="storefront.rows.23.minimum_storage_gb" data-value="26.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="1985.00" width="13.585" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="1980.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">26</text>
+</g>
+<g data-field="storefront.rows.23.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="1985.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="1980.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.23.locale_count" data-value="15" data-max="30" data-span="104.5">
+<rect x="507.00" y="1985.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="1980.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">15</text>
+</g>
+<g data-field="storefront.rows.23.audio_count" data-value="7" data-max="20" data-span="104.5">
+<rect x="619.50" y="1985.00" width="36.575" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="1980.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">7</text>
+</g>
+<text x="10.00" y="2008.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">No Man&#x27;s Sky</text>
+<g data-field="storefront.rows.70.minimum_storage_gb" data-value="15.0" data-max="200" data-span="104.5">
+<rect x="282.00" y="2013.00" width="7.838" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="384.50" y="2008.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">15</text>
+</g>
+<g data-field="storefront.rows.70.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="2013.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="2008.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.70.locale_count" data-value="14" data-max="30" data-span="104.5">
+<rect x="507.00" y="2013.00" width="48.767" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="2008.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">14</text>
+</g>
+<g data-field="storefront.rows.70.audio_count" data-value="13" data-max="20" data-span="104.5">
+<rect x="619.50" y="2013.00" width="67.925" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="2008.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">13</text>
+</g>
+<rect x="0.00" y="2017.00" width="740.000" height="27.00" fill="#f3f3ef" opacity="1.000"/>
+<text x="10.00" y="2036.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Dragon&#x27;s Dogma 2</text>
+<text x="384.50" y="2036.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">—</text>
+<g data-field="storefront.rows.26.minimum_ram_gb" data-value="16.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="2041.00" width="104.500" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="2036.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">16</text>
+</g>
+<g data-field="storefront.rows.26.locale_count" data-value="14" data-max="30" data-span="104.5">
+<rect x="507.00" y="2041.00" width="48.767" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="2036.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">14</text>
+</g>
+<g data-field="storefront.rows.26.audio_count" data-value="2" data-max="20" data-span="104.5">
+<rect x="619.50" y="2041.00" width="10.450" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="2036.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">2</text>
+</g>
+<text x="10.00" y="2064.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Resident Evil 4</text>
+<text x="384.50" y="2064.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">—</text>
+<g data-field="storefront.rows.21.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="2069.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="2064.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.21.locale_count" data-value="14" data-max="30" data-span="104.5">
+<rect x="507.00" y="2069.00" width="48.767" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="2064.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">14</text>
+</g>
+<g data-field="storefront.rows.21.audio_count" data-value="10" data-max="20" data-span="104.5">
+<rect x="619.50" y="2069.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="2064.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">10</text>
+</g>
+<text x="10.00" y="2092.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Resident Evil Village</text>
+<text x="384.50" y="2092.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">—</text>
+<g data-field="storefront.rows.22.minimum_ram_gb" data-value="8.0" data-max="16" data-span="104.5">
+<rect x="394.50" y="2097.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="497.00" y="2092.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8</text>
+</g>
+<g data-field="storefront.rows.22.locale_count" data-value="15" data-max="30" data-span="104.5">
+<rect x="507.00" y="2097.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="609.50" y="2092.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">15</text>
+</g>
+<g data-field="storefront.rows.22.audio_count" data-value="10" data-max="20" data-span="104.5">
+<rect x="619.50" y="2097.00" width="52.250" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="2092.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">10</text>
+</g>
+</g></svg>

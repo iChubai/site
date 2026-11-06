@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="362" viewBox="0 0 740 362" role="img" aria-labelledby="title description">
+<title id="title">GameCraft 的五个 rubric 维度评分</title><desc id="description">Rubric dimensions are mean scores out of 100, not strict task-success rates.</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<rect x="0.00" y="0.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="17.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">GameCraft-Bench · 140 项任务 · rubric /100</text>
+<text x="288.80" y="48.00" font-size="13" fill="#202020" font-weight="700" text-anchor="middle">总分</text>
+<text x="386.40" y="48.00" font-size="13" fill="#202020" font-weight="700" text-anchor="middle">机制</text>
+<text x="484.00" y="48.00" font-size="13" fill="#202020" font-weight="700" text-anchor="middle">深度</text>
+<text x="581.60" y="48.00" font-size="13" fill="#202020" font-weight="700" text-anchor="middle">功能视觉</text>
+<text x="679.20" y="48.00" font-size="13" fill="#202020" font-weight="700" text-anchor="middle">艺术</text>
+<text x="10.00" y="75.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Opus-4.7 high</text>
+<text x="10.00" y="92.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">Claude Code</text>
+<g data-field="series.craft.rows.0.metrics.overall" data-value="41.46" data-max="100" data-span="89.6">
+<rect x="244.00" y="82.00" width="37.148" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="331.60" y="77.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">41.5</text>
+</g>
+<g data-field="series.craft.rows.0.metrics.mechanics" data-value="55.34" data-max="100" data-span="89.6">
+<rect x="341.60" y="82.00" width="49.585" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="429.20" y="77.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">55.3</text>
+</g>
+<g data-field="series.craft.rows.0.metrics.depth" data-value="39.48" data-max="100" data-span="89.6">
+<rect x="439.20" y="82.00" width="35.374" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="526.80" y="77.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">39.5</text>
+</g>
+<g data-field="series.craft.rows.0.metrics.visuals" data-value="42.78" data-max="100" data-span="89.6">
+<rect x="536.80" y="82.00" width="38.331" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="624.40" y="77.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">42.8</text>
+</g>
+<g data-field="series.craft.rows.0.metrics.art" data-value="36.86" data-max="100" data-span="89.6">
+<rect x="634.40" y="82.00" width="33.027" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="77.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">36.9</text>
+</g>
+<text x="10.00" y="117.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">MiMo-V2.5-Pro</text>
+<text x="10.00" y="134.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">Claude Code</text>
+<g data-field="series.craft.rows.1.metrics.overall" data-value="24.1" data-max="100" data-span="89.6">
+<rect x="244.00" y="124.00" width="21.594" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="331.60" y="119.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">24.1</text>
+</g>
+<g data-field="series.craft.rows.1.metrics.mechanics" data-value="32.33" data-max="100" data-span="89.6">
+<rect x="341.60" y="124.00" width="28.968" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="429.20" y="119.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">32.3</text>
+</g>
+<g data-field="series.craft.rows.1.metrics.depth" data-value="22.59" data-max="100" data-span="89.6">
+<rect x="439.20" y="124.00" width="20.241" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="526.80" y="119.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">22.6</text>
+</g>
+<g data-field="series.craft.rows.1.metrics.visuals" data-value="27.45" data-max="100" data-span="89.6">
+<rect x="536.80" y="124.00" width="24.595" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="624.40" y="119.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">27.4</text>
+</g>
+<g data-field="series.craft.rows.1.metrics.art" data-value="20.65" data-max="100" data-span="89.6">
+<rect x="634.40" y="124.00" width="18.502" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="119.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">20.6</text>
+</g>
+<text x="10.00" y="159.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GPT-5.5 high</text>
+<text x="10.00" y="176.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">Codex</text>
+<g data-field="series.craft.rows.2.metrics.overall" data-value="39.49" data-max="100" data-span="89.6">
+<rect x="244.00" y="166.00" width="35.383" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="331.60" y="161.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">39.5</text>
+</g>
+<g data-field="series.craft.rows.2.metrics.mechanics" data-value="54.36" data-max="100" data-span="89.6">
+<rect x="341.60" y="166.00" width="48.707" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="429.20" y="161.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">54.4</text>
+</g>
+<g data-field="series.craft.rows.2.metrics.depth" data-value="38.61" data-max="100" data-span="89.6">
+<rect x="439.20" y="166.00" width="34.595" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="526.80" y="161.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">38.6</text>
+</g>
+<g data-field="series.craft.rows.2.metrics.visuals" data-value="41.84" data-max="100" data-span="89.6">
+<rect x="536.80" y="166.00" width="37.489" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="624.40" y="161.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">41.8</text>
+</g>
+<g data-field="series.craft.rows.2.metrics.art" data-value="32.94" data-max="100" data-span="89.6">
+<rect x="634.40" y="166.00" width="29.514" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="161.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">32.9</text>
+</g>
+<text x="10.00" y="201.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">DeepSeek-V4-Pro</text>
+<text x="10.00" y="218.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">Codex</text>
+<g data-field="series.craft.rows.3.metrics.overall" data-value="2.15" data-max="100" data-span="89.6">
+<rect x="244.00" y="208.00" width="1.926" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="331.60" y="203.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">2.1</text>
+</g>
+<g data-field="series.craft.rows.3.metrics.mechanics" data-value="2.25" data-max="100" data-span="89.6">
+<rect x="341.60" y="208.00" width="2.016" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="429.20" y="203.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">2.2</text>
+</g>
+<g data-field="series.craft.rows.3.metrics.depth" data-value="1.69" data-max="100" data-span="89.6">
+<rect x="439.20" y="208.00" width="1.514" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="526.80" y="203.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1.7</text>
+</g>
+<g data-field="series.craft.rows.3.metrics.visuals" data-value="1.97" data-max="100" data-span="89.6">
+<rect x="536.80" y="208.00" width="1.765" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="624.40" y="203.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">2.0</text>
+</g>
+<g data-field="series.craft.rows.3.metrics.art" data-value="2.63" data-max="100" data-span="89.6">
+<rect x="634.40" y="208.00" width="2.356" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="203.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">2.6</text>
+</g>
+<text x="10.00" y="243.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Kimi-K2.6</text>
+<text x="10.00" y="260.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">Kimi Code</text>
+<g data-field="series.craft.rows.4.metrics.overall" data-value="30.65" data-max="100" data-span="89.6">
+<rect x="244.00" y="250.00" width="27.462" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="331.60" y="245.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">30.6</text>
+</g>
+<g data-field="series.craft.rows.4.metrics.mechanics" data-value="39.76" data-max="100" data-span="89.6">
+<rect x="341.60" y="250.00" width="35.625" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="429.20" y="245.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">39.8</text>
+</g>
+<g data-field="series.craft.rows.4.metrics.depth" data-value="28.07" data-max="100" data-span="89.6">
+<rect x="439.20" y="250.00" width="25.151" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="526.80" y="245.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">28.1</text>
+</g>
+<g data-field="series.craft.rows.4.metrics.visuals" data-value="33.66" data-max="100" data-span="89.6">
+<rect x="536.80" y="250.00" width="30.159" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="624.40" y="245.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">33.7</text>
+</g>
+<g data-field="series.craft.rows.4.metrics.art" data-value="27.99" data-max="100" data-span="89.6">
+<rect x="634.40" y="250.00" width="25.079" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="245.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">28.0</text>
+</g>
+<text x="10.00" y="285.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GLM-5.1</text>
+<text x="10.00" y="302.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">Code Buddy</text>
+<g data-field="series.craft.rows.5.metrics.overall" data-value="18.29" data-max="100" data-span="89.6">
+<rect x="244.00" y="292.00" width="16.388" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="331.60" y="287.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">18.3</text>
+</g>
+<g data-field="series.craft.rows.5.metrics.mechanics" data-value="25.23" data-max="100" data-span="89.6">
+<rect x="341.60" y="292.00" width="22.606" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="429.20" y="287.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">25.2</text>
+</g>
+<g data-field="series.craft.rows.5.metrics.depth" data-value="17.8" data-max="100" data-span="89.6">
+<rect x="439.20" y="292.00" width="15.949" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="526.80" y="287.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">17.8</text>
+</g>
+<g data-field="series.craft.rows.5.metrics.visuals" data-value="21.14" data-max="100" data-span="89.6">
+<rect x="536.80" y="292.00" width="18.941" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="624.40" y="287.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">21.1</text>
+</g>
+<g data-field="series.craft.rows.5.metrics.art" data-value="14.59" data-max="100" data-span="89.6">
+<rect x="634.40" y="292.00" width="13.073" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="287.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">14.6</text>
+</g>
+<text x="10.00" y="327.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">MiniMax-M2.7</text>
+<text x="10.00" y="344.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="start">Code Buddy</text>
+<g data-field="series.craft.rows.6.metrics.overall" data-value="10.95" data-max="100" data-span="89.6">
+<rect x="244.00" y="334.00" width="9.811" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="331.60" y="329.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">10.9</text>
+</g>
+<g data-field="series.craft.rows.6.metrics.mechanics" data-value="14.27" data-max="100" data-span="89.6">
+<rect x="341.60" y="334.00" width="12.786" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="429.20" y="329.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">14.3</text>
+</g>
+<g data-field="series.craft.rows.6.metrics.depth" data-value="9.92" data-max="100" data-span="89.6">
+<rect x="439.20" y="334.00" width="8.888" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="526.80" y="329.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">9.9</text>
+</g>
+<g data-field="series.craft.rows.6.metrics.visuals" data-value="14.92" data-max="100" data-span="89.6">
+<rect x="536.80" y="334.00" width="13.368" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="624.40" y="329.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">14.9</text>
+</g>
+<g data-field="series.craft.rows.6.metrics.art" data-value="8.85" data-max="100" data-span="89.6">
+<rect x="634.40" y="334.00" width="7.930" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="722.00" y="329.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8.8</text>
+</g>
+</g></svg>

@@ -1,0 +1,592 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="899" viewBox="0 0 740 899" role="img" aria-labelledby="title description">
+<title id="title">难度、技能、验收与质量的分布</title><desc id="description">Inclusive quartiles over equally weighted reported configurations; missing values excluded. These are descriptive cohort distributions, not confidence intervals.</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<text x="10.00" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">指标及原始统计单位</text>
+<text x="307.00" y="18.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">n</text>
+<text x="405.00" y="18.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="middle">四分位区间 · 中位数</text>
+<text x="566.00" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">最小</text>
+<text x="646.00" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">中位</text>
+<text x="726.00" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">最大</text>
+<path d="M0.00,31.00 L740.00,31.00" stroke="#d8d8d2" fill="none"/>
+<rect x="0.00" y="39.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="56.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">UnityBench · 32 个编码配置</text>
+<text x="10.00" y="87.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">简单 · 里程碑 %</text>
+<g data-field="summary.records.unity_easy.n" data-value="32">
+<text x="307.00" y="87.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">32</text>
+</g>
+<path d="M320.00,85.00 L490.00,85.00" stroke="#ecece7" fill="none"/>
+<path d="M389.21,85.00 L480.87,85.00" stroke="#60615e" fill="none"/>
+<rect x="451.64" y="79.00" width="22.219" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.unity_easy.metrics.q1" data-value="77.4375"><title>q1: 77.4375</title>
+<path d="M451.64,78.00 L451.64,92.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.unity_easy.metrics.q3" data-value="90.5075"><title>q3: 90.5075</title>
+<path d="M473.86,78.00 L473.86,92.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.unity_easy.metrics.median" data-value="84.845"><title>median: 84.845</title>
+<path d="M464.24,75.00 L464.24,95.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.unity_easy.metrics.minimum" data-value="40.71">
+<text x="566.00" y="87.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">40.71</text>
+</g>
+<g data-field="summary.records.unity_easy.metrics.median" data-value="84.845">
+<text x="646.00" y="87.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">84.84</text>
+</g>
+<g data-field="summary.records.unity_easy.metrics.maximum" data-value="94.63">
+<text x="726.00" y="87.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">94.63</text>
+</g>
+<text x="10.00" y="120.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">中等 · 里程碑 %</text>
+<g data-field="summary.records.unity_medium.n" data-value="32">
+<text x="307.00" y="120.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">32</text>
+</g>
+<path d="M320.00,118.00 L490.00,118.00" stroke="#ecece7" fill="none"/>
+<path d="M358.39,118.00 L446.38,118.00" stroke="#60615e" fill="none"/>
+<rect x="403.75" y="112.00" width="27.825" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.unity_medium.metrics.q1" data-value="49.2675"><title>q1: 49.2675</title>
+<path d="M403.75,111.00 L403.75,125.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.unity_medium.metrics.q3" data-value="65.635"><title>q3: 65.635</title>
+<path d="M431.58,111.00 L431.58,125.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.unity_medium.metrics.median" data-value="59.93"><title>median: 59.93</title>
+<path d="M421.88,108.00 L421.88,128.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.unity_medium.metrics.minimum" data-value="22.58">
+<text x="566.00" y="120.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">22.58</text>
+</g>
+<g data-field="summary.records.unity_medium.metrics.median" data-value="59.93">
+<text x="646.00" y="120.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">59.93</text>
+</g>
+<g data-field="summary.records.unity_medium.metrics.maximum" data-value="74.34">
+<text x="726.00" y="120.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">74.34</text>
+</g>
+<text x="10.00" y="153.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">困难 · 里程碑 %</text>
+<g data-field="summary.records.unity_hard.n" data-value="32">
+<text x="307.00" y="153.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">32</text>
+</g>
+<path d="M320.00,151.00 L490.00,151.00" stroke="#ecece7" fill="none"/>
+<path d="M326.63,151.00 L422.22,151.00" stroke="#60615e" fill="none"/>
+<rect x="365.08" y="145.00" width="33.537" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.unity_hard.metrics.q1" data-value="26.515"><title>q1: 26.515</title>
+<path d="M365.08,144.00 L365.08,158.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.unity_hard.metrics.q3" data-value="46.2425"><title>q3: 46.2425</title>
+<path d="M398.61,144.00 L398.61,158.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.unity_hard.metrics.median" data-value="37.845"><title>median: 37.845</title>
+<path d="M384.34,141.00 L384.34,161.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.unity_hard.metrics.minimum" data-value="3.9">
+<text x="566.00" y="153.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">3.90</text>
+</g>
+<g data-field="summary.records.unity_hard.metrics.median" data-value="37.845">
+<text x="646.00" y="153.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">37.84</text>
+</g>
+<g data-field="summary.records.unity_hard.metrics.maximum" data-value="60.13">
+<text x="726.00" y="153.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">60.13</text>
+</g>
+<text x="10.00" y="186.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">界面 · 里程碑 %</text>
+<g data-field="summary.records.unity_ui.n" data-value="32">
+<text x="307.00" y="186.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">32</text>
+</g>
+<path d="M320.00,184.00 L490.00,184.00" stroke="#ecece7" fill="none"/>
+<path d="M344.60,184.00 L446.38,184.00" stroke="#60615e" fill="none"/>
+<rect x="395.65" y="178.00" width="33.129" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.unity_ui.metrics.q1" data-value="44.4975"><title>q1: 44.4975</title>
+<path d="M395.65,177.00 L395.65,191.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.unity_ui.metrics.q3" data-value="63.985"><title>q3: 63.985</title>
+<path d="M428.77,177.00 L428.77,191.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.unity_ui.metrics.median" data-value="58.745000000000005"><title>median: 58.745</title>
+<path d="M419.87,174.00 L419.87,194.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.unity_ui.metrics.minimum" data-value="14.47">
+<text x="566.00" y="186.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">14.47</text>
+</g>
+<g data-field="summary.records.unity_ui.metrics.median" data-value="58.745000000000005">
+<text x="646.00" y="186.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">58.75</text>
+</g>
+<g data-field="summary.records.unity_ui.metrics.maximum" data-value="74.34">
+<text x="726.00" y="186.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">74.34</text>
+</g>
+<text x="10.00" y="219.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">动画 · 里程碑 %</text>
+<g data-field="summary.records.unity_animation.n" data-value="32">
+<text x="307.00" y="219.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">32</text>
+</g>
+<path d="M320.00,217.00 L490.00,217.00" stroke="#ecece7" fill="none"/>
+<path d="M355.51,217.00 L457.82,217.00" stroke="#60615e" fill="none"/>
+<rect x="415.60" y="211.00" width="26.397" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.unity_animation.metrics.q1" data-value="56.235"><title>q1: 56.235</title>
+<path d="M415.60,210.00 L415.60,224.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.unity_animation.metrics.q3" data-value="71.76249999999999"><title>q3: 71.7625</title>
+<path d="M442.00,210.00 L442.00,224.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.unity_animation.metrics.median" data-value="62.695"><title>median: 62.695</title>
+<path d="M426.58,207.00 L426.58,227.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.unity_animation.metrics.minimum" data-value="20.89">
+<text x="566.00" y="219.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">20.89</text>
+</g>
+<g data-field="summary.records.unity_animation.metrics.median" data-value="62.695">
+<text x="646.00" y="219.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">62.70</text>
+</g>
+<g data-field="summary.records.unity_animation.metrics.maximum" data-value="81.07">
+<text x="726.00" y="219.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">81.07</text>
+</g>
+<text x="10.00" y="252.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">编辑器操作 · 里程碑 %</text>
+<g data-field="summary.records.unity_editor.n" data-value="32">
+<text x="307.00" y="252.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">32</text>
+</g>
+<path d="M320.00,250.00 L490.00,250.00" stroke="#ecece7" fill="none"/>
+<path d="M358.83,250.00 L470.50,250.00" stroke="#60615e" fill="none"/>
+<rect x="421.61" y="244.00" width="27.213" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.unity_editor.metrics.q1" data-value="59.769999999999996"><title>q1: 59.77</title>
+<path d="M421.61,243.00 L421.61,257.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.unity_editor.metrics.q3" data-value="75.7775"><title>q3: 75.7775</title>
+<path d="M448.82,243.00 L448.82,257.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.unity_editor.metrics.median" data-value="69.33500000000001"><title>median: 69.335</title>
+<path d="M437.87,240.00 L437.87,260.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.unity_editor.metrics.minimum" data-value="22.84">
+<text x="566.00" y="252.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">22.84</text>
+</g>
+<g data-field="summary.records.unity_editor.metrics.median" data-value="69.33500000000001">
+<text x="646.00" y="252.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">69.34</text>
+</g>
+<g data-field="summary.records.unity_editor.metrics.maximum" data-value="88.53">
+<text x="726.00" y="252.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">88.53</text>
+</g>
+<text x="10.00" y="285.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">场景构建 · 里程碑 %</text>
+<g data-field="summary.records.unity_scene.n" data-value="32">
+<text x="307.00" y="285.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">32</text>
+</g>
+<path d="M320.00,283.00 L490.00,283.00" stroke="#ecece7" fill="none"/>
+<path d="M329.57,283.00 L434.09,283.00" stroke="#60615e" fill="none"/>
+<rect x="383.07" y="277.00" width="26.358" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.unity_scene.metrics.q1" data-value="37.097500000000004"><title>q1: 37.0975</title>
+<path d="M383.07,276.00 L383.07,290.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.unity_scene.metrics.q3" data-value="52.6025"><title>q3: 52.6025</title>
+<path d="M409.42,276.00 L409.42,290.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.unity_scene.metrics.median" data-value="48.665"><title>median: 48.665</title>
+<path d="M402.73,273.00 L402.73,293.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.unity_scene.metrics.minimum" data-value="5.63">
+<text x="566.00" y="285.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">5.63</text>
+</g>
+<g data-field="summary.records.unity_scene.metrics.median" data-value="48.665">
+<text x="646.00" y="285.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">48.66</text>
+</g>
+<g data-field="summary.records.unity_scene.metrics.maximum" data-value="67.11">
+<text x="726.00" y="285.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">67.11</text>
+</g>
+<text x="10.00" y="318.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">粒子 / 着色器 · 里程碑 %</text>
+<g data-field="summary.records.unity_vfx.n" data-value="32">
+<text x="307.00" y="318.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">32</text>
+</g>
+<path d="M320.00,316.00 L490.00,316.00" stroke="#ecece7" fill="none"/>
+<path d="M385.96,316.00 L473.07,316.00" stroke="#60615e" fill="none"/>
+<rect x="426.19" y="310.00" width="31.080" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.unity_vfx.metrics.q1" data-value="62.465"><title>q1: 62.465</title>
+<path d="M426.19,309.00 L426.19,323.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.unity_vfx.metrics.q3" data-value="80.7475"><title>q3: 80.7475</title>
+<path d="M457.27,309.00 L457.27,323.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.unity_vfx.metrics.median" data-value="76.785"><title>median: 76.785</title>
+<path d="M450.53,306.00 L450.53,326.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.unity_vfx.metrics.minimum" data-value="38.8">
+<text x="566.00" y="318.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">38.80</text>
+</g>
+<g data-field="summary.records.unity_vfx.metrics.median" data-value="76.785">
+<text x="646.00" y="318.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">76.78</text>
+</g>
+<g data-field="summary.records.unity_vfx.metrics.maximum" data-value="90.04">
+<text x="726.00" y="318.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">90.04</text>
+</g>
+<text x="10.00" y="351.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">物理 · 里程碑 %</text>
+<g data-field="summary.records.unity_physics.n" data-value="32">
+<text x="307.00" y="351.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">32</text>
+</g>
+<path d="M320.00,349.00 L490.00,349.00" stroke="#ecece7" fill="none"/>
+<path d="M383.00,349.00 L463.82,349.00" stroke="#60615e" fill="none"/>
+<rect x="416.81" y="343.00" width="24.353" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.unity_physics.metrics.q1" data-value="56.9475"><title>q1: 56.9475</title>
+<path d="M416.81,342.00 L416.81,356.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.unity_physics.metrics.q3" data-value="71.27250000000001"><title>q3: 71.2725</title>
+<path d="M441.16,342.00 L441.16,356.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.unity_physics.metrics.median" data-value="65.05"><title>median: 65.05</title>
+<path d="M430.58,339.00 L430.58,359.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.unity_physics.metrics.minimum" data-value="37.06">
+<text x="566.00" y="351.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">37.06</text>
+</g>
+<g data-field="summary.records.unity_physics.metrics.median" data-value="65.05">
+<text x="646.00" y="351.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">65.05</text>
+</g>
+<g data-field="summary.records.unity_physics.metrics.maximum" data-value="84.6">
+<text x="726.00" y="351.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">84.60</text>
+</g>
+<text x="10.00" y="384.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">其他 · 里程碑 %</text>
+<g data-field="summary.records.unity_misc.n" data-value="32">
+<text x="307.00" y="384.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">32</text>
+</g>
+<path d="M320.00,382.00 L490.00,382.00" stroke="#ecece7" fill="none"/>
+<path d="M320.00,382.00 L437.01,382.00" stroke="#60615e" fill="none"/>
+<rect x="394.23" y="376.00" width="25.262" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.unity_misc.metrics.q1" data-value="43.6625"><title>q1: 43.6625</title>
+<path d="M394.23,375.00 L394.23,389.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.unity_misc.metrics.q3" data-value="58.522499999999994"><title>q3: 58.5225</title>
+<path d="M419.49,375.00 L419.49,389.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.unity_misc.metrics.median" data-value="54.915"><title>median: 54.915</title>
+<path d="M413.36,372.00 L413.36,392.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.unity_misc.metrics.minimum" data-value="0.0">
+<text x="566.00" y="384.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.00</text>
+</g>
+<g data-field="summary.records.unity_misc.metrics.median" data-value="54.915">
+<text x="646.00" y="384.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">54.91</text>
+</g>
+<g data-field="summary.records.unity_misc.metrics.maximum" data-value="68.83">
+<text x="726.00" y="384.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">68.83</text>
+</g>
+<rect x="0.00" y="400.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="417.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">GameCraft · 七个配置</text>
+<text x="10.00" y="448.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">核心机制 · rubric /100</text>
+<g data-field="summary.records.craft_mechanics.n" data-value="7">
+<text x="307.00" y="448.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">7</text>
+</g>
+<path d="M320.00,446.00 L490.00,446.00" stroke="#ecece7" fill="none"/>
+<path d="M323.82,446.00 L414.08,446.00" stroke="#60615e" fill="none"/>
+<rect x="353.57" y="440.00" width="46.427" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.craft_mechanics.metrics.q1" data-value="19.75"><title>q1: 19.75</title>
+<path d="M353.57,439.00 L353.57,453.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.craft_mechanics.metrics.q3" data-value="47.06"><title>q3: 47.06</title>
+<path d="M400.00,439.00 L400.00,453.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.craft_mechanics.metrics.median" data-value="32.33"><title>median: 32.33</title>
+<path d="M374.96,436.00 L374.96,456.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.craft_mechanics.metrics.minimum" data-value="2.25">
+<text x="566.00" y="448.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">2.25</text>
+</g>
+<g data-field="summary.records.craft_mechanics.metrics.median" data-value="32.33">
+<text x="646.00" y="448.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">32.33</text>
+</g>
+<g data-field="summary.records.craft_mechanics.metrics.maximum" data-value="55.34">
+<text x="726.00" y="448.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">55.34</text>
+</g>
+<text x="10.00" y="481.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">内容深度 · rubric /100</text>
+<g data-field="summary.records.craft_depth.n" data-value="7">
+<text x="307.00" y="481.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">7</text>
+</g>
+<path d="M320.00,479.00 L490.00,479.00" stroke="#ecece7" fill="none"/>
+<path d="M322.87,479.00 L387.12,479.00" stroke="#60615e" fill="none"/>
+<rect x="343.56" y="473.00" width="33.116" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.craft_depth.metrics.q1" data-value="13.86"><title>q1: 13.86</title>
+<path d="M343.56,472.00 L343.56,486.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.craft_depth.metrics.q3" data-value="33.34"><title>q3: 33.34</title>
+<path d="M376.68,472.00 L376.68,486.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.craft_depth.metrics.median" data-value="22.59"><title>median: 22.59</title>
+<path d="M358.40,469.00 L358.40,489.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.craft_depth.metrics.minimum" data-value="1.69">
+<text x="566.00" y="481.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1.69</text>
+</g>
+<g data-field="summary.records.craft_depth.metrics.median" data-value="22.59">
+<text x="646.00" y="481.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">22.59</text>
+</g>
+<g data-field="summary.records.craft_depth.metrics.maximum" data-value="39.48">
+<text x="726.00" y="481.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">39.48</text>
+</g>
+<text x="10.00" y="514.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">功能视觉 · rubric /100</text>
+<g data-field="summary.records.craft_visuals.n" data-value="7">
+<text x="307.00" y="514.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">7</text>
+</g>
+<path d="M320.00,512.00 L490.00,512.00" stroke="#ecece7" fill="none"/>
+<path d="M323.35,512.00 L392.73,512.00" stroke="#60615e" fill="none"/>
+<rect x="350.65" y="506.00" width="33.524" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.craft_visuals.metrics.q1" data-value="18.03"><title>q1: 18.03</title>
+<path d="M350.65,505.00 L350.65,519.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.craft_visuals.metrics.q3" data-value="37.75"><title>q3: 37.75</title>
+<path d="M384.18,505.00 L384.18,519.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.craft_visuals.metrics.median" data-value="27.45"><title>median: 27.45</title>
+<path d="M366.67,502.00 L366.67,522.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.craft_visuals.metrics.minimum" data-value="1.97">
+<text x="566.00" y="514.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">1.97</text>
+</g>
+<g data-field="summary.records.craft_visuals.metrics.median" data-value="27.45">
+<text x="646.00" y="514.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">27.45</text>
+</g>
+<g data-field="summary.records.craft_visuals.metrics.maximum" data-value="42.78">
+<text x="726.00" y="514.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">42.78</text>
+</g>
+<text x="10.00" y="547.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">艺术 / 表现 · rubric /100</text>
+<g data-field="summary.records.craft_art.n" data-value="7">
+<text x="307.00" y="547.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">7</text>
+</g>
+<path d="M320.00,545.00 L490.00,545.00" stroke="#ecece7" fill="none"/>
+<path d="M324.47,545.00 L382.66,545.00" stroke="#60615e" fill="none"/>
+<rect x="339.92" y="539.00" width="31.867" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.craft_art.metrics.q1" data-value="11.719999999999999"><title>q1: 11.72</title>
+<path d="M339.92,538.00 L339.92,552.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.craft_art.metrics.q3" data-value="30.464999999999996"><title>q3: 30.465</title>
+<path d="M371.79,538.00 L371.79,552.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.craft_art.metrics.median" data-value="20.65"><title>median: 20.65</title>
+<path d="M355.11,535.00 L355.11,555.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.craft_art.metrics.minimum" data-value="2.63">
+<text x="566.00" y="547.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">2.63</text>
+</g>
+<g data-field="summary.records.craft_art.metrics.median" data-value="20.65">
+<text x="646.00" y="547.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">20.65</text>
+</g>
+<g data-field="summary.records.craft_art.metrics.maximum" data-value="36.86">
+<text x="726.00" y="547.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">36.86</text>
+</g>
+<rect x="0.00" y="563.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="580.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">JamBench · 直接生成</text>
+<text x="10.00" y="611.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">小项目 / 函数 · 稳定性 %</text>
+<g data-field="summary.records.jamer_small_function.n" data-value="9">
+<text x="307.00" y="611.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">9</text>
+</g>
+<path d="M320.00,609.00 L490.00,609.00" stroke="#ecece7" fill="none"/>
+<path d="M439.00,609.00 L469.60,609.00" stroke="#60615e" fill="none"/>
+<rect x="456.00" y="603.00" width="1.700" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.jamer_small_function.metrics.q1" data-value="80.0"><title>q1: 80</title>
+<path d="M456.00,602.00 L456.00,616.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.jamer_small_function.metrics.q3" data-value="81.0"><title>q3: 81</title>
+<path d="M457.70,602.00 L457.70,616.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.jamer_small_function.metrics.median" data-value="81.0"><title>median: 81</title>
+<path d="M457.70,599.00 L457.70,619.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.jamer_small_function.metrics.minimum" data-value="70.0">
+<text x="566.00" y="611.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">70.00</text>
+</g>
+<g data-field="summary.records.jamer_small_function.metrics.median" data-value="81.0">
+<text x="646.00" y="611.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">81.00</text>
+</g>
+<g data-field="summary.records.jamer_small_function.metrics.maximum" data-value="88.0">
+<text x="726.00" y="611.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">88.00</text>
+</g>
+<text x="10.00" y="644.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">小项目 / 脚本 · 稳定性 %</text>
+<g data-field="summary.records.jamer_small_script.n" data-value="9">
+<text x="307.00" y="644.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">9</text>
+</g>
+<path d="M320.00,642.00 L490.00,642.00" stroke="#ecece7" fill="none"/>
+<path d="M442.40,642.00 L478.10,642.00" stroke="#60615e" fill="none"/>
+<rect x="461.10" y="636.00" width="11.900" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.jamer_small_script.metrics.q1" data-value="83.0"><title>q1: 83</title>
+<path d="M461.10,635.00 L461.10,649.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.jamer_small_script.metrics.q3" data-value="90.0"><title>q3: 90</title>
+<path d="M473.00,635.00 L473.00,649.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.jamer_small_script.metrics.median" data-value="88.0"><title>median: 88</title>
+<path d="M469.60,632.00 L469.60,652.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.jamer_small_script.metrics.minimum" data-value="72.0">
+<text x="566.00" y="644.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">72.00</text>
+</g>
+<g data-field="summary.records.jamer_small_script.metrics.median" data-value="88.0">
+<text x="646.00" y="644.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">88.00</text>
+</g>
+<g data-field="summary.records.jamer_small_script.metrics.maximum" data-value="93.0">
+<text x="726.00" y="644.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">93.00</text>
+</g>
+<text x="10.00" y="677.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">小项目 / 全脚本 · 稳定性 %</text>
+<g data-field="summary.records.jamer_small_all_scripts.n" data-value="9">
+<text x="307.00" y="677.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">9</text>
+</g>
+<path d="M320.00,675.00 L490.00,675.00" stroke="#ecece7" fill="none"/>
+<path d="M425.40,675.00 L450.90,675.00" stroke="#60615e" fill="none"/>
+<rect x="439.00" y="669.00" width="8.500" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.jamer_small_all_scripts.metrics.q1" data-value="70.0"><title>q1: 70</title>
+<path d="M439.00,668.00 L439.00,682.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.jamer_small_all_scripts.metrics.q3" data-value="75.0"><title>q3: 75</title>
+<path d="M447.50,668.00 L447.50,682.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.jamer_small_all_scripts.metrics.median" data-value="72.0"><title>median: 72</title>
+<path d="M442.40,665.00 L442.40,685.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.jamer_small_all_scripts.metrics.minimum" data-value="62.0">
+<text x="566.00" y="677.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">62.00</text>
+</g>
+<g data-field="summary.records.jamer_small_all_scripts.metrics.median" data-value="72.0">
+<text x="646.00" y="677.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">72.00</text>
+</g>
+<g data-field="summary.records.jamer_small_all_scripts.metrics.maximum" data-value="77.0">
+<text x="726.00" y="677.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">77.00</text>
+</g>
+<text x="10.00" y="710.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">中项目 / 函数 · 稳定性 %</text>
+<g data-field="summary.records.jamer_medium_function.n" data-value="9">
+<text x="307.00" y="710.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">9</text>
+</g>
+<path d="M320.00,708.00 L490.00,708.00" stroke="#ecece7" fill="none"/>
+<path d="M348.90,708.00 L394.80,708.00" stroke="#60615e" fill="none"/>
+<rect x="374.40" y="702.00" width="15.300" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.jamer_medium_function.metrics.q1" data-value="32.0"><title>q1: 32</title>
+<path d="M374.40,701.00 L374.40,715.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.jamer_medium_function.metrics.q3" data-value="41.0"><title>q3: 41</title>
+<path d="M389.70,701.00 L389.70,715.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.jamer_medium_function.metrics.median" data-value="37.0"><title>median: 37</title>
+<path d="M382.90,698.00 L382.90,718.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.jamer_medium_function.metrics.minimum" data-value="17.0">
+<text x="566.00" y="710.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">17.00</text>
+</g>
+<g data-field="summary.records.jamer_medium_function.metrics.median" data-value="37.0">
+<text x="646.00" y="710.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">37.00</text>
+</g>
+<g data-field="summary.records.jamer_medium_function.metrics.maximum" data-value="44.0">
+<text x="726.00" y="710.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">44.00</text>
+</g>
+<text x="10.00" y="743.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">中项目 / 脚本 · 稳定性 %</text>
+<g data-field="summary.records.jamer_medium_script.n" data-value="9">
+<text x="307.00" y="743.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">9</text>
+</g>
+<path d="M320.00,741.00 L490.00,741.00" stroke="#ecece7" fill="none"/>
+<path d="M359.10,741.00 L425.40,741.00" stroke="#60615e" fill="none"/>
+<rect x="396.50" y="735.00" width="18.700" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.jamer_medium_script.metrics.q1" data-value="45.0"><title>q1: 45</title>
+<path d="M396.50,734.00 L396.50,748.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.jamer_medium_script.metrics.q3" data-value="56.0"><title>q3: 56</title>
+<path d="M415.20,734.00 L415.20,748.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.jamer_medium_script.metrics.median" data-value="53.0"><title>median: 53</title>
+<path d="M410.10,731.00 L410.10,751.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.jamer_medium_script.metrics.minimum" data-value="23.0">
+<text x="566.00" y="743.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">23.00</text>
+</g>
+<g data-field="summary.records.jamer_medium_script.metrics.median" data-value="53.0">
+<text x="646.00" y="743.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">53.00</text>
+</g>
+<g data-field="summary.records.jamer_medium_script.metrics.maximum" data-value="62.0">
+<text x="726.00" y="743.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">62.00</text>
+</g>
+<text x="10.00" y="776.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">中项目 / 全脚本 · 稳定性 %</text>
+<g data-field="summary.records.jamer_medium_all_scripts.n" data-value="9">
+<text x="307.00" y="776.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">9</text>
+</g>
+<path d="M320.00,774.00 L490.00,774.00" stroke="#ecece7" fill="none"/>
+<path d="M330.20,774.00 L359.10,774.00" stroke="#60615e" fill="none"/>
+<rect x="347.20" y="768.00" width="6.800" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.jamer_medium_all_scripts.metrics.q1" data-value="16.0"><title>q1: 16</title>
+<path d="M347.20,767.00 L347.20,781.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.jamer_medium_all_scripts.metrics.q3" data-value="20.0"><title>q3: 20</title>
+<path d="M354.00,767.00 L354.00,781.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.jamer_medium_all_scripts.metrics.median" data-value="19.0"><title>median: 19</title>
+<path d="M352.30,764.00 L352.30,784.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.jamer_medium_all_scripts.metrics.minimum" data-value="6.0">
+<text x="566.00" y="776.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">6.00</text>
+</g>
+<g data-field="summary.records.jamer_medium_all_scripts.metrics.median" data-value="19.0">
+<text x="646.00" y="776.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">19.00</text>
+</g>
+<g data-field="summary.records.jamer_medium_all_scripts.metrics.maximum" data-value="23.0">
+<text x="726.00" y="776.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">23.00</text>
+</g>
+<text x="10.00" y="809.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">大项目 / 函数补全稳定性 %</text>
+<g data-field="summary.records.jamer_large_function.n" data-value="9">
+<text x="307.00" y="809.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">9</text>
+</g>
+<path d="M320.00,807.00 L490.00,807.00" stroke="#ecece7" fill="none"/>
+<path d="M320.00,807.00 L340.40,807.00" stroke="#60615e" fill="none"/>
+<rect x="326.80" y="801.00" width="5.100" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.jamer_large_function.metrics.q1" data-value="4.0"><title>q1: 4</title>
+<path d="M326.80,800.00 L326.80,814.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.jamer_large_function.metrics.q3" data-value="7.0"><title>q3: 7</title>
+<path d="M331.90,800.00 L331.90,814.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.jamer_large_function.metrics.median" data-value="5.0"><title>median: 5</title>
+<path d="M328.50,797.00 L328.50,817.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.jamer_large_function.metrics.minimum" data-value="0.0">
+<text x="566.00" y="809.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.00</text>
+</g>
+<g data-field="summary.records.jamer_large_function.metrics.median" data-value="5.0">
+<text x="646.00" y="809.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">5.00</text>
+</g>
+<g data-field="summary.records.jamer_large_function.metrics.maximum" data-value="12.0">
+<text x="726.00" y="809.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">12.00</text>
+</g>
+<text x="10.00" y="842.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">大项目 / 脚本 · 稳定性 %</text>
+<g data-field="summary.records.jamer_large_script.n" data-value="9">
+<text x="307.00" y="842.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">9</text>
+</g>
+<path d="M320.00,840.00 L490.00,840.00" stroke="#ecece7" fill="none"/>
+<path d="M323.40,840.00 L347.20,840.00" stroke="#60615e" fill="none"/>
+<rect x="335.30" y="834.00" width="6.800" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.jamer_large_script.metrics.q1" data-value="9.0"><title>q1: 9</title>
+<path d="M335.30,833.00 L335.30,847.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.jamer_large_script.metrics.q3" data-value="13.0"><title>q3: 13</title>
+<path d="M342.10,833.00 L342.10,847.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.jamer_large_script.metrics.median" data-value="12.0"><title>median: 12</title>
+<path d="M340.40,830.00 L340.40,850.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.jamer_large_script.metrics.minimum" data-value="2.0">
+<text x="566.00" y="842.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">2.00</text>
+</g>
+<g data-field="summary.records.jamer_large_script.metrics.median" data-value="12.0">
+<text x="646.00" y="842.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">12.00</text>
+</g>
+<g data-field="summary.records.jamer_large_script.metrics.maximum" data-value="16.0">
+<text x="726.00" y="842.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">16.00</text>
+</g>
+<text x="10.00" y="875.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">大项目 / 全脚本 · 稳定性 %</text>
+<g data-field="summary.records.jamer_large_all_scripts.n" data-value="9">
+<text x="307.00" y="875.00" font-size="13" fill="#60615e" font-weight="400" text-anchor="end">9</text>
+</g>
+<path d="M320.00,873.00 L490.00,873.00" stroke="#ecece7" fill="none"/>
+<path d="M320.00,873.00 L323.40,873.00" stroke="#60615e" fill="none"/>
+<rect x="320.00" y="867.00" width="1.700" height="12.00" fill="#426f86" opacity="0.250"/>
+<g data-field="summary.records.jamer_large_all_scripts.metrics.q1" data-value="0.0"><title>q1: 0</title>
+<path d="M320.00,866.00 L320.00,880.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.jamer_large_all_scripts.metrics.q3" data-value="1.0"><title>q3: 1</title>
+<path d="M321.70,866.00 L321.70,880.00" stroke="#426f86" fill="none"/>
+</g>
+<g data-field="summary.records.jamer_large_all_scripts.metrics.median" data-value="0.0"><title>median: 0</title>
+<path d="M320.00,863.00 L320.00,883.00" stroke="#b93429" fill="none"/>
+</g>
+<g data-field="summary.records.jamer_large_all_scripts.metrics.minimum" data-value="0.0">
+<text x="566.00" y="875.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.00</text>
+</g>
+<g data-field="summary.records.jamer_large_all_scripts.metrics.median" data-value="0.0">
+<text x="646.00" y="875.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">0.00</text>
+</g>
+<g data-field="summary.records.jamer_large_all_scripts.metrics.maximum" data-value="2.0">
+<text x="726.00" y="875.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">2.00</text>
+</g>
+</g></svg>

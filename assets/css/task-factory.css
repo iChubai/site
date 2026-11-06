@@ -1,0 +1,760 @@
+/* Task Factory article */
+body#post.task-factory {
+    --factory-ink: #222;
+    --factory-muted: #666;
+    --factory-line: #dededb;
+    --factory-paper: #f7f7f4;
+    --factory-accent: #a43c30;
+    --figure-ink: #1a1a1a;
+    --figure-accent: #b03a2e;
+    --figure-line: rgba(26, 26, 26, 0.34);
+    --figure-muted: rgba(26, 26, 26, 0.68);
+}
+
+#post.task-factory .entry-content {
+    line-height: 1.75;
+}
+
+#post.task-factory .entry-content p {
+    text-align: start;
+}
+
+#post.task-factory .entry-content h2::before,
+#post.task-factory .entry-content h3::before {
+    content: none;
+    counter-increment: none;
+}
+
+#post.task-factory.lang-zh .entry-content {
+    line-height: 1.9;
+}
+
+#post.task-factory .entry-content .article-kicker {
+    margin: 0 0 12px;
+    color: var(--factory-accent);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+#post.task-factory .entry-title {
+    transition: none;
+}
+
+#post.task-factory .article-dek {
+    margin-top: 0;
+    font-size: inherit;
+    line-height: inherit;
+    text-wrap: pretty;
+}
+
+#post.task-factory .article-meta {
+    margin: 22px 0 30px;
+    color: var(--factory-muted);
+    font-size: 12px;
+}
+
+#post.task-factory .article-toc {
+    margin: 30px 0 48px;
+    padding: 22px 24px;
+    border: 1px solid var(--factory-line);
+    border-radius: 3px;
+    background: var(--factory-paper);
+}
+
+#post.task-factory .article-toc h2 {
+    margin: 0 0 12px;
+    font-size: 12px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+#post.task-factory .article-toc ol {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px 30px;
+    margin: 0;
+    padding-left: 20px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+#post.task-factory .article-toc li {
+    margin: 0;
+    padding-left: 2px;
+    color: var(--factory-muted);
+}
+
+#post.task-factory .article-toc a,
+#post.task-factory .pipeline-map a {
+    color: var(--factory-ink);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+}
+
+#post.task-factory .article-toc a:hover,
+#post.task-factory .pipeline-map a:hover {
+    border-bottom-color: currentColor;
+}
+
+#post.task-factory .entry-content a:focus-visible,
+#post.task-factory summary:focus-visible {
+    outline: 2px solid var(--factory-accent);
+    outline-offset: 4px;
+}
+
+#post.task-factory .entry-content section > h2 {
+    margin: 2.8em 0 0.8em;
+    font-size: 27px;
+    line-height: 1.3;
+    scroll-margin-top: 28px;
+    text-wrap: balance;
+}
+
+#post.task-factory .entry-content section > h3 {
+    margin: 1.7em 0 0.6em;
+    font-size: 19px;
+    line-height: 1.4;
+}
+
+#post.task-factory .factory-principle {
+    margin: 25px 0;
+    padding: 16px 20px;
+    border-left: 3px solid var(--factory-accent);
+    background: var(--factory-paper);
+    font-size: 17px;
+}
+
+#post.task-factory .factory-principle p {
+    margin: 0;
+}
+
+#post.task-factory .entry-content figure,
+#post.task-factory .entry-content figure svg,
+#post.task-factory .entry-content figure code {
+    background: transparent;
+    box-shadow: none;
+}
+
+#post.task-factory figure.pipeline-overview {
+    margin: 30px 0;
+}
+
+#post.task-factory .pipeline-map a:hover text {
+    text-decoration: underline;
+}
+
+#post.task-factory .entry-content figure.diagram figcaption {
+    color: var(--factory-muted);
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+#post.task-factory .entry-content .production-figure {
+    margin: 38px 0;
+    padding: 24px 0 20px;
+    border-top: 1px solid var(--factory-line);
+    border-bottom: 1px solid var(--factory-line);
+}
+
+#post.task-factory .production-figure .production-kicker {
+    margin: 0 0 6px;
+    color: var(--factory-accent);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+#post.task-factory .production-figure h4 {
+    margin: 0 0 26px;
+    font-size: 22px;
+    line-height: 1.35;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+    counter-increment: none;
+}
+
+#post.task-factory .production-figure h4::before {
+    content: none;
+}
+
+#post.task-factory .atlas-intro {
+    margin: 26px 0;
+    padding: 16px 0;
+    border-block: 1px solid var(--factory-line);
+    font-size: 15px;
+    line-height: 1.75;
+}
+
+#post.task-factory .atlas-details {
+    margin: 16px 0;
+    padding: 12px 0;
+    border-block: 1px solid var(--factory-line);
+}
+
+#post.task-factory .atlas-details > summary {
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.6;
+}
+
+#post.task-factory .atlas-details .atlas-figure {
+    margin: 22px 0 0;
+    padding-top: 0;
+    border-top: 0;
+}
+
+#post.task-factory .atlas-details summary:focus-visible {
+    outline: 2px solid var(--factory-accent);
+    outline-offset: 4px;
+}
+
+#post.task-factory .atlas-scroll {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+}
+
+#post.task-factory .atlas-scroll object {
+    display: block;
+    width: 740px;
+    min-width: 740px;
+    max-width: none;
+    position: static;
+    height: auto;
+    margin: 0;
+    border: 0;
+}
+
+#post.task-factory .atlas-scroll .fluid-width-video-wrapper {
+    width: 740px;
+    min-width: 740px;
+    height: auto;
+    padding: 0 !important;
+}
+
+#post.task-factory .atlas-scroll:focus-visible {
+    outline: 2px solid var(--factory-accent);
+    outline-offset: 4px;
+}
+
+#post.task-factory .atlas-figure figcaption {
+    margin-top: 16px;
+    color: var(--factory-muted);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+#post.task-factory .production-panels {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 36px;
+}
+
+#post.task-factory .production-panel {
+    position: relative;
+    min-width: 0;
+}
+
+#post.task-factory .production-panel:nth-child(even)::before {
+    position: absolute;
+    inset: 0 auto 0 -18px;
+    width: 1px;
+    background: var(--factory-line);
+    content: "";
+}
+
+#post.task-factory .production-panel:nth-child(n+3) {
+    padding-top: 24px;
+    border-top: 1px solid var(--factory-line);
+}
+
+#post.task-factory .production-panel .production-panel-title {
+    margin: 0 0 3px;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+#post.task-factory .production-panel .production-panel-meta {
+    margin: 0 0 16px;
+    color: var(--factory-muted);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+#post.task-factory .production-figure svg {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    height: auto;
+    overflow: visible;
+    font-family: inherit;
+}
+
+#post.task-factory .production-figure .plot-label {
+    fill: var(--figure-ink);
+    font-size: 14px;
+}
+
+#post.task-factory .production-figure .plot-value {
+    fill: var(--figure-ink);
+    font-size: 23px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.025em;
+}
+
+#post.task-factory .production-figure .plot-axis {
+    fill: var(--factory-muted);
+    font-size: 13px;
+}
+
+#post.task-factory .production-figure .plot-axis line {
+    stroke: var(--factory-line);
+    vector-effect: non-scaling-stroke;
+}
+
+#post.task-factory .production-figure .plot-track {
+    fill: #eaeae6;
+}
+
+#post.task-factory .production-figure .plot-mark {
+    fill: var(--figure-ink);
+}
+
+#post.task-factory .production-figure .plot-accent {
+    fill: var(--figure-accent);
+}
+
+#post.task-factory .production-panel .production-panel-note {
+    margin: 12px 0 0;
+    color: var(--factory-muted);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+#post.task-factory .production-panel .production-main-value {
+    margin: 0 0 4px;
+    color: var(--figure-accent);
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.04em;
+    font-variant-numeric: tabular-nums;
+}
+
+#post.task-factory .production-panel .production-main-label {
+    margin: 0 0 14px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+#post.task-factory .production-legend {
+    display: grid;
+    gap: 7px;
+    margin: 12px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+#post.task-factory .production-legend li {
+    display: grid;
+    grid-template-columns: 8px minmax(0, 1fr);
+    gap: 9px;
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+#post.task-factory .production-swatch {
+    width: 8px;
+    height: 8px;
+    margin-top: 6px;
+    background: var(--figure-accent);
+}
+
+#post.task-factory .production-swatch--muted {
+    background: #8b8b86;
+}
+
+#post.task-factory .production-swatch--light {
+    background: #c6c6bf;
+}
+
+#post.task-factory .production-donut {
+    display: grid;
+    grid-template-columns: 144px minmax(0, 1fr);
+    align-items: center;
+    gap: 16px;
+    min-height: 194px;
+}
+
+#post.task-factory .production-donut svg {
+    width: 144px;
+}
+
+#post.task-factory .production-donut .plot-ring {
+    fill: none;
+    stroke: var(--figure-ink);
+    stroke-width: 14px;
+}
+
+#post.task-factory .production-donut .plot-ring--accent {
+    stroke: var(--figure-accent);
+}
+
+#post.task-factory .production-donut .plot-total {
+    fill: var(--figure-ink);
+    font-size: 34px;
+    font-weight: 700;
+    letter-spacing: -0.04em;
+}
+
+#post.task-factory .production-donut dl,
+#post.task-factory .production-donut dd {
+    margin: 0;
+}
+
+#post.task-factory .production-donut dl > div + div {
+    margin-top: 16px;
+}
+
+#post.task-factory .production-donut dt {
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1.1;
+    font-variant-numeric: tabular-nums;
+}
+
+#post.task-factory .production-donut dd {
+    margin-top: 4px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+#post.task-factory .production-accent {
+    color: var(--figure-accent);
+}
+
+#post.task-factory .production-panels--budget {
+    grid-template-columns: 0.8fr 1.2fr;
+}
+
+#post.task-factory .production-panel .production-price {
+    margin: 12px 0 8px;
+    font-size: 54px;
+    font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: -0.05em;
+    font-variant-numeric: tabular-nums;
+}
+
+#post.task-factory .production-price span {
+    margin-right: 3px;
+    font-size: 28px;
+    vertical-align: 0.22em;
+}
+
+#post.task-factory .production-budget-list {
+    display: grid;
+    gap: 13px;
+    margin-top: 12px;
+}
+
+#post.task-factory .production-budget-item {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: baseline;
+    gap: 2px 14px;
+}
+
+#post.task-factory .production-budget-name {
+    font-size: 13px;
+    line-height: 1.45;
+}
+
+#post.task-factory .production-budget-value {
+    font-size: 23px;
+    line-height: 1.15;
+    letter-spacing: -0.025em;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+#post.task-factory .production-budget-scope {
+    grid-column: 1 / -1;
+    color: var(--factory-muted);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+#post.task-factory .production-team {
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid var(--factory-line);
+}
+
+#post.task-factory .production-team > p {
+    margin: 0 0 14px;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.6;
+}
+
+#post.task-factory .production-facts {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin: 0;
+}
+
+#post.task-factory .production-facts dt {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.03em;
+    font-variant-numeric: tabular-nums;
+}
+
+#post.task-factory .production-facts dd {
+    margin: 5px 0 0;
+    color: var(--factory-muted);
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+#post.task-factory .production-figure figcaption {
+    margin: 0;
+    padding-top: 18px;
+    color: var(--factory-muted);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+#post.task-factory .production-evidence-note {
+    margin: 32px 0;
+    padding-top: 20px;
+    border-top: 1px solid var(--factory-line);
+    font-size: 14px;
+    line-height: 1.75;
+}
+
+#post.task-factory .factory-note {
+    margin: 26px 0;
+    padding: 17px 20px;
+    border: 1px solid var(--factory-line);
+    background: var(--factory-paper);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+#post.task-factory .factory-note p {
+    margin: 0;
+}
+
+#post.task-factory .factory-note p + p {
+    margin-top: 10px;
+}
+
+#post.task-factory .factory-details {
+    margin: 24px 0;
+    padding: 15px 18px;
+    border: 1px solid var(--factory-line);
+    border-radius: 3px;
+    font-size: 14px;
+}
+
+#post.task-factory .factory-details summary {
+    cursor: pointer;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+#post.task-factory .factory-details[open] summary {
+    margin-bottom: 16px;
+}
+
+#post.task-factory .factory-details > p:last-child {
+    margin-bottom: 0;
+}
+
+#post.task-factory .package-surfaces {
+    margin: 24px 0;
+}
+
+#post.task-factory .package-surfaces > div {
+    display: grid;
+    grid-template-columns: 145px 1fr;
+    gap: 20px;
+    padding: 16px 0;
+    border-top: 1px solid var(--factory-line);
+}
+
+#post.task-factory .package-surfaces dt {
+    font-size: 14px;
+    font-weight: 700;
+}
+
+#post.task-factory .package-surfaces dd {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.65;
+}
+
+#post.task-factory .entry-content .article-table {
+    width: 100%;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+#post.task-factory .entry-content .article-table th,
+#post.task-factory .entry-content .article-table td {
+    padding: 12px;
+}
+
+#post.task-factory .entry-content .article-table code {
+    font-size: 11px;
+    overflow-wrap: anywhere;
+}
+
+#post.task-factory .entry-content pre {
+    overflow-x: auto;
+    tab-size: 2;
+}
+
+#post.task-factory .entry-content pre code {
+    padding: 0;
+    border: 0;
+    background: none;
+    font-size: inherit;
+    white-space: pre;
+}
+
+#post.task-factory .entry-content .footnote,
+#post.task-factory .entry-content .reversefootnote {
+    border-bottom: 0;
+    text-decoration: none;
+}
+
+#post.task-factory .footnote {
+    margin-inline: 0.1em;
+}
+
+#post.task-factory sup[role="doc-noteref"],
+#post.task-factory .footnotes li {
+    scroll-margin-top: 40px;
+}
+
+#post.task-factory .footnotes {
+    margin-top: 24px;
+    font-size: 14px;
+    line-height: 1.8571;
+}
+
+#post.task-factory .footnotes ol {
+    margin: 0;
+    padding-left: 22px;
+}
+
+#post.task-factory .footnotes li {
+    margin-bottom: 26px;
+}
+
+#post.task-factory .footnotes p {
+    margin: 0;
+    font-size: inherit;
+    line-height: inherit;
+}
+
+#post.task-factory .reversefootnote {
+    margin-left: 0.25em;
+    white-space: nowrap;
+}
+
+#post.task-factory .source-notes {
+    color: var(--factory-muted);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+#post.task-factory .source-notes code {
+    overflow-wrap: anywhere;
+}
+
+#post.task-factory .article-ending {
+    margin-top: 38px;
+    padding-top: 24px;
+    border-top: 1px solid var(--factory-line);
+    font-size: 18px;
+    line-height: 1.65;
+}
+
+@media only screen and (max-width: 47.99em) {
+    #post.task-factory .article-dek {
+        font-size: inherit;
+    }
+
+    #post.task-factory .article-toc {
+        padding: 18px;
+        margin-bottom: 34px;
+    }
+
+    #post.task-factory .article-toc ol {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    #post.task-factory .entry-content section > h2 {
+        font-size: 23px;
+    }
+
+    #post.task-factory .package-surfaces > div {
+        grid-template-columns: 1fr;
+        gap: 6px;
+    }
+
+    #post.task-factory .entry-content .article-table {
+        min-width: 480px;
+    }
+
+    #post.task-factory .production-panels {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    #post.task-factory .production-panel:nth-child(even)::before {
+        display: none;
+    }
+
+    #post.task-factory .production-panel + .production-panel {
+        padding-top: 24px;
+        border-top: 1px solid var(--factory-line);
+    }
+
+    #post.task-factory .production-figure h4 {
+        font-size: 20px;
+        margin-bottom: 22px;
+    }
+
+    #post.task-factory .production-facts {
+        gap: 12px;
+    }
+
+    #post.task-factory .production-budget-value {
+        font-size: 22px;
+    }
+
+    #post.task-factory .factory-details {
+        padding: 14px;
+    }
+
+    #post.task-factory .factory-principle {
+        padding: 14px 16px;
+        font-size: 16px;
+    }
+}

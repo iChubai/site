@@ -1,0 +1,487 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="779" viewBox="0 0 740 779" role="img" aria-labelledby="title description">
+<title id="title">GameLogicBench · all 20 configurations</title><desc id="description">Strict task solve rate by tier</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<text x="234.83" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="middle">All %</text>
+<text x="324.50" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="middle">Atom %</text>
+<text x="414.17" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="middle">Combo %</text>
+<text x="503.83" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="middle">Repo %</text>
+<text x="593.50" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="middle">Turns/task</text>
+<text x="683.17" y="18.00" font-size="13" fill="#202020" font-weight="700" text-anchor="middle">USD/72</text>
+<path d="M0.00,30.00 L740.00,30.00" stroke="#d8d8d2" fill="none"/>
+<rect x="0.00" y="38.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="55.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">Claude Code</text>
+<text x="10.00" y="86.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Claude-Opus-5</text>
+<rect x="190.00" y="69.00" width="550.000" height="27.00" fill="#f7f7f4" opacity="1.000"/>
+<g data-field="series.logic.rows.0.metrics.overall" data-value="52.78" data-max="100" data-span="81.66666666666667">
+<rect x="194.00" y="91.00" width="43.104" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="273.67" y="86.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">52.78</text>
+</g>
+<g data-field="series.logic.rows.0.metrics.atom" data-value="61.9" data-max="100" data-span="81.66666666666667">
+<rect x="283.67" y="91.00" width="50.552" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="363.33" y="86.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">61.90</text>
+</g>
+<g data-field="series.logic.rows.0.metrics.combo" data-value="53.57" data-max="100" data-span="81.66666666666667">
+<rect x="373.33" y="91.00" width="43.749" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="453.00" y="86.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">53.57</text>
+</g>
+<g data-field="series.logic.rows.0.metrics.repo" data-value="43.48" data-max="100" data-span="81.66666666666667">
+<rect x="463.00" y="91.00" width="35.509" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="542.67" y="86.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">43.48</text>
+</g>
+<g data-field="series.logic.rows.0.metrics.turns" data-value="52.5">
+<text x="632.33" y="86.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">52.5</text>
+</g>
+<g data-field="series.logic.rows.0.metrics.total_cost_usd" data-value="443.16">
+<text x="722.00" y="86.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">443.16</text>
+</g>
+<text x="10.00" y="118.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Qwen-3.8-Max</text>
+<g data-field="series.logic.rows.1.metrics.overall" data-value="44.44" data-max="100" data-span="81.66666666666667">
+<rect x="194.00" y="123.00" width="36.293" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="273.67" y="118.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">44.44</text>
+</g>
+<g data-field="series.logic.rows.1.metrics.atom" data-value="61.9" data-max="100" data-span="81.66666666666667">
+<rect x="283.67" y="123.00" width="50.552" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="363.33" y="118.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">61.90</text>
+</g>
+<g data-field="series.logic.rows.1.metrics.combo" data-value="50.0" data-max="100" data-span="81.66666666666667">
+<rect x="373.33" y="123.00" width="40.833" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="453.00" y="118.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">50.00</text>
+</g>
+<g data-field="series.logic.rows.1.metrics.repo" data-value="21.74" data-max="100" data-span="81.66666666666667">
+<rect x="463.00" y="123.00" width="17.754" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="542.67" y="118.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">21.74</text>
+</g>
+<g data-field="series.logic.rows.1.metrics.turns" data-value="57.8">
+<text x="632.33" y="118.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">57.8</text>
+</g>
+<g data-field="series.logic.rows.1.metrics.total_cost_usd" data-value="309.91">
+<text x="722.00" y="118.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">309.91</text>
+</g>
+<text x="10.00" y="150.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GPT-5.6-Sol</text>
+<rect x="190.00" y="133.00" width="550.000" height="27.00" fill="#f7f7f4" opacity="1.000"/>
+<g data-field="series.logic.rows.2.metrics.overall" data-value="41.67" data-max="100" data-span="81.66666666666667">
+<rect x="194.00" y="155.00" width="34.031" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="273.67" y="150.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">41.67</text>
+</g>
+<g data-field="series.logic.rows.2.metrics.atom" data-value="57.14" data-max="100" data-span="81.66666666666667">
+<rect x="283.67" y="155.00" width="46.664" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="363.33" y="150.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">57.14</text>
+</g>
+<g data-field="series.logic.rows.2.metrics.combo" data-value="35.71" data-max="100" data-span="81.66666666666667">
+<rect x="373.33" y="155.00" width="29.163" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="453.00" y="150.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">35.71</text>
+</g>
+<g data-field="series.logic.rows.2.metrics.repo" data-value="34.78" data-max="100" data-span="81.66666666666667">
+<rect x="463.00" y="155.00" width="28.404" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="542.67" y="150.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">34.78</text>
+</g>
+<g data-field="series.logic.rows.2.metrics.turns" data-value="37.2">
+<text x="632.33" y="150.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">37.2</text>
+</g>
+<g data-field="series.logic.rows.2.metrics.total_cost_usd" data-value="83.97">
+<text x="722.00" y="150.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">83.97</text>
+</g>
+<text x="10.00" y="182.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">DeepSeek-V4-Pro-0813</text>
+<g data-field="series.logic.rows.3.metrics.overall" data-value="41.67" data-max="100" data-span="81.66666666666667">
+<rect x="194.00" y="187.00" width="34.031" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="273.67" y="182.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">41.67</text>
+</g>
+<g data-field="series.logic.rows.3.metrics.atom" data-value="52.38" data-max="100" data-span="81.66666666666667">
+<rect x="283.67" y="187.00" width="42.777" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="363.33" y="182.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">52.38</text>
+</g>
+<g data-field="series.logic.rows.3.metrics.combo" data-value="39.29" data-max="100" data-span="81.66666666666667">
+<rect x="373.33" y="187.00" width="32.087" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="453.00" y="182.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">39.29</text>
+</g>
+<g data-field="series.logic.rows.3.metrics.repo" data-value="34.78" data-max="100" data-span="81.66666666666667">
+<rect x="463.00" y="187.00" width="28.404" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="542.67" y="182.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">34.78</text>
+</g>
+<g data-field="series.logic.rows.3.metrics.turns" data-value="50.4">
+<text x="632.33" y="182.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">50.4</text>
+</g>
+<g data-field="series.logic.rows.3.metrics.total_cost_usd" data-value="19.68">
+<text x="722.00" y="182.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">19.68</text>
+</g>
+<text x="10.00" y="214.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GLM-5.2</text>
+<rect x="190.00" y="197.00" width="550.000" height="27.00" fill="#f7f7f4" opacity="1.000"/>
+<g data-field="series.logic.rows.4.metrics.overall" data-value="37.5" data-max="100" data-span="81.66666666666667">
+<rect x="194.00" y="219.00" width="30.625" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="273.67" y="214.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">37.50</text>
+</g>
+<g data-field="series.logic.rows.4.metrics.atom" data-value="52.38" data-max="100" data-span="81.66666666666667">
+<rect x="283.67" y="219.00" width="42.777" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="363.33" y="214.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">52.38</text>
+</g>
+<g data-field="series.logic.rows.4.metrics.combo" data-value="32.14" data-max="100" data-span="81.66666666666667">
+<rect x="373.33" y="219.00" width="26.248" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="453.00" y="214.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">32.14</text>
+</g>
+<g data-field="series.logic.rows.4.metrics.repo" data-value="30.43" data-max="100" data-span="81.66666666666667">
+<rect x="463.00" y="219.00" width="24.851" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="542.67" y="214.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">30.43</text>
+</g>
+<g data-field="series.logic.rows.4.metrics.turns" data-value="40.7">
+<text x="632.33" y="214.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">40.7</text>
+</g>
+<g data-field="series.logic.rows.4.metrics.total_cost_usd" data-value="77.56">
+<text x="722.00" y="214.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">77.56</text>
+</g>
+<text x="10.00" y="246.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Kimi-K3</text>
+<g data-field="series.logic.rows.5.metrics.overall" data-value="36.11" data-max="100" data-span="81.66666666666667">
+<rect x="194.00" y="251.00" width="29.490" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="273.67" y="246.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">36.11</text>
+</g>
+<g data-field="series.logic.rows.5.metrics.atom" data-value="52.38" data-max="100" data-span="81.66666666666667">
+<rect x="283.67" y="251.00" width="42.777" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="363.33" y="246.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">52.38</text>
+</g>
+<g data-field="series.logic.rows.5.metrics.combo" data-value="42.86" data-max="100" data-span="81.66666666666667">
+<rect x="373.33" y="251.00" width="35.002" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="453.00" y="246.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">42.86</text>
+</g>
+<g data-field="series.logic.rows.5.metrics.repo" data-value="13.04" data-max="100" data-span="81.66666666666667">
+<rect x="463.00" y="251.00" width="10.649" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="542.67" y="246.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">13.04</text>
+</g>
+<g data-field="series.logic.rows.5.metrics.turns" data-value="35.0">
+<text x="632.33" y="246.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">35.0</text>
+</g>
+<g data-field="series.logic.rows.5.metrics.total_cost_usd" data-value="85.01">
+<text x="722.00" y="246.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">85.01</text>
+</g>
+<text x="10.00" y="278.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">DeepSeek-V4-Flash-0731</text>
+<rect x="190.00" y="261.00" width="550.000" height="27.00" fill="#f7f7f4" opacity="1.000"/>
+<g data-field="series.logic.rows.6.metrics.overall" data-value="31.94" data-max="100" data-span="81.66666666666667">
+<rect x="194.00" y="283.00" width="26.084" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="273.67" y="278.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">31.94</text>
+</g>
+<g data-field="series.logic.rows.6.metrics.atom" data-value="38.1" data-max="100" data-span="81.66666666666667">
+<rect x="283.67" y="283.00" width="31.115" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="363.33" y="278.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">38.10</text>
+</g>
+<g data-field="series.logic.rows.6.metrics.combo" data-value="32.14" data-max="100" data-span="81.66666666666667">
+<rect x="373.33" y="283.00" width="26.248" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="453.00" y="278.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">32.14</text>
+</g>
+<g data-field="series.logic.rows.6.metrics.repo" data-value="26.09" data-max="100" data-span="81.66666666666667">
+<rect x="463.00" y="283.00" width="21.307" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="542.67" y="278.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">26.09</text>
+</g>
+<g data-field="series.logic.rows.6.metrics.turns" data-value="43.4">
+<text x="632.33" y="278.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">43.4</text>
+</g>
+<g data-field="series.logic.rows.6.metrics.total_cost_usd" data-value="3.59">
+<text x="722.00" y="278.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">3.59</text>
+</g>
+<text x="10.00" y="310.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Claude-Sonnet-5</text>
+<g data-field="series.logic.rows.7.metrics.overall" data-value="25.0" data-max="100" data-span="81.66666666666667">
+<rect x="194.00" y="315.00" width="20.417" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="273.67" y="310.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">25.00</text>
+</g>
+<g data-field="series.logic.rows.7.metrics.atom" data-value="47.62" data-max="100" data-span="81.66666666666667">
+<rect x="283.67" y="315.00" width="38.890" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="363.33" y="310.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">47.62</text>
+</g>
+<g data-field="series.logic.rows.7.metrics.combo" data-value="21.43" data-max="100" data-span="81.66666666666667">
+<rect x="373.33" y="315.00" width="17.501" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="453.00" y="310.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">21.43</text>
+</g>
+<g data-field="series.logic.rows.7.metrics.repo" data-value="8.7" data-max="100" data-span="81.66666666666667">
+<rect x="463.00" y="315.00" width="7.105" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="542.67" y="310.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8.70</text>
+</g>
+<g data-field="series.logic.rows.7.metrics.turns" data-value="37.2">
+<text x="632.33" y="310.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">37.2</text>
+</g>
+<g data-field="series.logic.rows.7.metrics.total_cost_usd" data-value="119.5">
+<text x="722.00" y="310.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">119.50</text>
+</g>
+<text x="10.00" y="342.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">DeepSeek-V4-Pro</text>
+<rect x="190.00" y="325.00" width="550.000" height="27.00" fill="#f7f7f4" opacity="1.000"/>
+<g data-field="series.logic.rows.8.metrics.overall" data-value="25.0" data-max="100" data-span="81.66666666666667">
+<rect x="194.00" y="347.00" width="20.417" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="273.67" y="342.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">25.00</text>
+</g>
+<g data-field="series.logic.rows.8.metrics.atom" data-value="33.33" data-max="100" data-span="81.66666666666667">
+<rect x="283.67" y="347.00" width="27.219" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="363.33" y="342.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">33.33</text>
+</g>
+<g data-field="series.logic.rows.8.metrics.combo" data-value="28.57" data-max="100" data-span="81.66666666666667">
+<rect x="373.33" y="347.00" width="23.332" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="453.00" y="342.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">28.57</text>
+</g>
+<g data-field="series.logic.rows.8.metrics.repo" data-value="13.04" data-max="100" data-span="81.66666666666667">
+<rect x="463.00" y="347.00" width="10.649" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="542.67" y="342.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">13.04</text>
+</g>
+<g data-field="series.logic.rows.8.metrics.turns" data-value="40.5">
+<text x="632.33" y="342.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">40.5</text>
+</g>
+<g data-field="series.logic.rows.8.metrics.total_cost_usd" data-value="8.41">
+<text x="722.00" y="342.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8.41</text>
+</g>
+<text x="10.00" y="374.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">MiniMax-M3</text>
+<g data-field="series.logic.rows.9.metrics.overall" data-value="19.44" data-max="100" data-span="81.66666666666667">
+<rect x="194.00" y="379.00" width="15.876" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="273.67" y="374.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">19.44</text>
+</g>
+<g data-field="series.logic.rows.9.metrics.atom" data-value="28.57" data-max="100" data-span="81.66666666666667">
+<rect x="283.67" y="379.00" width="23.332" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="363.33" y="374.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">28.57</text>
+</g>
+<g data-field="series.logic.rows.9.metrics.combo" data-value="17.86" data-max="100" data-span="81.66666666666667">
+<rect x="373.33" y="379.00" width="14.586" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="453.00" y="374.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">17.86</text>
+</g>
+<g data-field="series.logic.rows.9.metrics.repo" data-value="13.04" data-max="100" data-span="81.66666666666667">
+<rect x="463.00" y="379.00" width="10.649" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="542.67" y="374.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">13.04</text>
+</g>
+<g data-field="series.logic.rows.9.metrics.turns" data-value="57.1">
+<text x="632.33" y="374.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">57.1</text>
+</g>
+<g data-field="series.logic.rows.9.metrics.total_cost_usd" data-value="16.92">
+<text x="722.00" y="374.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">16.92</text>
+</g>
+<text x="10.00" y="406.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">MiMo-V2.5-Pro</text>
+<rect x="190.00" y="389.00" width="550.000" height="27.00" fill="#f7f7f4" opacity="1.000"/>
+<g data-field="series.logic.rows.10.metrics.overall" data-value="16.67" data-max="100" data-span="81.66666666666667">
+<rect x="194.00" y="411.00" width="13.614" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="273.67" y="406.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">16.67</text>
+</g>
+<g data-field="series.logic.rows.10.metrics.atom" data-value="33.33" data-max="100" data-span="81.66666666666667">
+<rect x="283.67" y="411.00" width="27.219" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="363.33" y="406.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">33.33</text>
+</g>
+<g data-field="series.logic.rows.10.metrics.combo" data-value="10.71" data-max="100" data-span="81.66666666666667">
+<rect x="373.33" y="411.00" width="8.747" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="453.00" y="406.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">10.71</text>
+</g>
+<g data-field="series.logic.rows.10.metrics.repo" data-value="8.7" data-max="100" data-span="81.66666666666667">
+<rect x="463.00" y="411.00" width="7.105" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="542.67" y="406.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8.70</text>
+</g>
+<g data-field="series.logic.rows.10.metrics.turns" data-value="31.9">
+<text x="632.33" y="406.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">31.9</text>
+</g>
+<g data-field="series.logic.rows.10.metrics.total_cost_usd" data-value="4.26">
+<text x="722.00" y="406.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">4.26</text>
+</g>
+<text x="10.00" y="438.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">DeepSeek-V4-Flash</text>
+<g data-field="series.logic.rows.11.metrics.overall" data-value="16.67" data-max="100" data-span="81.66666666666667">
+<rect x="194.00" y="443.00" width="13.614" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="273.67" y="438.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">16.67</text>
+</g>
+<g data-field="series.logic.rows.11.metrics.atom" data-value="23.81" data-max="100" data-span="81.66666666666667">
+<rect x="283.67" y="443.00" width="19.445" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="363.33" y="438.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">23.81</text>
+</g>
+<g data-field="series.logic.rows.11.metrics.combo" data-value="14.29" data-max="100" data-span="81.66666666666667">
+<rect x="373.33" y="443.00" width="11.670" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="453.00" y="438.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">14.29</text>
+</g>
+<g data-field="series.logic.rows.11.metrics.repo" data-value="13.04" data-max="100" data-span="81.66666666666667">
+<rect x="463.00" y="443.00" width="10.649" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="542.67" y="438.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">13.04</text>
+</g>
+<g data-field="series.logic.rows.11.metrics.turns" data-value="36.7">
+<text x="632.33" y="438.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">36.7</text>
+</g>
+<g data-field="series.logic.rows.11.metrics.total_cost_usd" data-value="5.07">
+<text x="722.00" y="438.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">5.07</text>
+</g>
+<rect x="0.00" y="453.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="470.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">Codex</text>
+<text x="10.00" y="501.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GPT-5.6-Sol</text>
+<rect x="190.00" y="484.00" width="550.000" height="27.00" fill="#f7f7f4" opacity="1.000"/>
+<g data-field="series.logic.rows.12.metrics.overall" data-value="34.72" data-max="100" data-span="81.66666666666667">
+<rect x="194.00" y="506.00" width="28.355" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="273.67" y="501.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">34.72</text>
+</g>
+<g data-field="series.logic.rows.12.metrics.atom" data-value="47.62" data-max="100" data-span="81.66666666666667">
+<rect x="283.67" y="506.00" width="38.890" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="363.33" y="501.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">47.62</text>
+</g>
+<g data-field="series.logic.rows.12.metrics.combo" data-value="32.14" data-max="100" data-span="81.66666666666667">
+<rect x="373.33" y="506.00" width="26.248" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="453.00" y="501.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">32.14</text>
+</g>
+<g data-field="series.logic.rows.12.metrics.repo" data-value="26.09" data-max="100" data-span="81.66666666666667">
+<rect x="463.00" y="506.00" width="21.307" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="542.67" y="501.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">26.09</text>
+</g>
+<g data-field="series.logic.rows.12.metrics.turns" data-value="12.7">
+<text x="632.33" y="501.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">12.7</text>
+</g>
+<g data-field="series.logic.rows.12.metrics.total_cost_usd" data-value="73.16">
+<text x="722.00" y="501.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">73.16</text>
+</g>
+<text x="10.00" y="533.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GPT-5.6-Terra</text>
+<g data-field="series.logic.rows.13.metrics.overall" data-value="29.17" data-max="100" data-span="81.66666666666667">
+<rect x="194.00" y="538.00" width="23.822" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="273.67" y="533.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">29.17</text>
+</g>
+<g data-field="series.logic.rows.13.metrics.atom" data-value="42.86" data-max="100" data-span="81.66666666666667">
+<rect x="283.67" y="538.00" width="35.002" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="363.33" y="533.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">42.86</text>
+</g>
+<g data-field="series.logic.rows.13.metrics.combo" data-value="25.0" data-max="100" data-span="81.66666666666667">
+<rect x="373.33" y="538.00" width="20.417" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="453.00" y="533.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">25.00</text>
+</g>
+<g data-field="series.logic.rows.13.metrics.repo" data-value="21.74" data-max="100" data-span="81.66666666666667">
+<rect x="463.00" y="538.00" width="17.754" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="542.67" y="533.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">21.74</text>
+</g>
+<g data-field="series.logic.rows.13.metrics.turns" data-value="9.3">
+<text x="632.33" y="533.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">9.3</text>
+</g>
+<g data-field="series.logic.rows.13.metrics.total_cost_usd" data-value="23.7">
+<text x="722.00" y="533.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">23.70</text>
+</g>
+<text x="10.00" y="565.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Qwen-3.8-Max</text>
+<rect x="190.00" y="548.00" width="550.000" height="27.00" fill="#f7f7f4" opacity="1.000"/>
+<g data-field="series.logic.rows.14.metrics.overall" data-value="26.39" data-max="100" data-span="81.66666666666667">
+<rect x="194.00" y="570.00" width="21.552" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="273.67" y="565.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">26.39</text>
+</g>
+<g data-field="series.logic.rows.14.metrics.atom" data-value="57.14" data-max="100" data-span="81.66666666666667">
+<rect x="283.67" y="570.00" width="46.664" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="363.33" y="565.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">57.14</text>
+</g>
+<g data-field="series.logic.rows.14.metrics.combo" data-value="21.43" data-max="100" data-span="81.66666666666667">
+<rect x="373.33" y="570.00" width="17.501" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="453.00" y="565.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">21.43</text>
+</g>
+<g data-field="series.logic.rows.14.metrics.repo" data-value="4.35" data-max="100" data-span="81.66666666666667">
+<rect x="463.00" y="570.00" width="3.553" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="542.67" y="565.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">4.35</text>
+</g>
+<g data-field="series.logic.rows.14.metrics.turns" data-value="14.1">
+<text x="632.33" y="565.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">14.1</text>
+</g>
+<g data-field="series.logic.rows.14.metrics.total_cost_usd" data-value="90.94">
+<text x="722.00" y="565.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">90.94</text>
+</g>
+<text x="10.00" y="597.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Kimi-K3</text>
+<g data-field="series.logic.rows.15.metrics.overall" data-value="26.39" data-max="100" data-span="81.66666666666667">
+<rect x="194.00" y="602.00" width="21.552" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="273.67" y="597.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">26.39</text>
+</g>
+<g data-field="series.logic.rows.15.metrics.atom" data-value="52.38" data-max="100" data-span="81.66666666666667">
+<rect x="283.67" y="602.00" width="42.777" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="363.33" y="597.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">52.38</text>
+</g>
+<g data-field="series.logic.rows.15.metrics.combo" data-value="21.43" data-max="100" data-span="81.66666666666667">
+<rect x="373.33" y="602.00" width="17.501" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="453.00" y="597.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">21.43</text>
+</g>
+<g data-field="series.logic.rows.15.metrics.repo" data-value="8.7" data-max="100" data-span="81.66666666666667">
+<rect x="463.00" y="602.00" width="7.105" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="542.67" y="597.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">8.70</text>
+</g>
+<g data-field="series.logic.rows.15.metrics.turns" data-value="14.2">
+<text x="632.33" y="597.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">14.2</text>
+</g>
+<g data-field="series.logic.rows.15.metrics.total_cost_usd" data-value="142.39">
+<text x="722.00" y="597.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">142.39</text>
+</g>
+<rect x="0.00" y="612.00" width="740.000" height="25.00" fill="#f1f1ed" opacity="1.000"/>
+<text x="10.00" y="629.00" font-size="13" fill="#202020" font-weight="700" text-anchor="start">OpenCode</text>
+<text x="10.00" y="660.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GPT-5.6-Sol</text>
+<rect x="190.00" y="643.00" width="550.000" height="27.00" fill="#f7f7f4" opacity="1.000"/>
+<g data-field="series.logic.rows.16.metrics.overall" data-value="34.72" data-max="100" data-span="81.66666666666667">
+<rect x="194.00" y="665.00" width="28.355" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="273.67" y="660.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">34.72</text>
+</g>
+<g data-field="series.logic.rows.16.metrics.atom" data-value="42.86" data-max="100" data-span="81.66666666666667">
+<rect x="283.67" y="665.00" width="35.002" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="363.33" y="660.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">42.86</text>
+</g>
+<g data-field="series.logic.rows.16.metrics.combo" data-value="35.71" data-max="100" data-span="81.66666666666667">
+<rect x="373.33" y="665.00" width="29.163" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="453.00" y="660.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">35.71</text>
+</g>
+<g data-field="series.logic.rows.16.metrics.repo" data-value="26.09" data-max="100" data-span="81.66666666666667">
+<rect x="463.00" y="665.00" width="21.307" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="542.67" y="660.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">26.09</text>
+</g>
+<g data-field="series.logic.rows.16.metrics.turns" data-value="14.1">
+<text x="632.33" y="660.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">14.1</text>
+</g>
+<g data-field="series.logic.rows.16.metrics.total_cost_usd" data-value="57.61">
+<text x="722.00" y="660.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">57.61</text>
+</g>
+<text x="10.00" y="692.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">GLM-5.2</text>
+<g data-field="series.logic.rows.17.metrics.overall" data-value="31.94" data-max="100" data-span="81.66666666666667">
+<rect x="194.00" y="697.00" width="26.084" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="273.67" y="692.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">31.94</text>
+</g>
+<g data-field="series.logic.rows.17.metrics.atom" data-value="57.14" data-max="100" data-span="81.66666666666667">
+<rect x="283.67" y="697.00" width="46.664" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="363.33" y="692.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">57.14</text>
+</g>
+<g data-field="series.logic.rows.17.metrics.combo" data-value="21.43" data-max="100" data-span="81.66666666666667">
+<rect x="373.33" y="697.00" width="17.501" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="453.00" y="692.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">21.43</text>
+</g>
+<g data-field="series.logic.rows.17.metrics.repo" data-value="21.74" data-max="100" data-span="81.66666666666667">
+<rect x="463.00" y="697.00" width="17.754" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="542.67" y="692.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">21.74</text>
+</g>
+<g data-field="series.logic.rows.17.metrics.turns" data-value="48.6">
+<text x="632.33" y="692.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">48.6</text>
+</g>
+<g data-field="series.logic.rows.17.metrics.total_cost_usd" data-value="89.32">
+<text x="722.00" y="692.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">89.32</text>
+</g>
+<text x="10.00" y="724.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Qwen-3.8-Max</text>
+<rect x="190.00" y="707.00" width="550.000" height="27.00" fill="#f7f7f4" opacity="1.000"/>
+<g data-field="series.logic.rows.18.metrics.overall" data-value="29.17" data-max="100" data-span="81.66666666666667">
+<rect x="194.00" y="729.00" width="23.822" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="273.67" y="724.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">29.17</text>
+</g>
+<g data-field="series.logic.rows.18.metrics.atom" data-value="52.38" data-max="100" data-span="81.66666666666667">
+<rect x="283.67" y="729.00" width="42.777" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="363.33" y="724.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">52.38</text>
+</g>
+<g data-field="series.logic.rows.18.metrics.combo" data-value="25.0" data-max="100" data-span="81.66666666666667">
+<rect x="373.33" y="729.00" width="20.417" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="453.00" y="724.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">25.00</text>
+</g>
+<g data-field="series.logic.rows.18.metrics.repo" data-value="13.04" data-max="100" data-span="81.66666666666667">
+<rect x="463.00" y="729.00" width="10.649" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="542.67" y="724.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">13.04</text>
+</g>
+<g data-field="series.logic.rows.18.metrics.turns" data-value="23.2">
+<text x="632.33" y="724.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">23.2</text>
+</g>
+<g data-field="series.logic.rows.18.metrics.total_cost_usd" data-value="85.4">
+<text x="722.00" y="724.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">85.40</text>
+</g>
+<text x="10.00" y="756.00" font-size="13" fill="#202020" font-weight="400" text-anchor="start">Kimi-K3</text>
+<g data-field="series.logic.rows.19.metrics.overall" data-value="22.22" data-max="100" data-span="81.66666666666667">
+<rect x="194.00" y="761.00" width="18.146" height="3.00" fill="#b93429" opacity="1.000"/>
+<text x="273.67" y="756.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">22.22</text>
+</g>
+<g data-field="series.logic.rows.19.metrics.atom" data-value="33.33" data-max="100" data-span="81.66666666666667">
+<rect x="283.67" y="761.00" width="27.219" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="363.33" y="756.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">33.33</text>
+</g>
+<g data-field="series.logic.rows.19.metrics.combo" data-value="17.86" data-max="100" data-span="81.66666666666667">
+<rect x="373.33" y="761.00" width="14.586" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="453.00" y="756.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">17.86</text>
+</g>
+<g data-field="series.logic.rows.19.metrics.repo" data-value="17.39" data-max="100" data-span="81.66666666666667">
+<rect x="463.00" y="761.00" width="14.202" height="3.00" fill="#426f86" opacity="1.000"/>
+<text x="542.67" y="756.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">17.39</text>
+</g>
+<g data-field="series.logic.rows.19.metrics.turns" data-value="43.1">
+<text x="632.33" y="756.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">43.1</text>
+</g>
+<g data-field="series.logic.rows.19.metrics.total_cost_usd" data-value="156.6">
+<text x="722.00" y="756.00" font-size="13" fill="#202020" font-weight="700" text-anchor="end">156.60</text>
+</g>
+</g></svg>
