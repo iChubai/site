@@ -376,6 +376,43 @@ body#post-index.page-software #main {
     margin-bottom: 0.15em;
 }
 
+#post-index .pub .pub-note {
+    margin-bottom: 0.2em;
+    font-size: 13px;
+    color: #666;
+}
+
+#post-index .pub-authors sup,
+#post-index .pub .pub-note sup {
+    margin-left: 1px;
+    font-size: 72%;
+    top: -0.45em;
+}
+
+#post-index .pub-authors .authors-ellipsis {
+    color: #666;
+}
+
+#post-index .pub-authors .authors-toggle {
+    display: inline;
+    margin: 0 0 0 0.2em;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: #1a5fb4;
+    font: inherit;
+    font-size: 13px;
+    line-height: inherit;
+    vertical-align: baseline;
+    cursor: pointer;
+}
+
+#post-index .pub-authors .authors-toggle:hover,
+#post-index .pub-authors .authors-toggle:focus {
+    color: #0b3d91;
+    text-decoration: underline;
+}
+
 #post-index .pub-venue {
     margin-bottom: 0.35em;
     color: #444;
