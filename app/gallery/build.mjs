@@ -52,17 +52,15 @@ await writeFile(path.join(output, 'index.html'), `<!doctype html>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="author" content="Cynthia Chiu">
-  <title>3D Art Gallery — Cynthia Chiu</title>
+  <title>3D Album Gallery</title>
   <link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="../../favicon.ico?v=1">
   <link rel="icon" type="image/png" sizes="96x96" href="../img/favicon.png?v=1">
   <link rel="stylesheet" href="${stylesheet}">
 </head>
 <body>
-  <!-- Original scene: https://github.com/cynthiachiu/3D-Art-Gallery
+  <!-- Scene architecture adapted from https://github.com/cynthiachiu/3D-Art-Gallery
        Commit: 1cb30b8ef245bd67c56f5a1a8b07dfadcc9655ca
-       Artwork and original implementation by Cynthia Chiu.
-       Loop continuity adapted for this site. -->
+       Loop continuity and album cover exhibits customized for this site. -->
   <div id="root"></div>
   <noscript>This 3D gallery requires JavaScript.</noscript>
   <script src="${javascript}" defer></script>

@@ -98,6 +98,42 @@
     </header>
     <div class="entry-content">
       <div class="pub">
+        <button type="button" class="pub-figure" aria-expanded="false" aria-label="Enlarge Spec2Repo pipeline figure">
+          <img src="assets/img/projects/spec2repo-pipeline.png" alt="Spec2Repo benchmark construction and evaluation pipeline.">
+        </button>
+        <div class="pub-body">
+          <p class="pub-title">Spec2Repo: Benchmarking Repository Construction against Behavioral Specifications</p>
+          <p class="pub-authors" data-collapsible>Chuan Xiao<sup>*†</sup>, Zhengbo Jiao<sup>*†</sup>, Yiming Cheng<sup>*</sup>, Juanxi Tian<sup>*</sup>, Weiwei Xu<sup>*</sup>, Bingxiang He<sup>*</sup>, <span class="authors-ellipsis" aria-hidden="true">&hellip;, </span><span class="authors-extra" hidden>Hongyu Xian, Zhikang Chen, Chenhang Cui, Rui Huang, </span><strong>Jiadong Hou</strong>, <span class="authors-ellipsis" aria-hidden="true">&hellip;, </span><span class="authors-extra" hidden>Zhiqian Li, Junming Liu, Tailai Chen, Yuxin Tang, Yanghao Zhou, Jiahao Ni, Yangfu Li, Yanhan Zhou, Chenyu Liu, Zijian Zhou, Kaijie Zhang, Weidong Tang, Xin Yan, Qinglong Wang, Tianle Pu, Lingxiao Jing, Bofan Zhu, Zifan Zhang, Tianyi Jiang, Baojie Wang, Haizhao Fan, Fushun Cui, Qinlei Xie, De Hua, Chenxu Zhang, Jianghan Shen, Haitian Li, Mingyu Luo, Shanyu Rong, </span>Wanhua Li<sup>‡</sup>, Zhijiang Guo<sup>‡</sup>, Mouxiang Chen<sup>‡</sup>, Qi Wang<sup>‡</sup>, Jingyuan Zhang<sup>‡</sup>, Wei Wang<sup>‡</sup>, Bing Zhao<sup>&#9993;&#xFE0E;</sup> <button type="button" class="authors-toggle" aria-expanded="false" data-more="[+33 others]" data-less="[collapse]">[+33 others]</button></p>
+          <p class="pub-note"><sup>*</sup>Core Contributors &middot; <sup>†</sup>Project Leads &middot; <sup>‡</sup>Senior Advisors &middot; <sup>&#9993;&#xFE0E;</sup>Corresponding Author</p>
+          <p class="pub-venue">Technical Report, 2026.</p>
+          <p class="pub-links">
+            [<a href="https://openenvision.org/Spec2Repo/" target="_blank" rel="noopener">Homepage</a>]
+            [<a href="https://openenvision.org/Spec2Repo/Spec2Repo.pdf" target="_blank" rel="noopener">Paper</a>]
+            [<a href="https://github.com/OpenEnvision/Spec2Repo" target="_blank" rel="noopener">GitHub</a>]
+            [<a href="https://doi.org/10/hct22n" target="_blank" rel="noopener">DOI</a>]
+          </p>
+        </div>
+      </div>
+
+      <div class="pub">
+        <button type="button" class="pub-figure" aria-expanded="false" aria-label="Enlarge WorldFoundry framework figure">
+          <img src="assets/img/projects/worldfoundry-framework.png" alt="WorldFoundry unified world model framework.">
+        </button>
+        <div class="pub-body">
+          <p class="pub-title">WorldFoundry: Towards Unified Infrastructure for World Intelligence</p>
+          <p class="pub-authors">Juanxi Tian<sup>†*</sup>, <strong>Jiadong Hou</strong><sup>*</sup>, Baiang Li, Xin Lin, Zhengbo Jiao, Weijia Zhang, Yeying Jin, Truong Nguyen, Haitian Zheng, Zhifei Zhang, Jianfei Yang, Ming-Hsuan Yang, Felix Heide<sup>‡</sup>, Wei Xiong<sup>‡</sup>, Enze Xie<sup>‡</sup>, Wanhua Li<sup>‡</sup></p>
+          <p class="pub-note"><sup>†</sup>Project Leader &middot; <sup>*</sup>Core Contributors &middot; <sup>‡</sup>Project Supervisors</p>
+          <p class="pub-venue">arXiv preprint arXiv:2611.10771, 2026.</p>
+          <p class="pub-links">
+            [<a href="https://openenvision.org/WorldFoundry/" target="_blank" rel="noopener">Homepage</a>]
+            [<a href="https://arxiv.org/abs/2611.10771" target="_blank" rel="noopener">arXiv</a>]
+            [<a href="https://github.com/OpenEnvision/WorldFoundry" target="_blank" rel="noopener">GitHub</a>]
+            [<a href="https://huggingface.co/papers/2611.10771" target="_blank" rel="noopener">Hugging Face</a>]
+          </p>
+        </div>
+      </div>
+
+      <div class="pub">
         <button type="button" class="pub-figure" aria-expanded="false" aria-label="Enlarge WorldAtlas cover">
           <img src="assets/img/worldatlas-cover.jpg" alt="WorldAtlas cover.">
         </button>
@@ -136,5 +172,24 @@
 <script src="assets/js/scripts.min.js"></script>
 <script src="assets/js/contact.js?v=2"></script>
 <script src="assets/js/teaser-preview.js?v=1"></script>
+<script>
+(function () {
+  var blocks = document.querySelectorAll(".pub-authors[data-collapsible]");
+  Array.prototype.forEach.call(blocks, function (block) {
+    var toggle = block.querySelector(".authors-toggle");
+    if (!toggle) return;
+    var extras = block.querySelectorAll(".authors-extra");
+    var ellipses = block.querySelectorAll(".authors-ellipsis");
+    toggle.addEventListener("click", function () {
+      var expanded = toggle.getAttribute("aria-expanded") === "true";
+      var next = !expanded;
+      toggle.setAttribute("aria-expanded", String(next));
+      toggle.textContent = next ? toggle.dataset.less : toggle.dataset.more;
+      Array.prototype.forEach.call(extras, function (el) { el.hidden = !next; });
+      Array.prototype.forEach.call(ellipses, function (el) { el.hidden = next; });
+    });
+  });
+})();
+</script>
 </body>
 </html>
